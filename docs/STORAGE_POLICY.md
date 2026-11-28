@@ -31,3 +31,7 @@ No new GitHub Actions build/test/render/upload automation is authorized. Keep th
 
 ## Legacy migration
 At starting commit 5fbfacae3537655a0e57f896fa38c20460e596e3, all paths, Git blob IDs and byte counts matched for the 8 of 14 ZIP archives that have repository entries. Six historical ZIPs were still Library-only. See [ARCHIVE_MIGRATION.md](ARCHIVE_MIGRATION.md). No claim that this older migration is complete. v0.7.1 is directly stored as versioned source, assets and evidence, not dependent on a new Library archive. Recovery of its source uses the existing Git-stored v0.7 source PNG.
+
+
+## 2026-11-28 — independent studio handoff
+Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.

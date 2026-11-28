@@ -22,3 +22,7 @@ Use .agents/skills/character-designer, character-builder, animator, cinematograp
 
 ## Smarter checkpoint policy (owner-approved 2026-11-27)
 - Follow the checkpoint cadence in docs/STORAGE_POLICY.md: small text decisions/feedback/skills promptly, coherent code changes, completed creative batches, controlled binary transfers. Save before lengthy dependent work. Record pending items and resume from verified HEAD/tree after interruption; retry only missing bytes. Avoid temporary/duplicate files and milestone-only storage. Normal ChatGPT preferred; no new GitHub Actions automation; existing Pages unchanged. Do not mark incomplete transfers durable.
+
+
+## 2026-11-28 — independent studio handoff
+Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.

@@ -1,0 +1,3374 @@
+{
+  "schema": 1,
+  "baselineCommit": "e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c",
+  "baselineTree": "a404b336400e2764157571b4b7c7a45f7818eb36",
+  "scope": "All tracked blobs at pre-handoff checkpoint. Later handoff files intentionally excluded to avoid circular hash references.",
+  "files": [
+    {
+      "path": ".agents/skills/animator/SKILL.md",
+      "bytes": 878,
+      "gitBlob": "a0a9552f69747bec8178ab157ecc02bacc6a1d3e",
+      "mode": "100644"
+    },
+    {
+      "path": ".agents/skills/character-builder/SKILL.md",
+      "bytes": 623,
+      "gitBlob": "5db374b661e0a7e57edeec2eb8c89255732b3d64",
+      "mode": "100644"
+    },
+    {
+      "path": ".agents/skills/character-designer/SKILL.md",
+      "bytes": 581,
+      "gitBlob": "1651301b7b6144405716d20a5c405fa17779af0a",
+      "mode": "100644"
+    },
+    {
+      "path": ".agents/skills/cinematographer/SKILL.md",
+      "bytes": 515,
+      "gitBlob": "2c3684c83b102cb3b8357ab51462fa7bbd1e90bc",
+      "mode": "100644"
+    },
+    {
+      "path": ".agents/skills/consistency-guardian/SKILL.md",
+      "bytes": 1249,
+      "gitBlob": "4bc4906abd4b003cf155637ba52e0ccb35c9014b",
+      "mode": "100644"
+    },
+    {
+      "path": ".agents/skills/release-manager/SKILL.md",
+      "bytes": 634,
+      "gitBlob": "3533822037be352ef743be5bba1c8d128ded21c4",
+      "mode": "100644"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "gitBlob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4088,
+      "gitBlob": "e5fcfea4ad1c9bb2343ef6a65ebbc4545e79a8a3",
+      "mode": "100644"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 41542,
+      "gitBlob": "8b8fb01d2f7782427356570263f711cdae676647",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 57364,
+      "gitBlob": "ce39f8be34f588a146af9cd5fee9bbf063c5214d",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9873,
+      "gitBlob": "b892e30ff29b579e71ced67f8d6a1db3b668679f",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/Dino_Artwork_Animation_Source.zip",
+      "bytes": 2266498,
+      "gitBlob": "c8d96084005d97887b57077728f4caac8f279f6c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/README.md",
+      "bytes": 420,
+      "gitBlob": "ac9ee3098d556e821dbdfe1c314f9bd3fc04fe4c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part001",
+      "bytes": 1500000,
+      "gitBlob": "dede9c61ec8b04e88879878f79ee4868870f9230",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part002",
+      "bytes": 1500000,
+      "gitBlob": "a40dac89acc689793a0a6532fb66df199696b751",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part003",
+      "bytes": 1500000,
+      "gitBlob": "5e1f00b7d6a7d3a03bbf69234e0a566a5aabb8c0",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part004",
+      "bytes": 1500000,
+      "gitBlob": "18fe08147b59737f194d2cc0fd83214124693676",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part005",
+      "bytes": 1500000,
+      "gitBlob": "7bbb4e722dcfe01a48b20ce0d9638ac3f6453e55",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part006",
+      "bytes": 1500000,
+      "gitBlob": "4066c03591495813d7283b965b2e21dc685d73cd",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Approved_Reference_Pack.part007",
+      "bytes": 988393,
+      "gitBlob": "656201c628ffe03432ba3b54da0824965a4548ef",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "37b683fea127de9aee8a0d5b6aa0d71698e54c66",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "94ce89ec85f115ca91c86dacf26147f7f172dc4d",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "aad358405abec2a7b1be42204bd656d9ec1d2728",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part004",
+      "bytes": 1350000,
+      "gitBlob": "236d026b256f90920a7705bcee4ecf202596c6bc",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part005",
+      "bytes": 1350000,
+      "gitBlob": "3b435f5abb2f39b771021606a54f1b2e3d9eeeb8",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part006",
+      "bytes": 1350000,
+      "gitBlob": "d710fcd24fabca26f109f0f86e34b1bef0d0ccc0",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part007",
+      "bytes": 1350000,
+      "gitBlob": "fda8f8afd7c24b0afc35b4f5660533a34bc5bbff",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part008",
+      "bytes": 1350000,
+      "gitBlob": "8dbd374b08d56730f04c23acb204b3b403ce9424",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part009",
+      "bytes": 1350000,
+      "gitBlob": "5935662a59cdaa88dfa200a733686ffa9ddeee0b",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part010",
+      "bytes": 1350000,
+      "gitBlob": "c32bca49a8066524f3adf916969e805e3f42ce6a",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_001_Explorer_Sculpt_Candidate.zip.part011",
+      "bytes": 1151670,
+      "gitBlob": "7a00500bc4aa136a08faf19aaeb808dcf76e3024",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "ff3863d7ddade1cdc4ce6c41209004fb0d26e8bd",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "eb7468d9ecc60e2ee546260e86a2654dfe7bd785",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "90072f5f4997032aada86c536ed432b80a120a75",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part004",
+      "bytes": 1350000,
+      "gitBlob": "5adb93afb3b8866ee6cf95aad654c20537867351",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part005",
+      "bytes": 1350000,
+      "gitBlob": "86a3b58b212a460f6094ac329c556736e42c9efe",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part006",
+      "bytes": 1350000,
+      "gitBlob": "eed5ea7f060f9d999f13730f3d0d4343924f30cf",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part007",
+      "bytes": 1350000,
+      "gitBlob": "1119878cfb16c1b370aae49d0e3944b976668d58",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part008",
+      "bytes": 1350000,
+      "gitBlob": "bc2608c8103fd74d68d2bd7a4f1001fe2bd5cdbe",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part009",
+      "bytes": 1350000,
+      "gitBlob": "3fb38f1d717302af989a5c2ddb8788d48427f876",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part010",
+      "bytes": 1350000,
+      "gitBlob": "d1a8ccc49d69a4c78e5e60d8a1c1dfd36432aade",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part011",
+      "bytes": 1350000,
+      "gitBlob": "d7a0341565c87c19be2e732d8cc2338dbeaf11bb",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part012",
+      "bytes": 1350000,
+      "gitBlob": "0dece01183d6cfc6592fa3eaf420f962c17db296",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part013",
+      "bytes": 1350000,
+      "gitBlob": "fbf2b2e251a7820d77f25d520d9e38a87bb2ae43",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part014",
+      "bytes": 1350000,
+      "gitBlob": "bf93c3a8c0401d2d1130555601adab1594c49ad7",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part015",
+      "bytes": 1350000,
+      "gitBlob": "8b164ed00a005329da813e6232c1e0dc7225f80f",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part016",
+      "bytes": 1350000,
+      "gitBlob": "2f2fd6a7246e8fb9a4636e47f743ae4e0a4e5b9d",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part017",
+      "bytes": 1350000,
+      "gitBlob": "601eddff8daa173186ebd437ffaf13acb2e9ad34",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part018",
+      "bytes": 1350000,
+      "gitBlob": "c33589e5dde775fbc1214978649b74b5002921d0",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part019",
+      "bytes": 1350000,
+      "gitBlob": "24d43aafb08f1adc511072ade3fdb6ada0efc6d0",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part020",
+      "bytes": 1350000,
+      "gitBlob": "f253635a6c2ef2e867b7e9f993148be8115967ab",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part021",
+      "bytes": 1350000,
+      "gitBlob": "c5b297dad231cf1c8fed4b5ca249380b79aa57ce",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part022",
+      "bytes": 1350000,
+      "gitBlob": "336a59315086e802e6e5d5bccf1daf3adecded73",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part023",
+      "bytes": 1350000,
+      "gitBlob": "19b90ef2b1582f389e286db90489b6340ead6135",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Artwork_Puppet_Studio_v0_1.zip.part024",
+      "bytes": 1034006,
+      "gitBlob": "e739d9c81fcbdf1e34f1fa8a8347d4526ced70ef",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "d186edc0f943713c7f8dd31e5b47b101981fcd5c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "b0a9a71c6a66829c1662f7176534218635bd59f9",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "2f479d074cafa68343e20b1745d4134d928f9b3e",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part004",
+      "bytes": 1350000,
+      "gitBlob": "c3b4e10c096f67e7f493ac56f34c69d958ff4971",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part005",
+      "bytes": 1350000,
+      "gitBlob": "13b1447ef8f77fd1058026d48d2763f72c288640",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part006",
+      "bytes": 1350000,
+      "gitBlob": "569473b17138ae82670836bf252edc3dff6916b1",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part007",
+      "bytes": 1350000,
+      "gitBlob": "c8032dfaf4ce80fb801eb0b32b0c69beb8f03abe",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Identity_Lock_v1_Candidate.zip.part008",
+      "bytes": 304249,
+      "gitBlob": "3121441aecc19d2275929d1822eda40329cffbdc",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Reconstruction_Test_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "34141a906fe66c1544833286d11539d9665b6f62",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Reconstruction_Test_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "657297f6170d62e535a31f80d53aa2471aa89012",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Reconstruction_Test_Pack.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "b1e35239258d8aecf725106807db251c78c1126e",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Reconstruction_Test_Pack.zip.part004",
+      "bytes": 889798,
+      "gitBlob": "60b9530d22ce5f859ef09c65695ee6d0db0dd14a",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Rest_Study_Rejected_2026-11-26.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "30231e4835e759d56050d497da42aae0f9d615f4",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Rest_Study_Rejected_2026-11-26.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "341f174abd7505c0ccd42bca2b6bec9fd91690c5",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_Rest_Study_Rejected_2026-11-26.zip.part003",
+      "bytes": 351731,
+      "gitBlob": "e3feaa388cc2ca9f31daf51a91813e782e3ebc03",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.1_Review_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "23473c40ddc537a14639a698cec57d19d84cdb14",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.1_Review_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "e967e7c862a21d4cc89f11d3d95fc65089c5d117",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.1_Review_Pack.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "379270ae8002a9de402ee5b8461a13b27127dab2",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.1_Review_Pack.zip.part004",
+      "bytes": 707636,
+      "gitBlob": "3b1e9ac927a9255354a652a94b425f2b69dd5d4f",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.2_Review_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "11f04fc0a618dc40b717b4881528d2236f11015c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.2_Review_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "e19c245b8ebf9b66d0b6ca7aa4531e6991a7b13f",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.2_Review_Pack.zip.part003",
+      "bytes": 152693,
+      "gitBlob": "e2aa8dcd436b09209b2abdd9682dd4ff7947455c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.3_Review_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "27522ccc5aa30faccc7e85fcab8e0982cd0abb15",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.3_Review_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "d4c9c900983909b0eeb3590036e7ffb30948b35c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.3_Review_Pack.zip.part003",
+      "bytes": 297025,
+      "gitBlob": "75d974b9b77ceb94a57ccbf4e40bbf117d41eb86",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.4_Review_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "cd83bbd1df93fcd5d0603d75c6b79b0c9d5f5d91",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.4_Review_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "6cce7e494dd552c10feeec9bcce4dbfc50e99c0f",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.6.4_Review_Pack.zip.part003",
+      "bytes": 650633,
+      "gitBlob": "00d67fe80379954f9e7cc79b5fb4751fd4fb191b",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "61288704db0fe9dfd03fc6e07594048da1971b8a",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "93a76d0909af5b1bff7b08cbd3c2748541d57d1c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "ea046b32342cb5f364a90540dc8b4debe9652c9e",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part004",
+      "bytes": 1350000,
+      "gitBlob": "d671e406bf44c668532621722848fd2669be18fa",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part005",
+      "bytes": 1350000,
+      "gitBlob": "543eda5cb0c872f7de5f4293f7b847d4baa5ce89",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part006",
+      "bytes": 1350000,
+      "gitBlob": "d6881108b0897a57426500fd6b6f68f7b6ff5167",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part007",
+      "bytes": 1350000,
+      "gitBlob": "8b5c6f07ea1f0e53a868754571747d8bb8552e97",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/DINO_v0.7_Sprite_Review_Pack.zip.part008",
+      "bytes": 378941,
+      "gitBlob": "46c6d46b49521bb644f1d5d20430e1b695b558d4",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_1.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "2126159a635e57e5fe1b17c75dac5ba1bc6a144c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_1.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "8cb5bad0f3c4b7b01d4fd8ba57cb2a6ca5ec7db5",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_1.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "8addd41fd4318d65d83e8d0e9d6c1bbc9af3aa29",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_1.zip.part004",
+      "bytes": 137596,
+      "gitBlob": "99386cb71202340381d75f2262353df845ad970c",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part001",
+      "bytes": 1350000,
+      "gitBlob": "ff0c727cba98aeab3525a8be260dd8d039a29af9",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part002",
+      "bytes": 1350000,
+      "gitBlob": "3e4dfda81555d059954c58258a297e1c0fcfc250",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part003",
+      "bytes": 1350000,
+      "gitBlob": "351578dd37d59eebf22248b20639c55c9df54015",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part004",
+      "bytes": 1350000,
+      "gitBlob": "30fbb2bffcaefbc0cb111b54efc3d780577a5d6e",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part005",
+      "bytes": 1350000,
+      "gitBlob": "88eb4a4eeeaafd919f0a9ac751a0b3c87e94d16b",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part006",
+      "bytes": 1350000,
+      "gitBlob": "b2611154edd8f2e8b555a7afaa6a1f69fd4fb811",
+      "mode": "100644"
+    },
+    {
+      "path": "archives/parts/Project_DINO_Studio_Pack_v0_2.zip.part007",
+      "bytes": 419901,
+      "gitBlob": "a32cc38bc2f7861ef4aba85d6422f92626ac0a6e",
+      "mode": "100644"
+    },
+    {
+      "path": "characters/DINO-001/approved/hero.png",
+      "bytes": 2265452,
+      "gitBlob": "1c164540f4be1663f60e905460e76e9ba359f100",
+      "mode": "100644"
+    },
+    {
+      "path": "characters/DINO-001/approved/turnaround.png",
+      "bytes": 1527126,
+      "gitBlob": "426df2d5a1e9f88c810ce1e526f22fe0ad3c7631",
+      "mode": "100644"
+    },
+    {
+      "path": "characters/DINO-001/identity.json",
+      "bytes": 2900,
+      "gitBlob": "46c2970399b15b04b809f8ebde2d7c594d6b7100",
+      "mode": "100644"
+    },
+    {
+      "path": "characters/DINO-001/voice.json",
+      "bytes": 1459,
+      "gitBlob": "24abd328c018b40cb0d45ec853163ad1fefb8cad",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ARCHIVE_MIGRATION.md",
+      "bytes": 1567,
+      "gitBlob": "6eb390c15ec4a3b20063753e9dc6815b6f527c92",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ASSET_REGISTRY.md",
+      "bytes": 13235,
+      "gitBlob": "f178674067c3937fdf785faae4104463c6805232",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/CHARACTER_BIBLE.md",
+      "bytes": 1583,
+      "gitBlob": "24c979a7283586138301873f76419a018c0df891",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/PUBLISHING.md",
+      "bytes": 1433,
+      "gitBlob": "1e85394c0fb9224cc0a7d667739f302476e5e58d",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/RECOVERY_2026-11-27.md",
+      "bytes": 4742,
+      "gitBlob": "9e25c9f580075e0931b51a0045d2912335efbd82",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/RELEASE_POLICY.md",
+      "bytes": 757,
+      "gitBlob": "7065317d2858ee82f2649488c2c8a6079dead7ef",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/RESTART_PROMPT.md",
+      "bytes": 14102,
+      "gitBlob": "3df73cddf1cd458e50f7de085cea8cf661fa02c0",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/REST_STUDY_2026-11-26.md",
+      "bytes": 3979,
+      "gitBlob": "cc07ed7fd6ce0ed1cec6c3a05806941781c914f2",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 3055,
+      "gitBlob": "068c861ca04470de7a2f14cb14e8bd3c4a500245",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/SPRITE_RULES.md",
+      "bytes": 3574,
+      "gitBlob": "60f80bd75796f6228d52baa0eccd0d25f64e58c4",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/STORAGE_POLICY.md",
+      "bytes": 4515,
+      "gitBlob": "9f8c4b4011c9f76b7a9aded1c549a34672b6a846",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/VOICE_BIBLE.md",
+      "bytes": 7316,
+      "gitBlob": "30dfa57e73f2a6f67bfc66d8b2742588f2822390",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/VOICE_MILESTONE_COMPLETE.md",
+      "bytes": 2132,
+      "gitBlob": "d0be5de9b307f8005a1600812c2863ff5f405459",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/VOICE_PIPELINE.md",
+      "bytes": 2363,
+      "gitBlob": "1c417ac7a1e39439be07d7b29db3061c70520de9",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/archive_manifest.json",
+      "bytes": 48846,
+      "gitBlob": "02fbf4ac1a103aeb4e2dffbca40bbaec0e91014b",
+      "mode": "100644"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10056,
+      "gitBlob": "b04308316ccb91c8adc5a996d9087248c4226ea1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/README.md",
+      "bytes": 379,
+      "gitBlob": "72c7b87aed62a572bfe97c1530bafd1aa75c35b5",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/back_idle.webp",
+      "bytes": 774960,
+      "gitBlob": "bf9e5036d4cde3ca051fe34d3d66ee8357462a5c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/curious.webp",
+      "bytes": 1050638,
+      "gitBlob": "5c1fab6e9ba776c7d347e0500a433c9b08368823",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/hero_idle.webp",
+      "bytes": 1022656,
+      "gitBlob": "400f5ee259b0e92a6793636537e78fb8444d7365",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/idle.webp",
+      "bytes": 1104948,
+      "gitBlob": "44b89699861da103d83fe6f62a35ef7f2b5e6be8",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/jump.webp",
+      "bytes": 557856,
+      "gitBlob": "64ab1ef3cc9f00d263ee009d9afbdc9e27b5b3ea",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/nod.webp",
+      "bytes": 898658,
+      "gitBlob": "3f04d8792492b528d5a5e926cf3dc25fe1b02d7d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/profile_idle.webp",
+      "bytes": 888910,
+      "gitBlob": "cd975ce50591282d5fc841ab37b562fc8903c789",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/step.webp",
+      "bytes": 469706,
+      "gitBlob": "938a9ce60b174c32b3cfe28ffd2648d00ad5865f",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/tail.webp",
+      "bytes": 735766,
+      "gitBlob": "dd789ddc221767c509a3227e37770fbf5efe712e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/clips/wave.webp",
+      "bytes": 1172874,
+      "gitBlob": "812082cb3210b60120dfd6ac8951137ddabcf548",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.1/index.html",
+      "bytes": 6991,
+      "gitBlob": "b9f0bca2b204a37de1de4976cf125a390fb79790",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2.1/README.md",
+      "bytes": 494,
+      "gitBlob": "1317ae3754fe8fbfb933a729f1380c9203dcdcc5",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2.1/index.html",
+      "bytes": 7864,
+      "gitBlob": "c1559d7cdccd009fdf428932bdffcfc796f6b1d2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2.1/shoulder.js",
+      "bytes": 2519,
+      "gitBlob": "0f2ab78ec65ba18c9928450c4e256d4715038410",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2.1/validation.json",
+      "bytes": 897,
+      "gitBlob": "614a5a9bf1ddb0183e04033ced94620250e978ac",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2/README.md",
+      "bytes": 586,
+      "gitBlob": "39d2ffb8603bbe59cb89ad2738854ebb859bfd26",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2/index.html",
+      "bytes": 7534,
+      "gitBlob": "301c466fb9d6ad51812576c4d1a07b409e0a83f2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.2/wave.js",
+      "bytes": 2702,
+      "gitBlob": "7f1c3653e0e6e10a2622031817380ddb4ec14199",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.3/README.md",
+      "bytes": 426,
+      "gitBlob": "3bc02c38f52c0dc9bf51b4f1f4ffc32510e3939d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.3/eyes.js",
+      "bytes": 3091,
+      "gitBlob": "7f75e4a34b2327c09426edfb85e31889cc9cb7ca",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.3/index.html",
+      "bytes": 9093,
+      "gitBlob": "2e35160dc710a5fda8fc75bc0f3b234cfc10cbde",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4.1/README.md",
+      "bytes": 447,
+      "gitBlob": "998785f8cbd828694c67b5286280ed2ba4277cde",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4.1/concern.js",
+      "bytes": 1529,
+      "gitBlob": "24e6c069857861d2b76d4b2c1ab477f4997d38af",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4.1/index.html",
+      "bytes": 11957,
+      "gitBlob": "b128b3327d61055197038305fdcfe8aea76b0600",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4.1/validation.json",
+      "bytes": 630,
+      "gitBlob": "66d0f50860f4532866eeefca181e0c3876dbb780",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4/README.md",
+      "bytes": 403,
+      "gitBlob": "1e9734351196121c2a2123ceb6bf9620f2632673",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4/expressions.js",
+      "bytes": 2431,
+      "gitBlob": "436b20006d149715bf46732a646c3d766e72d832",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4/index.html",
+      "bytes": 11359,
+      "gitBlob": "641067e140176d77bd603fe650e0170b6feb004a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.4/validation.json",
+      "bytes": 622,
+      "gitBlob": "5f01353c9e4ebea7079552d9858c9e8a835db9b9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5.1/README.md",
+      "bytes": 358,
+      "gitBlob": "281f8beecffdd4dc7d0fd4dc450c6d5e2668f617",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5.1/gait.js",
+      "bytes": 2744,
+      "gitBlob": "a18425e07be63fe6f8c9fbadde6e81edbdb4c345",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5.1/index.html",
+      "bytes": 3903,
+      "gitBlob": "3006ab1e3ef1a033e94b5de15270eb7d58c5a043",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5.1/validation.json",
+      "bytes": 569,
+      "gitBlob": "26ab6dab7594f18b9eb7b90e4c0217697eb61d1b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5/README.md",
+      "bytes": 264,
+      "gitBlob": "417a2881109507b0ca45d9ca5ba6306ed7674a9e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5/gait.js",
+      "bytes": 1296,
+      "gitBlob": "07c4cd930865615bd541b3290f559665a0193ae9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5/index.html",
+      "bytes": 3809,
+      "gitBlob": "42c8fd05176721d5196e22298409e0a92ab5dce6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.5/validation.json",
+      "bytes": 272,
+      "gitBlob": "b50aed43e91f0d964aaffb15d36881b6e66f6b7a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.1/README.md",
+      "bytes": 1939,
+      "gitBlob": "34b7ce2aa7a6c3f3a26d66edfc42aa2d3187d81c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.1/index.html",
+      "bytes": 3931,
+      "gitBlob": "19ef208d153150a23682ef29d193720c88f6dbc6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.1/rest.js",
+      "bytes": 9545,
+      "gitBlob": "d36b84458110898d50d163c7badf0d56b8a84fb1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.1/test_render.py",
+      "bytes": 5256,
+      "gitBlob": "12fc9c3610c46d0fd3c9ffce2427f3c08878234b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.1/validation.json",
+      "bytes": 1024,
+      "gitBlob": "42b3b564c5b8ac33a57c66884b69aa21a4cf2d05",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.2/README.md",
+      "bytes": 2981,
+      "gitBlob": "84f14dfc230683497c4f0c9ca3f03c914891bcc4",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.2/index.html",
+      "bytes": 3943,
+      "gitBlob": "db83b159e85512e37f70068119646f58ad9dd106",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.2/rest.js",
+      "bytes": 15356,
+      "gitBlob": "8fc3a36493eb06fc13c7fd62679202ab9fa64c3e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.2/test_render.py",
+      "bytes": 6238,
+      "gitBlob": "72e698b5f14e7352fce4f6e2e2d50f944cbaa66d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.2/validation.json",
+      "bytes": 1309,
+      "gitBlob": "0b57180886d80217df64221c3963c10b0f7f3b37",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.3/README.md",
+      "bytes": 2508,
+      "gitBlob": "fa586eafd9d332e5fcf20adbcec2197d229c374f",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.3/index.html",
+      "bytes": 3919,
+      "gitBlob": "34abc9d0cad0f0592cd2147ba7a3e69f5d313ca6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.3/rest.js",
+      "bytes": 17776,
+      "gitBlob": "7fdc719e430410778e84550f6360b95dd6f49e63",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.3/test_render.py",
+      "bytes": 6238,
+      "gitBlob": "cb0e7e6e37dcb4db44fa9199ddb51e9b1c05276d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.3/validation.json",
+      "bytes": 1309,
+      "gitBlob": "ce122c0077e9be9d17f900a5f4f967569e6e9dbd",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.4/README.md",
+      "bytes": 2280,
+      "gitBlob": "75287bd70f01897d2c405ab5c7b3690a459e1ab1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.4/index.html",
+      "bytes": 3968,
+      "gitBlob": "dad008c199e62fbdd16d5582a3c9f29289f9488a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.4/rest.js",
+      "bytes": 22650,
+      "gitBlob": "7798897dbb5b0b4780bdabcf498e9debfd77a17e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.4/test_render.py",
+      "bytes": 6238,
+      "gitBlob": "6e1596b6db68d297dfcc6ef0805f1c4167fcd02b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6.4/validation.json",
+      "bytes": 1307,
+      "gitBlob": "1016f9b2347553aefe4130e1a4e35d8899490b97",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/README.md",
+      "bytes": 376,
+      "gitBlob": "0bf4117b0aceff1428b36ec8ef1c596fb56dc255",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/index.html",
+      "bytes": 4664,
+      "gitBlob": "8870e3bb4614e5a84e09d50eaf8c484d95e835ed",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/provenance.json",
+      "bytes": 931,
+      "gitBlob": "50847e0e1467a91101d2e070be5687ba31f3ea07",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/rest.js",
+      "bytes": 1748,
+      "gitBlob": "e9ed3704a28affa4d6cb2fcd4433133c5aba97bc",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/sit.webp",
+      "bytes": 3158,
+      "gitBlob": "9a99140620f65a09717f956f093ae51f68676799",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/sleep.webp",
+      "bytes": 3036,
+      "gitBlob": "bc53be2058af02b25da1ab258ac187d48514aa31",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.6/validation.json",
+      "bytes": 831,
+      "gitBlob": "79f20faa4c85a4f524dc51576f48e495fd1466af",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/README.md",
+      "bytes": 3322,
+      "gitBlob": "885c35182209dc479fd1fdac095bcae95852f1ce",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/build.py",
+      "bytes": 5787,
+      "gitBlob": "4851272657a4e9efc3627294b22a682339e105dc",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/contact.jpg",
+      "bytes": 171538,
+      "gitBlob": "d73dae97b70d261aa27ca8480d6673a96ac32ab6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/curated.webp",
+      "bytes": 170240,
+      "gitBlob": "aaf4dd49cd0f460900198db54886a1016e682f00",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/evidence/browser-contact.jpg",
+      "bytes": 111028,
+      "gitBlob": "16c2fa8ec9fa1372d028bcf3f4f8c2ae40d70776",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/evidence/rest-preview.mp4",
+      "bytes": 93224,
+      "gitBlob": "e1b85c603505e63dfd2e182f31f6ec342262fe52",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/identity.jpg",
+      "bytes": 37825,
+      "gitBlob": "d364ad5f02f29a5bb50fdba9c5017d36f9044068",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/index.html",
+      "bytes": 3496,
+      "gitBlob": "391f36bf470357994191c73cc5fda4e091609ad4",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/manifest.json",
+      "bytes": 12616,
+      "gitBlob": "f121af495197ccfa335468f9be495c1aca57706b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/player.js",
+      "bytes": 9628,
+      "gitBlob": "b2683fdb4f92d73d100ef91d0f7a8355eadf4393",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/test_render.py",
+      "bytes": 4668,
+      "gitBlob": "ca015b853289229924a5220f4d65b966e2f1e05c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.1/validation.json",
+      "bytes": 2172,
+      "gitBlob": "0495ece9e006fbd5b181a8cc45e5cf251fa75144",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/README.md",
+      "bytes": 4096,
+      "gitBlob": "b58717317bef0ac0023f8c64830bad878049d68c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/anchors.webp",
+      "bytes": 612256,
+      "gitBlob": "14fd4c64bf5dda1e8f318ef20a4cb5de3d7fbe51",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/evidence/browser-contact.jpg",
+      "bytes": 158258,
+      "gitBlob": "184dec8c711db3c75b5f6a07bb8258c9c27576e2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/evidence/rest-preview.mp4",
+      "bytes": 472224,
+      "gitBlob": "ceca0de2788255319a8cb26ae6a5c895392c7e07",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/evidence/viewer.png",
+      "bytes": 378188,
+      "gitBlob": "a212ace4d59f5919dd00ea357a4179681ac42337",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/identity.jpg",
+      "bytes": 111411,
+      "gitBlob": "2016f62c505e53bbf03b0434d7f956b4e9486d4a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/index.html",
+      "bytes": 3102,
+      "gitBlob": "30799db54bf980476a8d8cf0fdcfa42c2927d82b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/manifest.json",
+      "bytes": 3722,
+      "gitBlob": "2e90b51334835365a56cd4d1c6d2cbb7b51ec4de",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/motion.webp",
+      "bytes": 810482,
+      "gitBlob": "0484f4240929f3211499a196221368681f0953ff",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/player.js",
+      "bytes": 3182,
+      "gitBlob": "a6d9de90c3f7e8a5ab9e11d50e0af42a916a6b40",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/source/build.py",
+      "bytes": 5144,
+      "gitBlob": "4b7c483a2042ed8bdae66c0385028688268cd607",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/source/landmark-first.py",
+      "bytes": 4780,
+      "gitBlob": "904dcff7ba9e008bf7c3fd7629cfaefa8a644207",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/source/landmark.py",
+      "bytes": 4771,
+      "gitBlob": "8e8aaa57a5721ac2dc86be3243c86f89757a38ed",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/source/pack.py",
+      "bytes": 1378,
+      "gitBlob": "b098c8f0e51dccb254588a235301945987d27774",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/sources/rest-anchors.png",
+      "bytes": 1859419,
+      "gitBlob": "90f10d3ab34fcfa372e97cccb96dd6e7b1de9732",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/studies/flow-review.jpg",
+      "bytes": 448882,
+      "gitBlob": "f055cc779c1c80e76d0979c3d113d9b3279631a0",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/studies/landmark-first-review.jpg",
+      "bytes": 444988,
+      "gitBlob": "8dc3ad47d225449068eb5a332de8883fb489a1e2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/studies/landmark-review.jpg",
+      "bytes": 398204,
+      "gitBlob": "36da50c0d04644923803ce7b58508802784ae07b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/studies/rejected-infographic-01.png",
+      "bytes": 2808215,
+      "gitBlob": "ecad44837b4fa66075b48c848aea44e2ed687067",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/studies/rejected-infographic-02.png",
+      "bytes": 2722792,
+      "gitBlob": "fddc0d1b751915155309c146e18443acfe295f58",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/test_render.py",
+      "bytes": 4813,
+      "gitBlob": "06e38f2bad3723e52b160663bee6e9435545e5e9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/transfer-manifest.json",
+      "bytes": 6581,
+      "gitBlob": "a4e67ac326645a030d6b5b4555399a6b99807cf8",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.2/validation.json",
+      "bytes": 1791,
+      "gitBlob": "c9cb6a618312718cbdb0b4ee275a45668280897e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/PROMPTS.md",
+      "bytes": 3057,
+      "gitBlob": "bcb27aaa0f5f7529551f180f42cbaba555343d1f",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/README.md",
+      "bytes": 4686,
+      "gitBlob": "433ae8129b50110561b142211996530f3cef53be",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/build.py",
+      "bytes": 5654,
+      "gitBlob": "42fe22c68393eac30eaa4af98560ebdda6dc012b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/contact.jpg",
+      "bytes": 206427,
+      "gitBlob": "8e28b929297304b095e1defe7bb7ff6805b33cbc",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/face-crops.jpg",
+      "bytes": 331681,
+      "gitBlob": "e5716470c3b4e77422624506a96ceb4128c47aec",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/hosted-review.json",
+      "bytes": 1735,
+      "gitBlob": "898502d72504e8f0b9e23a172bbd53f9cc604e7d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/joint-feet-crops.jpg",
+      "bytes": 337218,
+      "gitBlob": "645f72081477b407ee59246a4f0ebc8e835c818a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/player-contact.jpg",
+      "bytes": 346112,
+      "gitBlob": "214014ee775b122aaae59ffe3e601ce962feaed1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/player-preview.mp4",
+      "bytes": 310537,
+      "gitBlob": "c63f59c68657ccc6292923ce12503424d4ec95ae",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/player-render.json",
+      "bytes": 404,
+      "gitBlob": "ce4fb4e698759ffcc75210ac9480bd00a2d290b4",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/evidence/rest-preview.mp4",
+      "bytes": 309491,
+      "gitBlob": "e69c2681cb2868d0cc69b67ccd4ffb640332edd5",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/index.html",
+      "bytes": 3772,
+      "gitBlob": "6a0698c7c201e5ca12e42d4321d8e2ae1bca9183",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/manifest.json",
+      "bytes": 8320,
+      "gitBlob": "b86b5a9e483b75241f83a214605d385202a69ecb",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/player.js",
+      "bytes": 2432,
+      "gitBlob": "f699d415e480da179a092b89754b090ccb3c2b24",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/poses.webp",
+      "bytes": 1831412,
+      "gitBlob": "f082a03b0c4f029354561d5fce74557b0f8f5087",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/qa_frames.py",
+      "bytes": 2322,
+      "gitBlob": "3354b35296c88befd6245c6321b2540d91d7044b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/render_player.cjs",
+      "bytes": 2572,
+      "gitBlob": "c8429d98f2d03714958d8a4fbed218ec765cf185",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/sources/seat-to-sleep.png",
+      "bytes": 1810767,
+      "gitBlob": "0df2280e7efbc5d16bcf20c802854edde8a5d43e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/sources/sleep-to-seat.png",
+      "bytes": 1719186,
+      "gitBlob": "4c8312433f04d953653f5c32ac1a861ca1ab38b0",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/sources/stand-to-seat.png",
+      "bytes": 1847221,
+      "gitBlob": "08f81b00d32de6ceef69bf4d214ab4a4fb11ced0",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/studies/rejected-lowering-gap.png",
+      "bytes": 1751757,
+      "gitBlob": "87050894df7d4dbe926adb53b2e51896144cdca4",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/timeline.js",
+      "bytes": 5347,
+      "gitBlob": "f1814c28d3863ba83c747c742515b339c1e7e4d9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.3/validation.json",
+      "bytes": 2384,
+      "gitBlob": "d08f94d55d34cf730e0b46879ad72200334c593a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/PROMPT.md",
+      "bytes": 1759,
+      "gitBlob": "07d027c3828c873dc630031358ea69a6cc484cb1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/README.md",
+      "bytes": 2862,
+      "gitBlob": "d1f26c6f3a7c6ad944321ce72be623a4a85eb339",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/build.py",
+      "bytes": 3343,
+      "gitBlob": "b9eede3ff2ee4ea8ac6264ec5ba0aa1d80153d44",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/contact.jpg",
+      "bytes": 87784,
+      "gitBlob": "f3568a8bd64509f387a62f7d5cc7417e47a9b3f7",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/face-crops.jpg",
+      "bytes": 164644,
+      "gitBlob": "e474eb4fed2c3ea1f4b104a0a0917516591eb11e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/hosted-review.json",
+      "bytes": 1227,
+      "gitBlob": "f797d9649d6b58239a1b2c1015105fdd6f542edd",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/joint-feet-crops.jpg",
+      "bytes": 169300,
+      "gitBlob": "59056982dc3a3c20f0825b45b690ace4f4926e47",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/player-contact.jpg",
+      "bytes": 294145,
+      "gitBlob": "66f4dac805fb9c3fbad7302da026064e8b7daf85",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/player-preview.mp4",
+      "bytes": 70843,
+      "gitBlob": "4a4acf742f6fc74139768cfafe317de34effbe00",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/evidence/player-render.json",
+      "bytes": 577,
+      "gitBlob": "7831ba6b82fb7cc82b3e01c8f1ac489dbdd9175c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/index.html",
+      "bytes": 3304,
+      "gitBlob": "036407d448da8480b5d736f648cef341f0697446",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/manifest.json",
+      "bytes": 3402,
+      "gitBlob": "fd84da6581a8bef14edb23264a50987001947fc9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/player.js",
+      "bytes": 2339,
+      "gitBlob": "0275d0314cb674fd7ad6ab1c9a8ac336f6d67797",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/poses.webp",
+      "bytes": 731068,
+      "gitBlob": "042841a8edfbfe59f1ab2a5ea8bb312a245290b4",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/qa_frames.py",
+      "bytes": 2321,
+      "gitBlob": "7dc4dc9cb5d290f04c16197d1d8e5fe39e6e0bfc",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/render_player.cjs",
+      "bytes": 3441,
+      "gitBlob": "98de5f0465a9747f7f856f59a181fa6f7edd0c64",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/sources/lowering-eight.png",
+      "bytes": 1320553,
+      "gitBlob": "4c69b3eed10793f1551e6f25f79b37325c0f73b1",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/timeline.js",
+      "bytes": 1981,
+      "gitBlob": "17c67a6b88d6aa7c387f1d5190d0f065ce856de2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7.4/validation.json",
+      "bytes": 1281,
+      "gitBlob": "5af0d204a1d006b134206b94ab7b99e48cdd03b3",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/README.md",
+      "bytes": 2915,
+      "gitBlob": "60b49996f5f4cf09bbc2cb792aa34316ef6b86d5",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/evidence/floor.mp4",
+      "bytes": 100481,
+      "gitBlob": "fa40dfd3a0fb4ced58def32e22bfbddcc5dbbc85",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/evidence/rest.mp4",
+      "bytes": 117418,
+      "gitBlob": "218c8426cb4a63927f1d436199050dcdb91cb46b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/evidence/speech.mp4",
+      "bytes": 57914,
+      "gitBlob": "670d5acc56b958f37f8534d9d7679197800fe6c7",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/floor-mid.webp",
+      "bytes": 166612,
+      "gitBlob": "cf0ac161c812a58a387cc8c5bcf67cb7ec13ff37",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/floor.webp",
+      "bytes": 201812,
+      "gitBlob": "7b4ff8a11e7d5509d5ac0cc73bd403fcae288b9d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/index.html",
+      "bytes": 3128,
+      "gitBlob": "e3696deb0f3de4cf355382d295ea885b9c0fd3e0",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/manifest.json",
+      "bytes": 33954,
+      "gitBlob": "8a205f1b611b3bdecfdad493e85fa66cb9ef3b8b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/player.js",
+      "bytes": 4716,
+      "gitBlob": "9292f4bfb50f3c8a9008aee50f096cc46308bcfb",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/rest-mid.webp",
+      "bytes": 259920,
+      "gitBlob": "cde5ef24fe6f4aa9ed7336b7c7f374777f322126",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/rest.webp",
+      "bytes": 302872,
+      "gitBlob": "fb6657a87726757a11b12cdeb2ae5114367780e7",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/source/build.py",
+      "bytes": 5181,
+      "gitBlob": "eabb43e972011cdba6f542d37880f9606489d44b",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/source/build_player.py",
+      "bytes": 4167,
+      "gitBlob": "3fe05afa19ee34be817ce9139715671782b88ddc",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/source/interpolate.py",
+      "bytes": 2509,
+      "gitBlob": "035ccb3244cfa6885332cd4b91d76be1d1ffd4e6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/sources/a_polished_high_resolution_2d_cartoon_sprite_shee.png",
+      "bytes": 1753471,
+      "gitBlob": "1264308d109ef7e11bd3a47100ce264e0eec983c",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/sources/dino_s_cozy_rest_cycle_sprite_sheet.png",
+      "bytes": 1422570,
+      "gitBlob": "f1cddd8c0d75afcb9b19ddc7f1a2cd360b2f1d2f",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/sources/dino_s_speaking_animation_sprite_sheet.png",
+      "bytes": 1629028,
+      "gitBlob": "81a7872c0ed08317fc400bd8e6749bb2c582498e",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/speech.webp",
+      "bytes": 192100,
+      "gitBlob": "2f365f2e0ca27aceb2866f53b42965edfb4136a2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/test_render.py",
+      "bytes": 5432,
+      "gitBlob": "9d2e90365ef009500a1d346a8df37c96b5cd4d40",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.7/validation.json",
+      "bytes": 1864,
+      "gitBlob": "b7db3fd618a2834e30a3a94419ae069993d4af3d",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/PROMPTS.md",
+      "bytes": 4066,
+      "gitBlob": "1fbd6024a94aec703ac7c44b09ba5cec0d892554",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/README.md",
+      "bytes": 3848,
+      "gitBlob": "cd1109a65daa3df81e64ed6997711440dbe91376",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/build.py",
+      "bytes": 6774,
+      "gitBlob": "cd43c440ae049e0bde3a0226715a45ac7318b2ec",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/chapter-controls.json",
+      "bytes": 610,
+      "gitBlob": "1094a7088cf7658c016907533d354a27e64feea9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/contact.jpg",
+      "bytes": 276076,
+      "gitBlob": "df39f7781c8e8e5abe5707eacae431da3f5240cd",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/face-crops.jpg",
+      "bytes": 438532,
+      "gitBlob": "1d6bcd81bb3871e315476abd7196bc8820bf26a9",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/hosted-review.json",
+      "bytes": 1503,
+      "gitBlob": "2d3fd25a07801cece706742fdc4b78c8f670c894",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/joint-feet-crops.jpg",
+      "bytes": 451518,
+      "gitBlob": "4bd6a60f67d4e6326fea71f34b7576692b6efe39",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/player-contact.jpg",
+      "bytes": 311486,
+      "gitBlob": "fdef741b5641310b5ad1eb725fa699d9c6a03259",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/player-preview.mp4",
+      "bytes": 314154,
+      "gitBlob": "4dd6523bafbdc43c2c0a4196fb879f66e9c40d28",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/evidence/player-render.json",
+      "bytes": 578,
+      "gitBlob": "6e666f381a5b4e2cb7d0ea878e3ab40ea36a4ed6",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/index.html",
+      "bytes": 3640,
+      "gitBlob": "d36be08af40b39873121feb853e263c448d84471",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/manifest.json",
+      "bytes": 8688,
+      "gitBlob": "44e0e3a2d218ad27174f4c2fa1789fb674254d71",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/player.js",
+      "bytes": 2423,
+      "gitBlob": "2d2574cdc89eaa1d97a4cbac7eb7ce6fcfb8b6ff",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/poses.webp",
+      "bytes": 2282204,
+      "gitBlob": "80a1fa25e9f62c7a53d85f729b57e9b99223f1de",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/qa_controls.cjs",
+      "bytes": 2783,
+      "gitBlob": "c1e8fa9cef7006e277f245350d1e6d19c16107c2",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/qa_frames.py",
+      "bytes": 2322,
+      "gitBlob": "2e59e28cc8abdb890f1d7d1fdb88dfe4d52ae7ee",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/render_player.cjs",
+      "bytes": 3463,
+      "gitBlob": "3b9a5b7764035f5c70d8c8fd4207e4d032cb7949",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/sources/stand-to-support.png",
+      "bytes": 1037219,
+      "gitBlob": "817ced0115bd36d27b0fdec4b89a424001037d11",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/sources/support-to-standing.png",
+      "bytes": 1041717,
+      "gitBlob": "e6810f7a28e68ff53d1ff28e0e8220b918ede32a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/studies/rise-white-background.png",
+      "bytes": 2103342,
+      "gitBlob": "aa23af3a8df7fc4517d4495d9fbd92001a1aa503",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/studies/sit-background-halo.png",
+      "bytes": 2320476,
+      "gitBlob": "5aa3ebc5743151ca8a1ccc0fe567d54cce740d4a",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/timeline.js",
+      "bytes": 6273,
+      "gitBlob": "10948daeed501e9dc6c50f4ee721063b913fea33",
+      "mode": "100644"
+    },
+    {
+      "path": "releases/v0.8.0/validation.json",
+      "bytes": 2867,
+      "gitBlob": "469c10627c5c79749a198a0d1a3a46584e4c8dad",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/manifest.json",
+      "bytes": 1659,
+      "gitBlob": "d4c4219602bd825aad77a45983b7944d01fb7c76",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/DINO_v0.9.1_speech_study_source.png",
+      "bytes": 1631223,
+      "gitBlob": "2a31448216249a41dbcb6272ecd5ef738ee00391",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/DINO_v0.9.1a_manifest.json",
+      "bytes": 3105,
+      "gitBlob": "bdd0ee7e7c50c3bb4ddb21f85b8c20f8e7966ab9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/README.md",
+      "bytes": 740,
+      "gitBlob": "916c5a40e43e9fa79c6d74bff0ca71e0f90ef3d3",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/REFINEMENT_RECOVERY.md",
+      "bytes": 979,
+      "gitBlob": "34fac5130732cd6a11e59172307c551a1125a35a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/build_dino_talk.py",
+      "bytes": 4142,
+      "gitBlob": "53b548e883cd39671fc1ff54894f95345b0a4ae7",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/recovery.json",
+      "bytes": 566,
+      "gitBlob": "7027e0faf92cec75f023ad1b8bd663b763ffd1fa",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.1-speech/recovered/refine_dino_speech.py",
+      "bytes": 3450,
+      "gitBlob": "3d7acec4caccf5d977d84269df893a1ab0d488c5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_v0.9.1a_stable_poses.png",
+      "bytes": 477283,
+      "gitBlob": "abd88b24bfaebcb26ab2b9c68de7a7813d766c2f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_v0.9.2_voice_manifest.json",
+      "bytes": 17940,
+      "gitBlob": "72b8bf997088ccc788e6972617e19001aa13b643",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_voice_A.mp3",
+      "bytes": 44108,
+      "gitBlob": "929ec28c0a73c3bceb8322b5de7c314e846bf79e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_voice_A_contact.png",
+      "bytes": 148544,
+      "gitBlob": "866df41ba8e938f8ec38829c85e232b49dbc21dd",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_voice_A_talking_preview.mp4",
+      "bytes": 86390,
+      "gitBlob": "4ee3019872ccfe555a4bb09266f08f95bfec9625",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_voice_B.mp3",
+      "bytes": 38924,
+      "gitBlob": "b73330e6106e6e6df83f5ad5bc6aad8fa9eca7c4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/DINO_voice_C.mp3",
+      "bytes": 51884,
+      "gitBlob": "96921c4eb55c1ca6d5f4cd8d036ad8e0359fa835",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/README.md",
+      "bytes": 1084,
+      "gitBlob": "156c9bf224f78c37aebca14790375da7f25ac3d0",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/dino_voice_cast.py",
+      "bytes": 2891,
+      "gitBlob": "985fafd156db806f602ea2230c86180504b6e451",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/dino_voice_preview.py",
+      "bytes": 2557,
+      "gitBlob": "23126404d9f3a744b788b105ca3c3127e0343e11",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/index.html",
+      "bytes": 1169,
+      "gitBlob": "fdb7c2e669f04b89ca41586a0018bb870c54fc53",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.2-voice/voice_transfer_inventory.json",
+      "bytes": 977,
+      "gitBlob": "f789468cd9e358b2dd012e8602d182d6faf1150c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.3-neural/index.html",
+      "bytes": 2138,
+      "gitBlob": "1b02db6cce3d0f92a6cff107113d633a2d2ec3a6",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.3-neural/spec.mjs",
+      "bytes": 908,
+      "gitBlob": "49503f11665fb227c82ec1917c9c8219347967bd",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.3-neural/studio.mjs",
+      "bytes": 4802,
+      "gitBlob": "7a8f36b74ed5518356b13eb7462643afdad0689b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/README.md",
+      "bytes": 4358,
+      "gitBlob": "41e590660d7d2ee87445e8b8dac8b7696b61304a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/asset-inventory.json",
+      "bytes": 22077,
+      "gitBlob": "e1d1fb01c6e88e5e6b625b41438153ceac91ef63",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-1.mp3",
+      "bytes": 23060,
+      "gitBlob": "069fa8de6967c770a747f07826b49c4d592c85da",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-1.wav",
+      "bytes": 133244,
+      "gitBlob": "5897b435ff4dd8019ab3fba213b43423e61c9eba",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-2.mp3",
+      "bytes": 12092,
+      "gitBlob": "77c94f9ed3bf777325f157908154af8b386fb520",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-2.wav",
+      "bytes": 87644,
+      "gitBlob": "7d6386cabb4c8aab76adbb65dd517808a4971f51",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-3.mp3",
+      "bytes": 21212,
+      "gitBlob": "f8e4299e4b45a6b3fc67de1d53b447c378724db9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-3.wav",
+      "bytes": 124844,
+      "gitBlob": "c1e1696391a99fda7e7738fb823479996a76dac8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-4.mp3",
+      "bytes": 16628,
+      "gitBlob": "d25e2f449891bf812debe955ce473f90b792787a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-4.wav",
+      "bytes": 105644,
+      "gitBlob": "70bc9a52b8bb714f68d0697d13436a46a8606a65",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-5.mp3",
+      "bytes": 25460,
+      "gitBlob": "84fcd4333406c4de425ac594b5ba308db9207003",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_fenrir-5.wav",
+      "bytes": 148844,
+      "gitBlob": "83cea80b013f29235a2800d64c698fd5db1e9a53",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-1.mp3",
+      "bytes": 25148,
+      "gitBlob": "82f69b464496a35afea0f84cf9094149bc93f071",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-1.wav",
+      "bytes": 140444,
+      "gitBlob": "b28bda40e81b87e72c7646ed63f77fe362c563de",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-2.mp3",
+      "bytes": 18116,
+      "gitBlob": "f6b899c98dd1818043bdc9909b550f84c4f40680",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-2.wav",
+      "bytes": 102044,
+      "gitBlob": "59d87dacdf51affc5e58ada8bba3050667fc444f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-3.mp3",
+      "bytes": 23564,
+      "gitBlob": "a507bb747ea9266194201f11b1cd1029b4b04c1f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-3.wav",
+      "bytes": 130844,
+      "gitBlob": "6983072d704c0758179fa19078966045baeb5655",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-4.mp3",
+      "bytes": 21764,
+      "gitBlob": "1ed5ba0099104eb491f829ef9b8205ed75e59821",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-4.wav",
+      "bytes": 114044,
+      "gitBlob": "6c50cee002c624c69da7405c40fde008bd006a8b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-5.mp3",
+      "bytes": 28580,
+      "gitBlob": "9514e6cce71ca5bd7f393a2ce3c363895848fa12",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_liam-5.wav",
+      "bytes": 154844,
+      "gitBlob": "78163361f57d8b2e8a239e35fab27ac05d9102f6",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-1.mp3",
+      "bytes": 25628,
+      "gitBlob": "9f38b6f2144625ca8c9d83969f0d1d9cea62a7b5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-1.wav",
+      "bytes": 136844,
+      "gitBlob": "31597c72a7bc30fd684cc054af5dd136f050f732",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-2.mp3",
+      "bytes": 12044,
+      "gitBlob": "4d27d87853d646077360fc63ff2d3add32a9058e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-2.wav",
+      "bytes": 81644,
+      "gitBlob": "b457b7b920dbdde8bcea861c7b8546e585976696",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-3.mp3",
+      "bytes": 22172,
+      "gitBlob": "b2e8ee9d6c1730972a1a84e8a07b21b544e188c1",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-3.wav",
+      "bytes": 127244,
+      "gitBlob": "ee52780a799caa6cb67e0edb3c63ea317c55e090",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-4.mp3",
+      "bytes": 19100,
+      "gitBlob": "ce1bdb4d85bb321dcad41706674408713d9f47b0",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-4.wav",
+      "bytes": 104444,
+      "gitBlob": "869fee50e947aed47ede27870bbca782648a4e11",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-5.mp3",
+      "bytes": 26444,
+      "gitBlob": "5251a38613c0268613cd5c284b5feb97fa5f7703",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/audio/am_puck-5.wav",
+      "bytes": 150044,
+      "gitBlob": "f767d9ee811c46f0f80574ecc2fc0cc4e1228356",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_fenrir-contact.jpg",
+      "bytes": 211742,
+      "gitBlob": "889fda1f7e7a7ea9b66bdc85de7d1ea75da0debb",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_fenrir-poster.jpg",
+      "bytes": 35304,
+      "gitBlob": "f995fe0777b2517de15eeba69cc5f1a8426ea43f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_fenrir-render.json",
+      "bytes": 32265,
+      "gitBlob": "aee2edd38f7ae97f80ab94066aba8cecaaea024b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_liam-contact.jpg",
+      "bytes": 211433,
+      "gitBlob": "af24dd698f280ad33fee931f530f46ee73259533",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_liam-poster.jpg",
+      "bytes": 35196,
+      "gitBlob": "b54209053ab4d5d6fe355c9ff7c77f7f3108cfc1",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_liam-render.json",
+      "bytes": 33941,
+      "gitBlob": "a41cc23b6cf9c9f21adbd5cb25235d81aad20f9f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_puck-contact.jpg",
+      "bytes": 211287,
+      "gitBlob": "16eb619b585fe4fc28b06750d32b7077e8169383",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_puck-poster.jpg",
+      "bytes": 35230,
+      "gitBlob": "adaac790e9089b3bdfa743512b7b22a05374ce94",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/am_puck-render.json",
+      "bytes": 32267,
+      "gitBlob": "d07f41c25da16141afb96985f8e362254c14a9ab",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/audio-validation.json",
+      "bytes": 7961,
+      "gitBlob": "0920d5b593211133559fb8f436d135927eb60de4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/execution-notes.md",
+      "bytes": 1318,
+      "gitBlob": "0455bda3d061be0f6855f7f769105fbadc55f456",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/first-synthesis.log",
+      "bytes": 1035,
+      "gitBlob": "6d2183b52a3d8b35ff96a0ecf66b3c993b0ac436",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/git-verification.json",
+      "bytes": 21712,
+      "gitBlob": "26082c3af25f2e30f27a40b1767be14e84813b7b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/hosted-review.json",
+      "bytes": 2270,
+      "gitBlob": "1adc53acf73b949fdcb4e60fbaaf7248ec47ed38",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/evidence/mobile-check.html",
+      "bytes": 970,
+      "gitBlob": "6ffc5b07c96e891b0cbb114af53795a004ad4eff",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/index.html",
+      "bytes": 3293,
+      "gitBlob": "57392afb9ce305f78bcd009b8db0e726dc5efada",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/manifest.json",
+      "bytes": 5193,
+      "gitBlob": "bdb3c97ab4072e9d5b41df18cbd4e84fb678efa9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_fenrir-1.wav",
+      "bytes": 133244,
+      "gitBlob": "ed91fb6b7ccfd8b31f2ba23cda617776c14d70be",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_fenrir-2.wav",
+      "bytes": 87644,
+      "gitBlob": "97adc0000260084e5f75d1653f471119da8c9f17",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_fenrir-3.wav",
+      "bytes": 124844,
+      "gitBlob": "4ba7173c6916194683f44d2e1ed2fe466a675453",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_fenrir-4.wav",
+      "bytes": 105644,
+      "gitBlob": "8e99e22f9c39fcefdb827969b6a73238324be533",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_fenrir-5.wav",
+      "bytes": 148844,
+      "gitBlob": "85e41eab12632e298232423d68db14ec8f8c60c8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_liam-1.wav",
+      "bytes": 140444,
+      "gitBlob": "e3fa43d1676f29e277ec1351ab4985f2c0eff501",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_liam-2.wav",
+      "bytes": 102044,
+      "gitBlob": "5a7dcfcd9c8b66cc6b72963a25a9f21e5b836807",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_liam-3.wav",
+      "bytes": 130844,
+      "gitBlob": "a708d28176d1a92ed71f59fdaf8b29e47ad9c034",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_liam-4.wav",
+      "bytes": 114044,
+      "gitBlob": "386dd56602d6453db467712bd6f3cd45c7539f13",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_liam-5.wav",
+      "bytes": 154844,
+      "gitBlob": "42fab01667394d312d1fec2201c9c07ce7705aa2",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_puck-1.wav",
+      "bytes": 136844,
+      "gitBlob": "f12b9f72445e7b2385201b4d0270e25bcf1592f5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_puck-2.wav",
+      "bytes": 81644,
+      "gitBlob": "9cf5ef91b5eb22ec23aad71ef2ff30303d880e7d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_puck-3.wav",
+      "bytes": 127244,
+      "gitBlob": "c62fe87631ff54e1c03b94ea92ce04cc9883c607",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_puck-4.wav",
+      "bytes": 104444,
+      "gitBlob": "dd59e1ed9f591bfc1272ac752e5b2f5dce6950bd",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/masters/am_puck-5.wav",
+      "bytes": 150044,
+      "gitBlob": "3529d78216b8efe3e3a622736f300a8aa0c527f1",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/previews/am_fenrir.mp4",
+      "bytes": 293735,
+      "gitBlob": "c2c59053da9e80c5d9bc0b6f3769162590713f64",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/previews/am_liam.mp4",
+      "bytes": 327088,
+      "gitBlob": "b13e2f8de38a25c3dcbb4b37760e8267315602c9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/previews/am_puck.mp4",
+      "bytes": 295910,
+      "gitBlob": "9bdb7723104c3f9ea6e43b4281d3d60f50818547",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/.gitignore",
+      "bytes": 21,
+      "gitBlob": "1982fdba88af4aa60a0b28711ca665358b309606",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/finish.py",
+      "bytes": 6206,
+      "gitBlob": "05f2ddec05fc84593503633baa857644aa91b939",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/generate.mjs",
+      "bytes": 3033,
+      "gitBlob": "394fcf3cf5370ea7eae3fbe67cd45ba4264f73e4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/model-lock.json",
+      "bytes": 1214,
+      "gitBlob": "6597f0f5143cd29d4b54493bba6bb10b4f20a43f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/package-lock.json",
+      "bytes": 36181,
+      "gitBlob": "a1f7f28e0ac2036b24f2d47e8455c75fd2ed3565",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/package.json",
+      "bytes": 309,
+      "gitBlob": "07b810b1812db709763aa79844d8cd7826a8b7b2",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/production/prepare.py",
+      "bytes": 862,
+      "gitBlob": "b48c39a2c62262f798a50f81bfc52fb5bb7994bb",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/review.css",
+      "bytes": 3890,
+      "gitBlob": "a775237d1f429c86170809e44793832fbc1c5eb5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/review.mjs",
+      "bytes": 5290,
+      "gitBlob": "af6d5e68a297b450a175871a509cc1ed63a768ae",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/spec.json",
+      "bytes": 1021,
+      "gitBlob": "01975b50226333ae9a4e73398708d69a786842f5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_fenrir-1.json",
+      "bytes": 5110,
+      "gitBlob": "3ed336b622edd6c2b740311666d384a9e60ef062",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_fenrir-2.json",
+      "bytes": 2945,
+      "gitBlob": "a18fbe59c060053e594fd900abbb7721dca3c5ed",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_fenrir-3.json",
+      "bytes": 4790,
+      "gitBlob": "d70a4bdfb48c638f060873aaf84dd4aecdd7dd1a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_fenrir-4.json",
+      "bytes": 3165,
+      "gitBlob": "3ac109b0a47a41c86945d0b31b01744f7b7ed097",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_fenrir-5.json",
+      "bytes": 6318,
+      "gitBlob": "3d280460cf0be5e9c1162b943ad2d7d53baf329e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_liam-1.json",
+      "bytes": 5108,
+      "gitBlob": "2c9ac2c56910ab85acc8399339336f36c0563c6e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_liam-2.json",
+      "bytes": 2944,
+      "gitBlob": "f76b7dbd7e8e887e8ccacd89fae4f1ce1b0175fd",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_liam-3.json",
+      "bytes": 4790,
+      "gitBlob": "e466dbcbf57ac14688be8d5ca8573ae9962c213c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_liam-4.json",
+      "bytes": 3161,
+      "gitBlob": "fafd707472c286093f396308ceb7d370264b8288",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_liam-5.json",
+      "bytes": 6314,
+      "gitBlob": "5707c41cf9e0b9d35bea0ecf373e6dfa6f614a5c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_puck-1.json",
+      "bytes": 5198,
+      "gitBlob": "2eeda6fbc421c7a1041c550c53ae9e7fd583a698",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_puck-2.json",
+      "bytes": 2939,
+      "gitBlob": "f6357e493ca843a42436d47bd6254f576be2318d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_puck-3.json",
+      "bytes": 4781,
+      "gitBlob": "41d8fa902f8512bad6b2bd3c14ab7785aadcc9b8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_puck-4.json",
+      "bytes": 3158,
+      "gitBlob": "834e7f2f3e3a54c63553acbeaa2402a2c64e5597",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.4-auditions/timing/am_puck-5.json",
+      "bytes": 6313,
+      "gitBlob": "8e9e53a63d5dbe68a8382ca32e7a7c3c1cb48a0a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/README.md",
+      "bytes": 4893,
+      "gitBlob": "b9a9d4be4dfc0bc1a655b968c80c0f5a8b504651",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/asset-inventory.json",
+      "bytes": 19869,
+      "gitBlob": "1c6048bb5be067dd4da32b28e2cf358bcd49f603",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-1.mp3",
+      "bytes": 34172,
+      "gitBlob": "96852ed525b6f8aeccfaf599e1fa296e3f25fd3e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-1.wav",
+      "bytes": 186044,
+      "gitBlob": "7c86c6ce5bdac5c23d8f11e7ba2a242cdbbadd4f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-2.mp3",
+      "bytes": 52724,
+      "gitBlob": "9293274f0d1abcf8ef77d9943da8808ba79b4797",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-2.wav",
+      "bytes": 280844,
+      "gitBlob": "be8b80d2da04ce903fdfb828a81bfe02ea2a65f4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-3.mp3",
+      "bytes": 34988,
+      "gitBlob": "0dbbbe7e3a91a3a7abff255663e9343c18c008f6",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-3.wav",
+      "bytes": 198044,
+      "gitBlob": "e9d6465e3bd18051dc76b560ad34080c025c352e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-4.mp3",
+      "bytes": 39188,
+      "gitBlob": "5947fcfd12a9eebaacdf38055a9a2155ee771e10",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-4.wav",
+      "bytes": 223244,
+      "gitBlob": "453c95987a6d70eae584e29172731e1e8465c0d9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-5.mp3",
+      "bytes": 26252,
+      "gitBlob": "e5d132b4b78a43ed919644f466b792e0a6be3f8b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/am_fenrir-5.wav",
+      "bytes": 160844,
+      "gitBlob": "f661aa13425d47e6325d9dfd2b3ac6db5aa52e67",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-1.mp3",
+      "bytes": 34364,
+      "gitBlob": "5a8baa0b2fca4d5b8d8a6a92d7bc2ee251dc6037",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-1.wav",
+      "bytes": 194444,
+      "gitBlob": "898bdd44918ddb56ddf85bda0c86cccb0db559a9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-2.mp3",
+      "bytes": 51932,
+      "gitBlob": "bf57a3b4563378a63a45b7b209108bd54fa8cde5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-2.wav",
+      "bytes": 288044,
+      "gitBlob": "aa738d4837dc44123d1f450eceb65b343cf2c6a3",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-3.mp3",
+      "bytes": 36572,
+      "gitBlob": "8f22a148536b7b6ae6525d0f8ec8d24ba753bae0",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-3.wav",
+      "bytes": 205244,
+      "gitBlob": "9e244415d2980838fb2b14509f5c55d440930d79",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-4.mp3",
+      "bytes": 40772,
+      "gitBlob": "bd92c9a45334aa84e300a137ab6f6fbfbb6b58cc",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-4.wav",
+      "bytes": 236444,
+      "gitBlob": "2078c38a7577a52d19b5a357f008331ea13d4aba",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-5.mp3",
+      "bytes": 27548,
+      "gitBlob": "a2f755170342d820770b8f03078a58c433a66bd5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_michael_70_30-5.wav",
+      "bytes": 166844,
+      "gitBlob": "3451957e59f6400cc39258da4c22c0d7cf735fc4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-1.mp3",
+      "bytes": 33860,
+      "gitBlob": "fb2b066c6c55e562a63be9642b5fa281d4673607",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-1.wav",
+      "bytes": 184844,
+      "gitBlob": "aa6885f2b20bf12f3d3ea5cd7cc410a633485598",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-2.mp3",
+      "bytes": 52868,
+      "gitBlob": "29885234710326f09e703812c5331e454a2cceef",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-2.wav",
+      "bytes": 279644,
+      "gitBlob": "f4375aa38f52eb81ee7847fc4b7350f493147c0b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-3.mp3",
+      "bytes": 35348,
+      "gitBlob": "32a3789a18258b9a05197d8febaeb783d4513ca4",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-3.wav",
+      "bytes": 196844,
+      "gitBlob": "f85dcef9543fac40328614d41cabf5762823ff69",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-4.mp3",
+      "bytes": 39284,
+      "gitBlob": "2d7d68f6e75b53463c046ae4756e491364b223df",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-4.wav",
+      "bytes": 222044,
+      "gitBlob": "e0e62d981f5143a1a873116539ac8224b808dacf",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-5.mp3",
+      "bytes": 27068,
+      "gitBlob": "282a6804ceb17fa0d34937c699f789bc22530585",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/audio/dino_fenrir_puck_75_25-5.wav",
+      "bytes": 159644,
+      "gitBlob": "ebf13573cba1b9b5f35d0a7aa543d3c72d7cd36c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/am_fenrir-contact.jpg",
+      "bytes": 223461,
+      "gitBlob": "0b5c006f269a29929503af8155ba19dacb56c8bf",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/am_fenrir-poster.jpg",
+      "bytes": 34671,
+      "gitBlob": "e3732d621193ce5109bf43bd7b2af721e9f50a13",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/am_fenrir-render.json",
+      "bytes": 50212,
+      "gitBlob": "b9463a0b4a0698572a6e531d7faddddeee2c7038",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/audio-validation.json",
+      "bytes": 8134,
+      "gitBlob": "f809ee0587b5ef856213b397e1d50ff0f5e4e787",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_michael_70_30-contact.jpg",
+      "bytes": 230374,
+      "gitBlob": "62bcf4ba405e5518fa8c10facb00b453cc0e251d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_michael_70_30-poster.jpg",
+      "bytes": 35721,
+      "gitBlob": "be3256dbbe85912baed188eabc1bcf5ec18fc2f1",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_michael_70_30-render.json",
+      "bytes": 51865,
+      "gitBlob": "4670c85f8b28bf1f0a23bba60d8baca471e718f9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_puck_75_25-contact.jpg",
+      "bytes": 228746,
+      "gitBlob": "76c65936957201fa9bed1fd79918068293caa26b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_puck_75_25-poster.jpg",
+      "bytes": 35413,
+      "gitBlob": "83984b21cf10e4207bf316948b17c7bae8b37b5e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/dino_fenrir_puck_75_25-render.json",
+      "bytes": 49977,
+      "gitBlob": "b9dd45367f24f29fc25a5e62ee758fd4be3e6b30",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/execution-notes.md",
+      "bytes": 1242,
+      "gitBlob": "e253161c571a9cca922fc37fe33fbbb099b237a8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/first-gate.json",
+      "bytes": 209,
+      "gitBlob": "d708982da75f0bfc8f85aaec7a6b857233e19b1a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/git-verification.json",
+      "bytes": 19748,
+      "gitBlob": "da870d4e7f5dc74715d33c0fef87bdbe155b04fb",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/hosted-review.json",
+      "bytes": 2583,
+      "gitBlob": "844524e93c8c3548f2cf4023ddc49f4c880387de",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/mobile-check.html",
+      "bytes": 970,
+      "gitBlob": "6ffc5b07c96e891b0cbb114af53795a004ad4eff",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/evidence/selection-notes.md",
+      "bytes": 1600,
+      "gitBlob": "fdaad5876b40b8e27d5d4b37efb2696df42d7431",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/index.html",
+      "bytes": 3559,
+      "gitBlob": "48d218367ee5bcf81993e81636a6975ebfa16656",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/manifest.json",
+      "bytes": 6682,
+      "gitBlob": "fbf92e0a408a0f03187ea3b2a4dad8fd3993a2c9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/previews/am_fenrir.mp4",
+      "bytes": 534336,
+      "gitBlob": "88df6ba894b6fe7f6e92a908d4914b27606249da",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/previews/dino_fenrir_michael_70_30.mp4",
+      "bytes": 552167,
+      "gitBlob": "af4184a989e91e7e5b38a22904462042ac572dc8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/previews/dino_fenrir_puck_75_25.mp4",
+      "bytes": 532155,
+      "gitBlob": "1ce9d3ea42d0377680da1273795f683eeae30e5d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/.gitignore",
+      "bytes": 20,
+      "gitBlob": "8a5db08c226da19aa3f3dd11637a861e0a56e45b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/blend-lock.json",
+      "bytes": 1382,
+      "gitBlob": "7b120e66a0c00e9c5f1a8abaa7d76c80312a34c7",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/blend.py",
+      "bytes": 1559,
+      "gitBlob": "c1120be4eaaf3ee3a246c6e15ef1f41152421f12",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/finish.py",
+      "bytes": 6163,
+      "gitBlob": "cfd2f025b714c0c819e910ab11effa383282b988",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/generate.mjs",
+      "bytes": 4034,
+      "gitBlob": "94200eef3ed2d88689788e59826d5c32c4e27700",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/model-lock.json",
+      "bytes": 1217,
+      "gitBlob": "71361d266a10198eafd4d4c662c026a1e30ef4fa",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/package-lock.json",
+      "bytes": 36181,
+      "gitBlob": "a1f7f28e0ac2036b24f2d47e8455c75fd2ed3565",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/package.json",
+      "bytes": 309,
+      "gitBlob": "07b810b1812db709763aa79844d8cd7826a8b7b2",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/prepare.py",
+      "bytes": 862,
+      "gitBlob": "b48c39a2c62262f798a50f81bfc52fb5bb7994bb",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/voices/dino_fenrir_michael_70_30.bin",
+      "bytes": 522240,
+      "gitBlob": "f424ea4f6f065d2676e77f57311647bc6de1e38e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/production/voices/dino_fenrir_puck_75_25.bin",
+      "bytes": 522240,
+      "gitBlob": "883277125eceff3136e457d6f7e872ef0d4ee2e8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/review.mjs",
+      "bytes": 5421,
+      "gitBlob": "602c41f987e15b81e6a1a892003b0fdfcbedf021",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/spec.json",
+      "bytes": 1660,
+      "gitBlob": "3fd6142bee85ebf2383e4ba88cdd868559aeb493",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/am_fenrir-1.json",
+      "bytes": 7498,
+      "gitBlob": "422dee31de65b543476d422982fbb1d1339f914f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/am_fenrir-2.json",
+      "bytes": 10324,
+      "gitBlob": "0f3ac3984c3d148d094c5cb59d60c23a683562de",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/am_fenrir-3.json",
+      "bytes": 7509,
+      "gitBlob": "3377273f4130b70d48b61efa79069278cf02c24e",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/am_fenrir-4.json",
+      "bytes": 9136,
+      "gitBlob": "0620f63270e2529ec4223907501481991df58cf5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/am_fenrir-5.json",
+      "bytes": 5554,
+      "gitBlob": "10b101fb7d7f75b5633ee29965a46226179c969d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_michael_70_30-1.json",
+      "bytes": 7565,
+      "gitBlob": "df345580bbed05fb8d86d9ee2cb60edd5dc96ae7",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_michael_70_30-2.json",
+      "bytes": 10396,
+      "gitBlob": "72a647d90b673f21e90e9cbfc2daab3df8267b01",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_michael_70_30-3.json",
+      "bytes": 7579,
+      "gitBlob": "54d5fa54744369ca6c23b328be1ca04f3193f894",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_michael_70_30-4.json",
+      "bytes": 9203,
+      "gitBlob": "84e2cb6ff91f0588866259c9de029670d38ab2b9",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_michael_70_30-5.json",
+      "bytes": 5623,
+      "gitBlob": "0f537d45654765e8d8c14d1ffc764b739971b345",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_puck_75_25-1.json",
+      "bytes": 7553,
+      "gitBlob": "78940edbb3f8dd45fbd3da4c6e93860e6c51cb27",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_puck_75_25-2.json",
+      "bytes": 10379,
+      "gitBlob": "d4cf77af718d8b1e12e9b411c7c52924c35b68c3",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_puck_75_25-3.json",
+      "bytes": 7564,
+      "gitBlob": "1a0149a36245ac907008048c68bba70873a2459d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_puck_75_25-4.json",
+      "bytes": 9191,
+      "gitBlob": "2cb78ef57eba8310995b957d242b735239990f48",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.5-mentor/timing/dino_fenrir_puck_75_25-5.json",
+      "bytes": 5611,
+      "gitBlob": "1622ff99529195a2236aa1afef40def200ad32e7",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/README.md",
+      "bytes": 3229,
+      "gitBlob": "791e6ac28a4baf483d621c9261a81753603d6a8c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/SCRIPT.md",
+      "bytes": 650,
+      "gitBlob": "2606ec29247bf362e4c3ba28c16197af6e087b63",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/asset-inventory.json",
+      "bytes": 5796,
+      "gitBlob": "4049337611dd45650757704e5093b625ebc973ab",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/audio/dino_fenrir_michael_70_30-1.wav",
+      "bytes": 489644,
+      "gitBlob": "e96b841eae3145e8f4c74a3cfe0e32d4276cfd2f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/audio/dino_fenrir_michael_70_30-2.wav",
+      "bytes": 348044,
+      "gitBlob": "f2523152c7ba0a400b1301c6566b57f4a861bab0",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/audio/dino_fenrir_michael_70_30-3.wav",
+      "bytes": 540044,
+      "gitBlob": "07c6157b28cc3de18986c5ce1a44dee08295afee",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/contact.jpg",
+      "bytes": 289271,
+      "gitBlob": "51e6bcf73fc4113a8da8f15766287a274b541334",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/execution-notes.md",
+      "bytes": 1097,
+      "gitBlob": "88bec6979b35a8847503f97e7ef205ef0fcb2550",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/git-verification.json",
+      "bytes": 5634,
+      "gitBlob": "04f607596e5863c9900edc85a7b2f9928c81777f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/hosted-review.json",
+      "bytes": 1771,
+      "gitBlob": "901a632e01a26f6d457af1ae0e6cc6505e49da66",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/mobile-check.html",
+      "bytes": 970,
+      "gitBlob": "6ffc5b07c96e891b0cbb114af53795a004ad4eff",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/evidence/validation.json",
+      "bytes": 37559,
+      "gitBlob": "979aaaa4e0dc17793e73c3be7491d890c10ecb81",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/index.html",
+      "bytes": 4447,
+      "gitBlob": "6fe99dc4e5888c75b6fbbf45a2ee702eb06187ab",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/media/captions.vtt",
+      "bytes": 766,
+      "gitBlob": "73ff14fa9fb7caecb4bb39e9b6a4060f3004bc48",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/media/kindness.mp3",
+      "bytes": 258884,
+      "gitBlob": "d52d5c2cfd903d67be4e4f5d640ed0f416b3fbb3",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/media/kindness.mp4",
+      "bytes": 746063,
+      "gitBlob": "9f8e1a59d1b7651f70be3791a2e44370e5111507",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/media/kindness.wav",
+      "bytes": 1483244,
+      "gitBlob": "d95e8ef42ec06ba3d4322a7ec2c96a6f33050175",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/media/poster.jpg",
+      "bytes": 56130,
+      "gitBlob": "2e9753e2379c91d0c9b18ef7faf3267db165ce81",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/performance.json",
+      "bytes": 36276,
+      "gitBlob": "c60db3e7a5b448081ff73dd777ec59eca91edc5a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/production/generate.mjs",
+      "bytes": 4089,
+      "gitBlob": "c51a5af255e0ca9b680657210db785697f395f29",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/production/scene.py",
+      "bytes": 7221,
+      "gitBlob": "14b4a462cb849f326839111d153445ad4702c1ac",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/spec.json",
+      "bytes": 1451,
+      "gitBlob": "4228ebc88098551b4a2c629149d724ad3e1aec48",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/timing/dino_fenrir_michael_70_30-1.json",
+      "bytes": 17324,
+      "gitBlob": "5420d857d61a9943aba69ccc606781e68f335260",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/timing/dino_fenrir_michael_70_30-2.json",
+      "bytes": 12837,
+      "gitBlob": "ca9c2d9fc214270d1c7fb696cc09b63dd312efa5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.6-kindness/timing/dino_fenrir_michael_70_30-3.json",
+      "bytes": 19053,
+      "gitBlob": "568ab19127657e442ea6d31772eaef0ab65b489b",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/README.md",
+      "bytes": 3170,
+      "gitBlob": "dd000fde9153c99a3bb936c8f738cb5d06b2b737",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/SCRIPT.md",
+      "bytes": 650,
+      "gitBlob": "2606ec29247bf362e4c3ba28c16197af6e087b63",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/asset-inventory.json",
+      "bytes": 6446,
+      "gitBlob": "82b439e699332318ef2c0ea17813552f5b0bd417",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/audio/dino_fenrir_michael_30_70-1.wav",
+      "bytes": 511244,
+      "gitBlob": "9d7d3a567c06b3840a6d1a2f64b16a3634d9c2fe",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/audio/dino_fenrir_michael_30_70-2.wav",
+      "bytes": 362444,
+      "gitBlob": "3106ab5fe6318d953bbb9269e520d2b52c6763ea",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/audio/dino_fenrir_michael_30_70-3.wav",
+      "bytes": 566444,
+      "gitBlob": "656d4e448c3e0eb182bc4be9fc837bdf0f26b376",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/compare.mjs",
+      "bytes": 1841,
+      "gitBlob": "eb53efca9a59174c951f572aefa52cbe4c1e201c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/contact.jpg",
+      "bytes": 286816,
+      "gitBlob": "ed3debb13621f677718646caf4c3e9799bf9aec5",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/execution-notes.md",
+      "bytes": 1194,
+      "gitBlob": "e5b8186549be8d2254bdd578c84bcd6fad30ca9c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/git-verification.json",
+      "bytes": 6335,
+      "gitBlob": "2024fd6e2897b90b03c29cfd26a589534d934d5c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/hosted-review.json",
+      "bytes": 1342,
+      "gitBlob": "5604bba3dd6e8cabdbb4ccb2f80ee9a2391a54ea",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/mobile-check.html",
+      "bytes": 970,
+      "gitBlob": "6ffc5b07c96e891b0cbb114af53795a004ad4eff",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/evidence/validation.json",
+      "bytes": 39078,
+      "gitBlob": "dc53355e6d2b599ff83ddf63bd36a9b4c4049e34",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/index.html",
+      "bytes": 5330,
+      "gitBlob": "010da3dd617a09eac5a22edfdfe8fda68e96f602",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/media/captions.vtt",
+      "bytes": 766,
+      "gitBlob": "9dc1ade3ed0618f08485b8647bf00acd41021316",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/media/kindness.mp3",
+      "bytes": 266276,
+      "gitBlob": "782065ea02e1b02987dcf091a066207f2f0c2929",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/media/kindness.mp4",
+      "bytes": 799360,
+      "gitBlob": "e8b2f81feafafaf7aa226189da808f965fb27a31",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/media/kindness.wav",
+      "bytes": 1545644,
+      "gitBlob": "95d193e9048f7238a1d8c2fe60a0abdde94da88d",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/performance.json",
+      "bytes": 36571,
+      "gitBlob": "3bdac061f9910cd8c86e318de2020b0508261ac7",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/production/blend-lock.json",
+      "bytes": 839,
+      "gitBlob": "7804d3891ec5de14dcbbf8f6fa2d333f12365a3a",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/production/blend.py",
+      "bytes": 1559,
+      "gitBlob": "c1120be4eaaf3ee3a246c6e15ef1f41152421f12",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/production/generate.mjs",
+      "bytes": 4089,
+      "gitBlob": "c51a5af255e0ca9b680657210db785697f395f29",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/production/scene.py",
+      "bytes": 7132,
+      "gitBlob": "a6ebbd066ab212dd347eb68240503e101ee6ce01",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/production/voices/dino_fenrir_michael_30_70.bin",
+      "bytes": 522240,
+      "gitBlob": "e70d647045b1edca86235151106f22f569b8c65c",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/spec.json",
+      "bytes": 1575,
+      "gitBlob": "e36acb3e4a1d84aecf0dbba854e7f028df572ca8",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/timing/dino_fenrir_michael_30_70-1.json",
+      "bytes": 17346,
+      "gitBlob": "8e291bdb122c873d94e214edb35b41e829438634",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/timing/dino_fenrir_michael_30_70-2.json",
+      "bytes": 12857,
+      "gitBlob": "eb9b3ce8381ee3eb70d10cba8130bdb9431c43a2",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.7-depth/timing/dino_fenrir_michael_30_70-3.json",
+      "bytes": 19085,
+      "gitBlob": "5291b42ad85613add766eb2b2d926c0f8b2b67d2",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.8-acting/README.md",
+      "bytes": 854,
+      "gitBlob": "e88796b2a1ceba5f3563a19e544130de553c051f",
+      "mode": "100644"
+    },
+    {
+      "path": "studies/v0.9.8-acting/acting-plan.json",
+      "bytes": 1889,
+      "gitBlob": "80ac43e49ea43f593cc36f237451440fec9f4556",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/recover_archives.py",
+      "bytes": 1720,
+      "gitBlob": "b559dc321eee9dccd0156ad5c9081046f0bce913",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/verify_v072.py",
+      "bytes": 902,
+      "gitBlob": "d3f7566738ef18d5460aef3f8448fb8fcc2dcdb7",
+      "mode": "100644"
+    }
+  ]
+}
