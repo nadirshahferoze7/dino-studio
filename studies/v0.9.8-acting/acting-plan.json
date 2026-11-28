@@ -1,0 +1,74 @@
+{
+  "status": "authored direction only; not rendered acting",
+  "voice": "DINO-voice-1.1",
+  "source": "../v0.9.7-depth/performance.json",
+  "duration": 32.2,
+  "beats": [
+    {
+      "start": 0.7500000000000001,
+      "end": 2.17,
+      "text": "Hey, friends.",
+      "acting": "welcoming greeting"
+    },
+    {
+      "start": 2.17,
+      "end": 6.7860000000000005,
+      "text": "Our time together is too precious to spend making someone feel small.",
+      "acting": "gentle emphasis"
+    },
+    {
+      "start": 6.7860000000000005,
+      "end": 11.05,
+      "text": "Making fun of someone can hurt, even when we call it a joke.",
+      "acting": "empathetic concern"
+    },
+    {
+      "start": 11.751999999999999,
+      "end": 14.571,
+      "text": "If someone feels hurt, let's stop and listen.",
+      "acting": "pause and invite listening"
+    },
+    {
+      "start": 14.571,
+      "end": 16.25,
+      "text": "We all make mistakes.",
+      "acting": "reassuring humility"
+    },
+    {
+      "start": 16.25,
+      "end": 19,
+      "text": "What matters is what we choose next.",
+      "acting": "thoughtful encouragement"
+    },
+    {
+      "start": 19.744,
+      "end": 23.973,
+      "text": "We can say sorry, make things right, and help someone feel included.",
+      "acting": "open-handed invitation"
+    },
+    {
+      "start": 23.973,
+      "end": 26.758,
+      "text": "It's never too late to choose kindness.",
+      "acting": "hopeful reassurance"
+    },
+    {
+      "start": 26.758,
+      "end": 27.645,
+      "text": "You matter.",
+      "acting": "gentle emphasis"
+    },
+    {
+      "start": 27.645,
+      "end": 28.887999999999998,
+      "text": "They matter too.",
+      "acting": "inclusive acknowledgment"
+    },
+    {
+      "start": 28.887999999999998,
+      "end": 31.2,
+      "text": "Let's make room for everyone.",
+      "acting": "warm closure"
+    }
+  ]
+}

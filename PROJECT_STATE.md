@@ -237,3 +237,7 @@ Actual30%Fenrir/70%Michael style-bank interpolation SHA2567140b7553f9115b7d8e5d5
 New prerecorded-only A/B page references unchanged approved70/30 media and new30/70 candidate, with opening-paragraph comparison control and full performances. Prior poster/atlas reused. Candidate remains unapproved; canonical voice1.0 config and accepted v0.9.6 untouched. Source/data checkpoint precedes hosted QA. No new Actions.
 
 Hosted v0.9.7 QA (2026-11-28): desktop and 390px opening A→B completed; full candidate video reached 32.208333s without media error. 360/390/430px layouts have no horizontal overflow. Actual character frames and final neutral mouth inspected. No auditory assessment or physical-phone test claimed. Evidence: studies/v0.9.7-depth/evidence/hosted-review.json. Candidate remains unapproved; voice 1.0 unchanged.
+
+
+## 2026-11-28 — voice milestone closed; expressive acting begins
+Reconciled latest canonical voice.json and VOICE_MILESTONE_COMPLETE.md: director approved B, DINO-voice-1.1 (30% Fenrir/70% Michael), superseding v1.0. Historical candidate labels remain unchanged. Freshly inspected v0.9.7 rendered contact board and reviewed hosted QA evidence; static body and welcoming expression remain visible. Owner requests continuation. Next milestone v0.9.8 acting study: reuse exact approved kindness audio; authored 11-beat direction based on existing caption boundaries, focus first 11.05 seconds before expansion. Plan stored under studies/v0.9.8-acting. No new animation rendered, no new synthesis, no new Actions. Preserve prior assets.

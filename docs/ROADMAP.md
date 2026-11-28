@@ -19,3 +19,7 @@ Tools: Python, Pillow, OpenCV, NumPy, SciPy, FFmpeg, Canvas; evaluate PixiJS, In
 
 ## 2026-11-27 — v0.8.0 creative approval
 Owner explicitly stated: “I approve v0.8.0. Record my approval in GitHub and proceed with developing Dino's talking animation.” Complete rest cycle accepted; existing documented limitations retained. Speech gate is now open. Preserve all approved artwork and release assets. Next: v0.9.1 whole-character mouth-pose/timed-cue study, neutral recovery; voice and final audio synchronization separate pending milestones.
+
+
+## 2026-11-28 — voice milestone closed; expressive acting begins
+Reconciled latest canonical voice.json and VOICE_MILESTONE_COMPLETE.md: director approved B, DINO-voice-1.1 (30% Fenrir/70% Michael), superseding v1.0. Historical candidate labels remain unchanged. Freshly inspected v0.9.7 rendered contact board and reviewed hosted QA evidence; static body and welcoming expression remain visible. Owner requests continuation. Next milestone v0.9.8 acting study: reuse exact approved kindness audio; authored 11-beat direction based on existing caption boundaries, focus first 11.05 seconds before expansion. Plan stored under studies/v0.9.8-acting. No new animation rendered, no new synthesis, no new Actions. Preserve prior assets.
