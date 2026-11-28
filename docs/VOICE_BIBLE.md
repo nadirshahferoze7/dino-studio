@@ -1,6 +1,12 @@
-# DINO-001 Voice Bible — approved voice v1.0
+# DINO-001 Voice Bible — approved voice v1.1
 
-## Current selected direction (2026-11-28)
+## Locked voice — milestone complete (2026-11-28)
+Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
+
+The bounded neural voice-selection milestone is complete: real auditions, director selection, reproducible locked recipe, saved WAV/MP3/timing, animated kindness preview and verified prerecorded playback. Review: https://nadirshahferoze7.github.io/dino-studio/studies/v0.9.7-depth/ (B is the approved recording). No more casting or regeneration is required. Begin only the director's next requested milestone. Existing coarse mouth timing/static-body limitations and physical-device test limits remain; approval is the director's assessment, not fabricated agent auditory scoring. See `docs/VOICE_MILESTONE_COMPLETE.md`.
+
+
+## Earlier selected direction (superseded by v1.1)
 Director selected **Fenrir + Michael — Variant 2**, the 70% Fenrir / 30% Michael blend from v0.9.5. Use this exact recipe as the working voice baseline. This supersedes the earlier original-Fenrir preference. No separate final-master lock is inferred from the brief selection.
 
 Desired voice: youthful, warm, curious, playful and adventurous, with the range to offer thoughtful adult advice, gentle guidance, soothing reassurance, jolly encouragement and quiet sadness. Avoid lecturing/narrator formality or excessive childishness. These are desired qualities, not claims that an engine achieves them.

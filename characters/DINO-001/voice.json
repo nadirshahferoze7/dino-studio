@@ -1,11 +1,11 @@
 {
-  "version": "DINO-voice-1.0",
-  "status": "director-approved voice v1.0; kindness acceptance scene approved",
-  "displayName": "Fenrir + Michael — Variant 2",
-  "id": "dino_fenrir_michael_70_30",
+  "version": "DINO-voice-1.1",
+  "status": "director-approved permanent voice baseline; voice-selection milestone complete",
+  "displayName": "Fenrir + Michael \u2014 B (Michael-led)",
+  "id": "dino_fenrir_michael_30_70",
   "recipe": {
-    "am_fenrir": 0.7,
-    "am_michael": 0.3
+    "am_fenrir": 0.3,
+    "am_michael": 0.7
   },
   "engine": "HeadTTS 1.3.0",
   "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
@@ -15,13 +15,14 @@
   "speed": 1,
   "language": "en-us",
   "sampleRate": 24000,
-  "styleBank": "studies/v0.9.5-mentor/production/voices/dino_fenrir_michael_70_30.bin",
-  "styleBankSha256": "6ab7a8eea45135d560b9bbd53a3f2c3a02caa3603c997137061d3d8149b4122e",
-  "referenceManifest": "studies/v0.9.5-mentor/manifest.json",
-  "productionLocks": "studies/v0.9.5-mentor/production/",
+  "styleBank": "studies/v0.9.7-depth/production/voices/dino_fenrir_michael_30_70.bin",
+  "styleBankSha256": "7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4",
+  "referenceManifest": "studies/v0.9.7-depth/spec.json",
+  "productionLocks": "studies/v0.9.5-mentor/production/; studies/v0.9.7-depth/production/blend-lock.json",
   "emotionControl": "not available; dialogue/punctuation and inherent style only",
-  "approvalScope": "Selected voice recipe and delivered v0.9.6 kindness acceptance performance; original visual canon and documented technical limits retained.",
+  "approvalScope": "Director explicitly approved B as the locked voice baseline and completed the bounded neural voice-selection milestone. Existing visual canon and documented timing/acting limitations retained.",
   "approvedDate": "2026-11-28",
-  "acceptedPerformance": "studies/v0.9.6-kindness/",
-  "approvalFeedback": "agreed"
+  "acceptedPerformance": "studies/v0.9.7-depth/",
+  "approvalFeedback": "ok great b is fine. lock it in and lets makr this milestone complete",
+  "supersedes": "DINO-voice-1.0 (70% Fenrir / 30% Michael); prior recordings and Git history preserved"
 }

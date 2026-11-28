@@ -1,5 +1,11 @@
 # Asset registry — import backlog
 
+## Locked voice — milestone complete (2026-11-28)
+Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
+
+The bounded neural voice-selection milestone is complete: real auditions, director selection, reproducible locked recipe, saved WAV/MP3/timing, animated kindness preview and verified prerecorded playback. Review: https://nadirshahferoze7.github.io/dino-studio/studies/v0.9.7-depth/ (B is the approved recording). No more casting or regeneration is required. Begin only the director's next requested milestone. Existing coarse mouth timing/static-body limitations and physical-device test limits remain; approval is the director's assessment, not fabricated agent auditory scoring. See `docs/VOICE_MILESTONE_COMPLETE.md`.
+
+
 This registry describes actual previously produced packages, not claims they are already present in Git. Original files were available in the prior chat execution environment at repository initialization. Preserve original filenames and check hashes when importing.
 
 | Package | Status / contents |
