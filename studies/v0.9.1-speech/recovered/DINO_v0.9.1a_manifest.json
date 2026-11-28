@@ -1,0 +1,179 @@
+{
+  "version": "v0.9.1a-study",
+  "source_sha256": "1312d10a319af176d5c8145aa7bc6f3b368bb2720ae162466dc95c6182a84922",
+  "source_size": 1631223,
+  "cell": [
+    384,
+    512
+  ],
+  "columns": 4,
+  "poses": [
+    "REST",
+    "MBP",
+    "AH",
+    "EE",
+    "OH",
+    "OO",
+    "FV",
+    "LTH"
+  ],
+  "line": "Hello! I\u2019m Dino. Ready for an adventure?",
+  "cues": [
+    {
+      "pose": "REST",
+      "seconds": 0.4
+    },
+    {
+      "pose": "EE",
+      "seconds": 0.15
+    },
+    {
+      "pose": "LTH",
+      "seconds": 0.12
+    },
+    {
+      "pose": "OH",
+      "seconds": 0.25
+    },
+    {
+      "pose": "REST",
+      "seconds": 0.2
+    },
+    {
+      "pose": "AH",
+      "seconds": 0.18
+    },
+    {
+      "pose": "MBP",
+      "seconds": 0.13
+    },
+    {
+      "pose": "REST",
+      "seconds": 0.1
+    },
+    {
+      "pose": "EE",
+      "seconds": 0.2
+    },
+    {
+      "pose": "OH",
+      "seconds": 0.26
+    },
+    {
+      "pose": "REST",
+      "seconds": 0.22
+    },
+    {
+      "pose": "EE",
+      "seconds": 0.15
+    },
+    {
+      "pose": "LTH",
+      "seconds": 0.12
+    },
+    {
+      "pose": "EE",
+      "seconds": 0.19
+    },
+    {
+      "pose": "FV",
+      "seconds": 0.12
+    },
+    {
+      "pose": "OH",
+      "seconds": 0.14
+    },
+    {
+      "pose": "AH",
+      "seconds": 0.16
+    },
+    {
+      "pose": "FV",
+      "seconds": 0.12
+    },
+    {
+      "pose": "EE",
+      "seconds": 0.18
+    },
+    {
+      "pose": "LTH",
+      "seconds": 0.13
+    },
+    {
+      "pose": "OO",
+      "seconds": 0.18
+    },
+    {
+      "pose": "REST",
+      "seconds": 0.5
+    }
+  ],
+  "status": "experimental local mouth compositing on positively reviewed but noncanonical speech sheet; silent",
+  "alignment": [
+    {
+      "pose": 1,
+      "dx": 0.01935560256242752,
+      "dy": -0.01568177342414856,
+      "correlation": 0.9991642295823715
+    },
+    {
+      "pose": 2,
+      "dx": 0.051493339240550995,
+      "dy": -0.023566516116261482,
+      "correlation": 0.9996815283416473
+    },
+    {
+      "pose": 3,
+      "dx": 0.11260359734296799,
+      "dy": -0.056860968470573425,
+      "correlation": 0.9991264635492452
+    },
+    {
+      "pose": 4,
+      "dx": -0.07657793909311295,
+      "dy": -0.43677130341529846,
+      "correlation": 0.9994636797227748
+    },
+    {
+      "pose": 5,
+      "dx": -0.05690533295273781,
+      "dy": -0.4125601351261139,
+      "correlation": 0.9988490618150357
+    },
+    {
+      "pose": 6,
+      "dx": 0.015526561066508293,
+      "dy": -0.4521505832672119,
+      "correlation": 0.9994035838478978
+    },
+    {
+      "pose": 7,
+      "dx": 0.07182563096284866,
+      "dy": -0.46220266819000244,
+      "correlation": 0.9988910945385852
+    }
+  ],
+  "atlas_sha256": "7d32c3d1eacfd0c14c3ff17628a405a4e2362a9f5d152bcae9925f090915c0e3",
+  "qa": {
+    "frames": 101,
+    "seconds": 4.200000000000001,
+    "outside_mask_exact": true,
+    "start_end_exact": true,
+    "changed_pixels_each_pose": [
+      0,
+      8147,
+      7971,
+      8036,
+      7901,
+      7918,
+      7848,
+      7982
+    ],
+    "mask_bounds": [
+      192,
+      126,
+      334,
+      218
+    ]
+  }
+}
