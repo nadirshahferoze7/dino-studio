@@ -1,5 +1,9 @@
 # Production history
 
+## Approved greeting deliverable · 2026-11-29
+
+The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Next deliverable: one complete recorded kindness line using locked Voice B.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 
