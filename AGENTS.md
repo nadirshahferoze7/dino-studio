@@ -4,6 +4,8 @@ Resume from [START_HERE.md](START_HERE.md) on `recovery/v0.9.8-acting`. Use [the
 
 Read [Studio lessons learned](docs/LESSONS_LEARNED.md) before starting a shot. Apply its speaking-gesture review procedure and update it when a correction or approval changes production practice.
 
+For each milestone, fill in the [Markdown recording checklist](docs/RELEASE_POLICY.md#milestone-record) before closing the handoff.
+
 ## Startup and handoff
 - Read README, PROJECT_STATE, CHANGELOG, character Bible, identity JSON, asset registry and relevant skill before making changes. Inspect current Git tree and latest commits. Never rely on chat memory alone.
 - Use the approved reference artwork as visual authority. A generated sheet, candidate model, or sample illustration cannot supersede it.

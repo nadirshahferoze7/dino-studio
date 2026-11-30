@@ -9,11 +9,11 @@
 | Voice | [Voice B, v1.1](VOICE_MILESTONE_COMPLETE.md) |
 | Speaking gesture | [Greeting v0.9.8e](../studies/v0.9.8e-greeting/README.md) |
 
-## Next dialogue review
+## Completed two-line dialogue milestone
 
-Two separate MP4s are planned for director review. Use one complete line from the existing Voice B kindness recording. Generate “The quick brown fox jumps over the lazy dog” with the locked Voice B recipe. Use the v0.9.8e speaking smile for both clips. Give the kindness line one open-hand emphasis and the fox line a smaller lift on “jumps.” Both clips await production.
+The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending.
 
-Review each rendered clip at normal speed with audio, inspect the gesture frame by frame, and replay each export. Correct any defect and repeat the checks before handing both clips to the director. [Review procedure](LESSONS_LEARNED.md)
+Next checkpoint: publish and verify the approved clips and rebuild inputs. Future dialogue uses the same review procedure. [Review procedure](LESSONS_LEARNED.md)
 
 ## Longer-term direction
 

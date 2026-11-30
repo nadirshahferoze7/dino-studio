@@ -1,5 +1,9 @@
 # Production history
 
+## 2026-11-30 · Two-line dialogue approval
+
+The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending. The local approval commit is `5d6fc5d`. [Performance lessons](docs/LESSONS_LEARNED.md) · [Milestone recording checklist](docs/RELEASE_POLICY.md#milestone-record)
+
 ## 2026-11-30 · Project documentation review
 
 Reconciled the production handoff, branch restore commands, roadmap, archive status, asset registry and animation/voice guidance with the approved greeting and Voice B. Reviewed the tracked Markdown across production, six studio roles, release records and studies. Verified the greeting checksum list, 14 historical archive packages and the 561-file handoff snapshot. The two dialogue clips remain planned. [Current handoff](START_HERE.md) · [Remaining gaps](docs/HANDOFF_GAPS.md)

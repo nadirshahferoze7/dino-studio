@@ -4,7 +4,7 @@ Project DINO develops one original explorer for animated films and interactive w
 
 ## Approved speaking reference
 
-The director approved the 2.25-second v0.9.8e greeting. Its raised-hand gesture and speaking smile are the reference for the next two dialogue clips. [Watch the greeting](studies/v0.9.8e-greeting/Dino_Greeting.mp4) · [Source, alternate export and review](studies/v0.9.8e-greeting/README.md)
+The director approved the 2.25-second v0.9.8e greeting. Its raised-hand gesture and speaking smile were used in the two approved v0.9.9 dialogue clips. [Watch the greeting](studies/v0.9.8e-greeting/Dino_Greeting.mp4) · [Source, alternate export and review](studies/v0.9.8e-greeting/README.md)
 
 Dino’s approved hero and turnaround define his appearance. Voice B, version 1.1, uses 30% Fenrir and 70% Michael at speed 1. [Character Bible](docs/CHARACTER_BIBLE.md) · [Voice settings](characters/DINO-001/voice.json)
 

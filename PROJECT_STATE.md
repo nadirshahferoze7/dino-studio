@@ -4,7 +4,7 @@ The [studio lessons](docs/LESSONS_LEARNED.md) now collect approved production me
 
 ## Approved greeting deliverable · 2026-11-29
 
-The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Two separate MP4s are planned for director review. Use one complete line from the existing Voice B kindness recording. Generate “The quick brown fox jumps over the lazy dog” with the locked Voice B recipe. Use the v0.9.8e speaking smile for both clips. Give the kindness line one open-hand emphasis and the fox line a smaller lift on “jumps.” Both clips await production.
+The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending.
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.

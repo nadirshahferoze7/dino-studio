@@ -7,7 +7,7 @@ Updated 2026-11-30 for branch `recovery/v0.9.8-acting`. This repository is the p
 - Voice: characters/DINO-001/voice.json is authoritative: DINO-voice-1.1, 30% am_fenrir / 70% am_michael, HeadTTS 1.3.0, timestamped Kokoro pinned revision dd4401a9add81ac692d20e240d22ec9dda82cc29, CPU FP32, US English, 24kHz mono, speed 1. Exact derivative style bank stored. Prior 70/30 superseded; no recasting.
 - Accepted voice recording: studies/v0.9.7-depth/media/kindness.wav, .mp3, .mp4, performance.json and captions. Option B in its review page. Existing speaking sprites remain noncanonical study artwork; coarse predicted visemes and static body are not a complete acting system.
 - Speaking reference: [approved v0.9.8e greeting](studies/v0.9.8e-greeting/README.md). World settings remain proposals.
-- Two separate MP4s are planned for director review. Use one complete line from the existing Voice B kindness recording. Generate “The quick brown fox jumps over the lazy dog” with the locked Voice B recipe. Use the v0.9.8e speaking smile for both clips. Give the kindness line one open-hand emphasis and the fox line a smaller lift on “jumps.” Both clips await production.
+- The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending.
 
 ## Read in this order
 1. This handoff, [studio rules](AGENTS.md), [lessons and review procedure](docs/LESSONS_LEARNED.md), and [storage policy](docs/STORAGE_POLICY.md).

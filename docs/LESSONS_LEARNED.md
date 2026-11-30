@@ -20,3 +20,9 @@ The greeting record documents inspection of the raised-hand frames and two compl
 | The segmented rest puppet looked disconnected and narrowed the tail root even after several revisions. | Build resting poses from whole-character drawings. Check anatomy and foot contact through transitions. The director accepted the v0.8.0 rest cycle. | [Sprite rules](SPRITE_RULES.md) · [Rest cycle](../releases/v0.8.0/README.md) |
 | The earlier voice blend sounded too youthful for Dino’s guidance lines. | Voice B is locked at 30% Fenrir and 70% Michael, speed 1. Reuse the recorded line where available and the locked recipe for new dialogue. | [Voice decision](VOICE_BIBLE.md) · [Voice configuration](../characters/DINO-001/voice.json) |
 | A source transfer stopped after individual files had been uploaded. | Verify the destination branch, commit tree, and file hashes before declaring a Git backup complete. The approved greeting is recoverable from its published commit. | [Storage policy](STORAGE_POLICY.md) · [Greeting checkpoint](https://github.com/nadirshahferoze7/dino-studio/commit/e129815b4ce5fc80ba4c54dc8ebcc27376d5e782) |
+
+## v0.9.9 · Two approved uses of the speaking smile
+
+The same restrained mouth motion worked with two different speech rhythms. In “Let’s make room for everyone,” the hand opens fully on “everyone.” In “The quick brown fox jumps over the lazy dog,” a smaller lift on “jumps” is enough. For a new line, choose the emphasis word and gesture size before rendering, then inspect how the character settles after the last word.
+
+The director approved these two exports on November 30. Individual Chromium runs reached the end twice for each clip with zero reported dropped frames. Local study files and QA are under `studies/v0.9.9-dialogue/` at local approval commit `5d6fc5d`. Public media verification is pending.
