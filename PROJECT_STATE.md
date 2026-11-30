@@ -1,5 +1,7 @@
 # Project state — updated 2026-11-28
 
+The [studio lessons](docs/LESSONS_LEARNED.md) now collect approved production methods and the review procedure for the next speaking clips.
+
 ## Approved greeting deliverable · 2026-11-29
 
 The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Next deliverable: one complete recorded kindness line using locked Voice B.

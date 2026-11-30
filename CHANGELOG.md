@@ -1,5 +1,7 @@
 # Production history
 
+Added [studio lessons](docs/LESSONS_LEARNED.md) and linked them from AGENTS.md on 2026-11-30. Recorded the greeting correction, earlier production decisions, and the speaking-gesture review procedure.
+
 ## Approved greeting deliverable · 2026-11-29
 
 The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Next deliverable: one complete recorded kindness line using locked Voice B.
