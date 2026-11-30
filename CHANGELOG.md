@@ -2,7 +2,7 @@
 
 ## First complete story · November 30, 2026
 
-The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. The GitHub media backup is pending. [Next story draft](studies/next-story/STORYBOARD.md)
+The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. [Film, artwork, rebuild scripts and playback evidence](studies/v0.10-kindness-short/README.md). [Next story draft](studies/next-story/STORYBOARD.md)
 
 
 ## 2026-11-30 · Two-line dialogue approval
