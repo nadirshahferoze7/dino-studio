@@ -25,4 +25,4 @@ The greeting record documents inspection of the raised-hand frames and two compl
 
 The same restrained mouth motion worked with two different speech rhythms. In “Let’s make room for everyone,” the hand opens fully on “everyone.” In “The quick brown fox jumps over the lazy dog,” a smaller lift on “jumps” is enough. For a new line, choose the emphasis word and gesture size before rendering, then inspect how the character settles after the last word.
 
-The director approved these two exports on November 30. Individual Chromium runs reached the end twice for each clip with zero reported dropped frames. Local study files and QA are under `studies/v0.9.9-dialogue/` at local approval commit `5d6fc5d`. Public media verification is pending.
+The director approved these two exports on November 30. Individual Chromium runs reached the end twice for each clip with zero reported dropped frames. Local study files and QA are under `studies/v0.9.9-dialogue/` at local approval commit `5d6fc5d`. [Published dialogue clips, rebuild files and playback evidence](../studies/v0.9.9-dialogue/README.md).

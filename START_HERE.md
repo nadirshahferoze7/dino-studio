@@ -7,7 +7,7 @@ Updated 2026-11-30 for branch `recovery/v0.9.8-acting`. This repository is the p
 - Voice: characters/DINO-001/voice.json is authoritative: DINO-voice-1.1, 30% am_fenrir / 70% am_michael, HeadTTS 1.3.0, timestamped Kokoro pinned revision dd4401a9add81ac692d20e240d22ec9dda82cc29, CPU FP32, US English, 24kHz mono, speed 1. Exact derivative style bank stored. Prior 70/30 superseded; no recasting.
 - Accepted voice recording: studies/v0.9.7-depth/media/kindness.wav, .mp3, .mp4, performance.json and captions. Option B in its review page. Existing speaking sprites remain noncanonical study artwork; coarse predicted visemes and static body are not a complete acting system.
 - Speaking reference: [approved v0.9.8e greeting](studies/v0.9.8e-greeting/README.md). World settings remain proposals.
-- The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending.
+- The director approved both v0.9.9 dialogue clips on November 30, 2026. [Published dialogue clips, rebuild files and playback evidence](studies/v0.9.9-dialogue/README.md).
 
 ## Read in this order
 1. This handoff, [studio rules](AGENTS.md), [lessons and review procedure](docs/LESSONS_LEARNED.md), and [storage policy](docs/STORAGE_POLICY.md).

@@ -11,9 +11,9 @@
 
 ## Completed two-line dialogue milestone
 
-The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending.
+The director approved both v0.9.9 dialogue clips on November 30, 2026. [Published dialogue clips, rebuild files and playback evidence](../studies/v0.9.9-dialogue/README.md).
 
-Next checkpoint: publish and verify the approved clips and rebuild inputs. Future dialogue uses the same review procedure. [Review procedure](LESSONS_LEARNED.md)
+Proposed next study: use two consecutive lines from the locked kindness recording to review how Dino holds a listening pause and changes expression between sentences. Future dialogue uses the same review procedure. [Review procedure](LESSONS_LEARNED.md)
 
 ## Longer-term direction
 

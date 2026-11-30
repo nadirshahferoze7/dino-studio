@@ -2,7 +2,7 @@
 
 ## 2026-11-30 · Two-line dialogue approval
 
-The director approved both v0.9.9 dialogue clips on November 30, 2026. The public media checkpoint is pending. The local approval commit is `5d6fc5d`. [Performance lessons](docs/LESSONS_LEARNED.md) · [Milestone recording checklist](docs/RELEASE_POLICY.md#milestone-record)
+The director approved both v0.9.9 dialogue clips on November 30, 2026. [Published dialogue clips, rebuild files and playback evidence](studies/v0.9.9-dialogue/README.md). The local approval commit is `5d6fc5d`. [Performance lessons](docs/LESSONS_LEARNED.md) · [Milestone recording checklist](docs/RELEASE_POLICY.md#milestone-record)
 
 ## 2026-11-30 · Project documentation review
 
