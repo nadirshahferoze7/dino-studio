@@ -1,5 +1,10 @@
 # Production roadmap
 
+## First complete story · November 30, 2026
+
+The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. The GitHub media backup is pending. [Next story draft](../studies/next-story/STORYBOARD.md)
+
+
 ## Accepted work
 
 | Area | Approved reference |
@@ -13,7 +18,7 @@
 
 The director approved both v0.9.9 dialogue clips on November 30, 2026. [Published dialogue clips, rebuild files and playback evidence](../studies/v0.9.9-dialogue/README.md).
 
-Proposed next study: use two consecutive lines from the locked kindness recording to review how Dino holds a listening pause and changes expression between sentences. Future dialogue uses the same review procedure. [Review procedure](LESSONS_LEARNED.md)
+The continuous dialogue study was incorporated into the approved woodland short.
 
 ## Longer-term direction
 

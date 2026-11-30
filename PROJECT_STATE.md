@@ -1,5 +1,10 @@
 # Project state — updated 2026-11-30
 
+## First complete story · November 30, 2026
+
+The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. The GitHub media backup is pending. [Next story draft](studies/next-story/STORYBOARD.md)
+
+
 The [studio lessons](docs/LESSONS_LEARNED.md) now collect approved production methods and the review procedure for the next speaking clips.
 
 ## Approved greeting deliverable · 2026-11-29

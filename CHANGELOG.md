@@ -1,5 +1,10 @@
 # Production history
 
+## First complete story · November 30, 2026
+
+The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. The GitHub media backup is pending. [Next story draft](studies/next-story/STORYBOARD.md)
+
+
 ## 2026-11-30 · Two-line dialogue approval
 
 The director approved both v0.9.9 dialogue clips on November 30, 2026. [Published dialogue clips, rebuild files and playback evidence](studies/v0.9.9-dialogue/README.md). The local approval commit is `5d6fc5d`. [Performance lessons](docs/LESSONS_LEARNED.md) · [Milestone recording checklist](docs/RELEASE_POLICY.md#milestone-record)

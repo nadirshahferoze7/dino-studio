@@ -1,5 +1,10 @@
 # Dino studio lessons learned
 
+## First complete story · November 30, 2026
+
+Showing Dino step aside and the bird cross the gap gives the invitation a visible outcome. Check limb gaps against the actual scenery and inspect reverse shots for stray pieces of an offscreen character. The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. The GitHub media backup is pending. [Next story draft](../studies/next-story/STORYBOARD.md)
+
+
 Read this before starting a new shot. When a review changes how we work, add the observed defect, the correction, the director’s decision, and a link to the evidence. Keep open experiments marked as candidates until reviewed.
 
 ## Review and correct a speaking gesture
