@@ -1,5 +1,7 @@
 # DINO Studio — permanent agent instructions
 
+Resume from [START_HERE.md](START_HERE.md) on `recovery/v0.9.8-acting`. Use [the roadmap](docs/ROADMAP.md) for the next shot and the dated entries below for decisions made at each milestone.
+
 Read [Studio lessons learned](docs/LESSONS_LEARNED.md) before starting a shot. Apply its speaking-gesture review procedure and update it when a correction or approval changes production practice.
 
 ## Startup and handoff
@@ -27,4 +29,4 @@ Use .agents/skills/character-designer, character-builder, animator, cinematograp
 
 
 ## 2026-11-28 — independent studio handoff
-Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. At the November 28 handoff, Voice 1.1 had been approved and v0.9.8 was at the planning stage. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.

@@ -1,5 +1,11 @@
 # Voice pipeline — prerecorded production and review
 
+## Current dialogue production
+
+Use [Voice B v1.1](../characters/DINO-001/voice.json). Select the kindness line from [the locked recording](../studies/v0.9.7-depth/media/kindness.wav). For the new fox sentence, follow the [CPU synthesis instructions](PORTABLE_PRODUCTION.md) and save a separate take.
+
+## Historical auditions and scene production
+
 HeadTTS1.3.0 / timestamped Kokoro is the executed primary neural engine. No Edge TTS. Production runs on a studio CPU with FP32 model revision and file hashes pinned in studies/v0.9.4-auditions/production/model-lock.json. Direct upstream Node worker generates real speech and predicted phoneme/viseme timing. First successful sample gated the remaining14. See the version README for exact reproduction and limitations.
 
 Review pages play saved MP3/WAV/MP4 and JSON cues only; no AI runtime or model downloads on the director’s phone. v0.9.3 browser inference experiment remains historical, not the review interface. Raw engine WAV bytes retained; repaired masters correct only a four-byte RIFF size error. Model weights are fetched from pinned upstream revision for production, never needed for existing performance playback.

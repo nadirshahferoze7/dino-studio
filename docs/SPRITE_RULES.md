@@ -1,5 +1,7 @@
 # DINO-001 whole-body sprite production rules
 
+For the current dialogue work, use the [approved greeting](../studies/v0.9.8e-greeting/README.md) and [speaking-gesture review procedure](LESSONS_LEARNED.md). The anchor proposal below describes the rest studies.
+
 Status: proposed production standard, not a new character identity. Approved hero and turnaround remain authoritative. Rest puppet revisions v0.6–v0.6.4 are not the production approach.
 
 ## Five anchor candidates
@@ -22,5 +24,5 @@ v0.7.1 anchors derive from source poses 1, 9, 14, 17, 30 of the same existing v0
 - Run deterministic frame playback and inspect actual rendered motion, enlarged joint/face crops, matched reference boards, accessory handedness and contact. Check no blank/clipped frames, alpha connectivity and consistent start/end, but do not equate numerical pass with artistic quality. Owner must explicitly accept before an anchor is canon or speech/films begin.
 - Save original source, atlas, metadata, viewer, reproducible scripts, test and visual evidence to GitHub. See STORAGE_POLICY.md.
 
-## Next production task
-Owner review of v0.7.1 five anchors, gold sequence and full sequence. Once approved, commission/generate matching higher-native-resolution poses in small batches, validate against the exact approved art, then carefully select in-betweens. Avoid repeating low-resolution pose-sheet drift or the rejected cutout rig. 
+## Historical v0.7.1 anchor review
+Owner review of v0.7.1 five anchors, gold sequence and full sequence. Once approved, commission/generate matching higher-native-resolution poses in small batches, validate against the exact approved art, then carefully select in-betweens. Avoid repeating low-resolution pose-sheet drift or the rejected cutout rig.

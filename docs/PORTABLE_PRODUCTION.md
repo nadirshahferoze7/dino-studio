@@ -3,9 +3,10 @@
 ## Restore the repository
 On any production computer with Git and Python 3:
 ```sh
-git clone https://github.com/nadirshahferoze7/dino-studio.git
+git clone --branch recovery/v0.9.8-acting https://github.com/nadirshahferoze7/dino-studio.git
 cd dino-studio
-python tools/verify_handoff.py
+python tools/verify_handoff.py --snapshot
+sha256sum -c studies/v0.9.8e-greeting/SHA256SUMS
 python tools/recover_archives.py --verify-only
 python tools/recover_archives.py --out ../dino-recovered
 ```
@@ -16,6 +17,8 @@ For independent backup: `git bundle create ../dino-studio.bundle --all` from a f
 python -m http.server 8000
 ```
 Open http://localhost:8000/ and versioned relative routes, including releases/v0.8.0/ and studies/v0.9.7-depth/. A production team may serve the same files on any static host. Keep relative folder paths. Existing Pages config is branch main/root; no custom backend required. Do not use historical v0.9.3 inference page for ordinary review.
+
+The approved greeting plays directly from [its MP4](../studies/v0.9.8e-greeting/Dino_Greeting.mp4). Its [study README](../studies/v0.9.8e-greeting/README.md) gives the greeting-specific rebuild commands. The snapshot verifier checks the recorded historical commit. The greeting checksum list checks the current files.
 
 ## Rebuild existing voice performance from stored recordings
 Use a scratch clone, Python 3, NumPy, Pillow, FFmpeg with libx264/libmp3lame and DejaVu fonts. The original scene script reads the stored WAV and timing files, not a speech model. From repo root:

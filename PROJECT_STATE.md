@@ -1,10 +1,10 @@
-# Project state — updated 2026-11-28
+# Project state — updated 2026-11-30
 
 The [studio lessons](docs/LESSONS_LEARNED.md) now collect approved production methods and the review procedure for the next speaking clips.
 
 ## Approved greeting deliverable · 2026-11-29
 
-The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Next deliverable: one complete recorded kindness line using locked Voice B.
+The director approved v0.9.8e as the gesture and smile reference for the dialogue milestone. [Greeting exports, source and review](studies/v0.9.8e-greeting/README.md). Two separate MP4s are planned for director review. Use one complete line from the existing Voice B kindness recording. Generate “The quick brown fox jumps over the lazy dog” with the locked Voice B recipe. Use the v0.9.8e speaking smile for both clips. Give the kindness line one open-hand emphasis and the fox line a smaller lift on “jumps.” Both clips await production.
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
@@ -15,8 +15,9 @@ The bounded neural voice-selection milestone is complete: real auditions, direct
 ## Current voice milestone
 B (30% Fenrir / 70% Michael) is locked as DINO-voice-1.1. Neural voice-selection milestone complete; see the approval record above.
 
-## Resume from the latest recovery
-Read docs/RECOVERY_2026-11-27.md and the final dated entry below first. Earlier entries preserve history. v0.5.1 gait and v0.7.4 lowering are accepted. v0.8.0 complete rest cycle is ready for review; read the final dated entry.
+## Continuing this branch
+
+Use [START_HERE.md](START_HERE.md) to resume. The [handoff gaps](docs/HANDOFF_GAPS.md) distinguish the published greeting from the partial original acting-study archive.
 
 ## Vision
 One consistent original universe for animated films, interactive 2D/2.5D and 3D experiences, eventual AR and VR. Tone: playful, heartwarming, epic, mysterious. Foldwilds, The Quiet and Fernlight Basin remain proposals, not approved canon.
@@ -24,7 +25,7 @@ One consistent original universe for animated films, interactive 2D/2.5D and 3D 
 ## Approved
 DINO-001: the green smooth explorer dinosaur with red neckerchief and brown crossbody satchel. Owner selected hero and approved front/profile/back turnaround on Nov 24. Large amber eyes, cream muzzle/belly, no hair/scales/spikes. Right-hip bag (viewer left in front view); strap over anatomical left shoulder. Do not mirror. Exact original hashes in identity.json.
 
-## Current engineering
+## Engineering history beginning with v0.1
 Image Puppet Studio v0.1 was built from actual approved hero/front/side/back textures using Python, OpenCV, NumPy, SciPy, Pillow, FFmpeg and a standalone HTML Canvas atlas viewer. Ten clips rendered: idle, wave, curious, jump, step, tail, profile_idle, hero_idle, back_idle, nod. Prior report: all ten drew nontransparent pixels in headless Chromium with GPU disabled, no page errors; original hero/turnaround SHA-256 matched. MP4 12.708 sec, 24 FPS, 960x540, silent. This is a prototype, not final character rig. Fixed face, baked accessories, approximate stepping, no completed blink/lip sync or XR. Live 3D is not a requirement for current milestone.
  
 ## v0.2 review candidate — implemented (not approved)
@@ -250,4 +251,4 @@ Reconciled latest canonical voice.json and VOICE_MILESTONE_COMPLETE.md: director
 
 
 ## 2026-11-28 — independent studio handoff
-Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. At the November 28 handoff, Voice 1.1 had been approved and v0.9.8 was at the planning stage. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.

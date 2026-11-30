@@ -1,5 +1,7 @@
 # v0.9.8 original acting recovery — 29 November 2026
 
+**November 30 update.** The approved [v0.9.8e greeting](../../studies/v0.9.8e-greeting/README.md) and its two original inputs are published. The complete original acting study is still a separate recovery item. The checks, gaps, and proposed steps below describe the November 29 interruption.
+
 **Recovery checked; GitHub media/source backup remains incomplete.** The execution environment became unavailable during transfer. This branch records the verified checkpoint so the next producer can resume accurately. It does not contain a newly uploaded acting preview or its source assets.
 
 The director selected the original v0.9.8 Acting Preview as the working version after later v0.9.8a/v0.9.8b speaking/enlarged render experiments failed review. Keep the exact original for continuity. Canonical artwork remains the approved hero/turnaround, and the locked voice is DINO-voice-1.1 (30% Fenrir / 70% Michael).

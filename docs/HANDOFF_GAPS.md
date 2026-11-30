@@ -5,6 +5,4 @@ Recovered in this handoff: v0.9.1a historical builder and manifest text (origina
 
 The upstream 325.5 MB neural model, stock voice files, npm packages and general runtime binaries are not fully mirrored here. They are independent of OpenAI, but offline generation of new speech depends on obtaining them. Existing recordings and rendering from saved media do not need these weights. No new synthesis, full clone restore, fresh browser test or offline dependency rebuild performed during this handoff. A complete air-gapped environment is not yet established.
 
-v0.9.8 acting is planning only, not a rendered release. Current speech artwork remains noncanonical; existing model-predicted mouth cues and static body remain limitations. Historical READMEs may contain superseded labels; follow START_HERE.md and canonical voice.json for current approvals.
-
-No new Actions, no deletion, no rewriting approved files. GitHub itself is a dependency for access until you create a separate full clone/bundle. No claim of external backup.
+**November 30 branch check.** The approved greeting, body atlas, and opening WAV are present and match the [greeting checksums](../studies/v0.9.8e-greeting/SHA256SUMS). The complete original v0.9.8 acting preview and review pack are still outside this branch. The [original recovery record](recovery-v0.9.8/README.md) identifies them. Playback of the approved greeting was tested in Chromium. Physical-device playback is unverified.

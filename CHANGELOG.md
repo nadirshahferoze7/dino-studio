@@ -1,5 +1,9 @@
 # Production history
 
+## 2026-11-30 · Project documentation review
+
+Reconciled the production handoff, branch restore commands, roadmap, archive status, asset registry and animation/voice guidance with the approved greeting and Voice B. Reviewed the tracked Markdown across production, six studio roles, release records and studies. Verified the greeting checksum list, 14 historical archive packages and the 561-file handoff snapshot. The two dialogue clips remain planned. [Current handoff](START_HERE.md) · [Remaining gaps](docs/HANDOFF_GAPS.md)
+
 Added [studio lessons](docs/LESSONS_LEARNED.md) and linked them from AGENTS.md on 2026-11-30. Recorded the greeting correction, earlier production decisions, and the speaking-gesture review procedure.
 
 ## Approved greeting deliverable · 2026-11-29
@@ -241,4 +245,4 @@ Reconciled latest canonical voice.json and VOICE_MILESTONE_COMPLETE.md: director
 
 
 ## 2026-11-28 — independent studio handoff
-Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. At the November 28 handoff, Voice 1.1 had been approved and v0.9.8 was at the planning stage. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.

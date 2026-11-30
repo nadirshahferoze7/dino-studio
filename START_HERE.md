@@ -1,15 +1,16 @@
 # START HERE — Project DINO independent production handoff
-Updated 2026-11-28. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
+Updated 2026-11-30 for branch `recovery/v0.9.8-acting`. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
 
 ## Current approved baseline
 - DINO-001 exact visual authority: characters/DINO-001/approved/hero.png and turnaround.png; identity.json contains SHA-256 and asymmetry/proportions. Character Bible describes personality and design. No redesign, no mirroring.
 - Palm-forward wave and connected shoulder: releases/v0.2.1. Concerned expression correction: releases/v0.4.1. Gait: releases/v0.5.1. Lowering: releases/v0.7.4. Complete rest sequence: releases/v0.8.0, explicitly approved. Older candidate labels in immutable releases are historical.
 - Voice: characters/DINO-001/voice.json is authoritative: DINO-voice-1.1, 30% am_fenrir / 70% am_michael, HeadTTS 1.3.0, timestamped Kokoro pinned revision dd4401a9add81ac692d20e240d22ec9dda82cc29, CPU FP32, US English, 24kHz mono, speed 1. Exact derivative style bank stored. Prior 70/30 superseded; no recasting.
 - Accepted voice recording: studies/v0.9.7-depth/media/kindness.wav, .mp3, .mp4, performance.json and captions. Option B in its review page. Existing speaking sprites remain noncanonical study artwork; coarse predicted visemes and static body are not a complete acting system.
-- Next: studies/v0.9.8-acting. Opening 11.05s of the existing kindness recording, greeting → thoughtful emphasis → empathy. Only the beat sheet exists. No new acting art or video has been rendered. World setting proposals are not canon.
+- Speaking reference: [approved v0.9.8e greeting](studies/v0.9.8e-greeting/README.md). World settings remain proposals.
+- Two separate MP4s are planned for director review. Use one complete line from the existing Voice B kindness recording. Generate “The quick brown fox jumps over the lazy dog” with the locked Voice B recipe. Use the v0.9.8e speaking smile for both clips. Give the kindness line one open-hand emphasis and the fox line a smaller lift on “jumps.” Both clips await production.
 
 ## Read in this order
-1. This handoff, AGENTS.md, docs/STORAGE_POLICY.md.
+1. This handoff, [studio rules](AGENTS.md), [lessons and review procedure](docs/LESSONS_LEARNED.md), and [storage policy](docs/STORAGE_POLICY.md).
 2. Canonical character and voice JSON, docs/CHARACTER_BIBLE.md, docs/VOICE_BIBLE.md, docs/VOICE_MILESTONE_COMPLETE.md.
 3. PROJECT_STATE.md and CHANGELOG.md (chronological history, not every entry is current), docs/ROADMAP.md.
 4. docs/SPRITE_RULES.md, .agents/skills/*/SKILL.md, docs/RELEASE_POLICY.md, docs/ASSET_REGISTRY.md.
