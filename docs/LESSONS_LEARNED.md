@@ -1,5 +1,14 @@
 # Dino studio lessons learned
 
+## Reusable methods from the woodland clearing
+
+1. Start from an approved story with one observable action and outcome. Keep the browser scene small. Use real geometry for the walkable space and camera-facing transparent sprites to reuse established character art.
+2. Sequence the interaction from one user action. Play the approved recorded line, use existing poses for the gesture and step aside, then move the bird to a visible destination. Show the result and provide a complete reset. A posed gesture with audio is the concept baseline. Treat lip sync, gaze and convincing locomotion as separate animation work when a later scene needs them.
+3. Prepare clean transparent cutouts, including interior gaps such as the space between feet. Use the shared alpha-edge pass in `scene.js` to blend pale fringe pixels with nearby interior colors. Mask larger patches in the source matte. Add feathered contact shadows on the scenery as a separate layer. Check at scene scale and in close-up, on both light and dark backgrounds.
+4. Test the complete loop in a browser. Check keyboard and on-screen controls, action range, arrival at the destination, and reset/replay. Review the running scene visually and verify the deployed files.
+
+The director accepted *Make Room for Everyone* on December 1, 2026 as a successful playable concept. Visitors can walk to Dino, choose **Make room**, hear the approved line alongside his hand gesture, and see the bird join the pair. The director accepted the sprite presentation and shadows. Dino’s playback has no convincing lip sync or eye movement, and the bird follows a bounce path. These are recorded limitations for future scenes. [Scene and reusable methods](../studies/woodland-clearing/README.md) · [Playable build](https://nadirshahferoze7.github.io/dino-studio/studies/woodland-clearing/?v=5)
+
 ## First complete story · November 30, 2026
 
 Showing Dino step aside and the bird cross the gap gives the invitation a visible outcome. Check limb gaps against the actual scenery and inspect reverse shots for stray pieces of an offscreen character. The director accepted *Make Room for Everyone* as a complete short story using Dino’s approved voice, expressions and gestures. The storytelling goal is complete, with room for polish. Local production checkpoint `e406840` holds the export and rebuild sources. [Film, artwork, rebuild scripts and playback evidence](../studies/v0.10-kindness-short/README.md). [Next story draft](../studies/next-story/STORYBOARD.md)

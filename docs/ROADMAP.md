@@ -1,6 +1,8 @@
 # Production roadmap
 
-The first film milestone is complete. Further shorts and film polish are parked. The proposed next milestone is one browser-playable 3D space where a visitor can move, approach Dino and trigger an approved response. The world setting remains open.
+## Playable concept complete · December 1, 2026
+
+The director accepted *Make Room for Everyone* on December 1, 2026 as a successful playable concept. Visitors can walk to Dino, choose **Make room**, hear the approved line alongside his hand gesture, and see the bird join the pair. The director accepted the sprite presentation and shadows. Dino’s playback has no convincing lip sync or eye movement, and the bird follows a bounce path. These are recorded limitations for future scenes. [Scene and reusable methods](../studies/woodland-clearing/README.md) · [Playable build](https://nadirshahferoze7.github.io/dino-studio/studies/woodland-clearing/?v=5)
 
 
 ## First complete story · November 30, 2026
