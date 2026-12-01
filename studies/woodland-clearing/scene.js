@@ -205,11 +205,10 @@ function reset(){
   }
 }
 function begin(){
-  if(state!=='waiting'||!actors||!inRange())return;
+  if(state!=='waiting'||!actors)return;
   state='crossing';started=performance.now();audioBlocked=false;
   voice.play().catch(()=>{if(state==='crossing')audioBlocked=true;});
 }
-function inRange(){return Math.hypot(player.x,player.z+2.4)<3.25;}
 action.addEventListener('click',begin);
 function updateStory(now){
   if(state==='crossing'){
@@ -228,13 +227,11 @@ function updateStory(now){
     actors.bird.position.y=.33+(birdFinish.y-.33)*Math.pow(u,9)+.18*Math.abs(Math.sin(Math.PI*5*u));
     if(u===1)state='together';
   }
-  const ready=state==='waiting'&&actors&&inRange();
-  action.hidden=!ready;
   const message=state==='failed'?'The character art could not load. Reload to try again.'
     :!actors?'Loading the clearing…'
     :state==='crossing'?(audioBlocked?'Let’s make room for everyone.':'The blue bird is crossing the clearing.')
     :state==='together'?'The blue bird has joined the others.'
-    :ready?'Dino is here. Make room for the blue bird.':'Follow the path to Dino.';
+    :'Select Make room beside Dino, or press E.';
   if(hint.textContent!==message)hint.textContent=message;
   if(actors){
     groundShadows[0].position.x=actors.bird.position.x;
@@ -264,6 +261,24 @@ document.querySelector('.reset').addEventListener('click',reset);
 function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);}
 window.addEventListener('resize',resize);resize();
 function canWalk(x,z){return Math.abs(x)<10&&z>-9&&z<10&&obstacles.every(([a,b,r])=>Math.hypot(x-a,z-b)>r+.2);}
+const tagPoint=new T.Vector3();
+function placeAction(){
+  action.hidden=state!=='waiting'||!actors;
+  if(action.hidden)return;
+  const dino=actors.dino;
+  camera.updateMatrixWorld();
+  tagPoint.copy(dino.position);
+  tagPoint.y+=.55;
+  tagPoint.project(camera);
+  action.hidden=tagPoint.z < -1 || tagPoint.z > 1 || Math.abs(tagPoint.x)>1 || Math.abs(tagPoint.y)>1;
+  if(action.hidden)return;
+  const x=(tagPoint.x+1)*innerWidth/2;
+  const y=(1-tagPoint.y)*innerHeight/2;
+  const side=x+action.offsetWidth+45<innerWidth?1:-1;
+  const left=x+side*45-(side<0?action.offsetWidth:0);
+  action.style.left=Math.max(8,Math.min(innerWidth-action.offsetWidth-8,left))+'px';
+  action.style.top=Math.max(8,Math.min(innerHeight-action.offsetHeight-8,y-action.offsetHeight/2))+'px';
+}
 const clock=new T.Clock();
 renderer.setAnimationLoop(now=>{
   updateStory(now);
@@ -276,5 +291,6 @@ renderer.setAnimationLoop(now=>{
   camera.position.copy(player);
   camera.rotation.set(-.045,heading,0,'YXZ');
   for(const actor of sprites)actor.rotation.y=Math.atan2(player.x-actor.position.x,player.z-actor.position.z);
+  placeAction();
   renderer.render(scene,camera);
 });

@@ -4,13 +4,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dino’s woodland clearing</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#192c23;color:#fff8e8;font:16px system-ui;overflow:hidden}canvas{display:block;touch-action:none}.panel{position:absolute;top:24px;left:24px;padding:16px 21px;background:#192d24eb;border:1px solid #ffffff30;border-radius:18px;max-width:calc(100% - 48px);pointer-events:none}h1{font:600 clamp(22px,4vw,34px) Georgia;margin:0 0 5px}p{margin:0;color:#e4e5ca}button{font:inherit;color:inherit;background:#192d24ee;border:1px solid #ffffff49;border-radius:14px;padding:10px;cursor:pointer;touch-action:none}button:active{background:#405c40}.controls{position:absolute;bottom:24px;left:24px;display:grid;grid-template-columns:repeat(3,46px);gap:5px}.controls button:first-child{grid-column:2}.controls button:nth-child(2){grid-column:1}.reset{position:absolute;bottom:24px;right:24px}.action{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);background:#ffdea2;color:#253628;font-weight:700;border-color:#e9ba68;white-space:nowrap}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+*{box-sizing:border-box}body{margin:0;background:#192c23;color:#fff8e8;font:16px system-ui;overflow:hidden}canvas{display:block;touch-action:none}.panel{position:absolute;top:24px;left:24px;padding:16px 21px;background:#192d24eb;border:1px solid #ffffff30;border-radius:18px;max-width:calc(100% - 48px);pointer-events:none}h1{font:600 clamp(22px,4vw,34px) Georgia;margin:0 0 5px}p{margin:0;color:#e4e5ca}button{font:inherit;color:inherit;background:#192d24ee;border:1px solid #ffffff49;border-radius:14px;padding:10px;cursor:pointer;touch-action:none}button:active{background:#405c40}.controls{position:absolute;bottom:24px;left:24px;display:grid;grid-template-columns:repeat(3,46px);gap:5px}.controls button:first-child{grid-column:2}.controls button:nth-child(2){grid-column:1}.reset{position:absolute;bottom:24px;right:24px}.action{position:absolute;z-index:2;min-height:44px;box-shadow:0 4px 14px #1d352666;background:#ffdea2;color:#253628;font-weight:700;border-color:#e9ba68;white-space:nowrap}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 </style>
 <body>
 <div class="panel"><h1>Woodland clearing</h1><p id="hint" role="status">Follow the path to Dino.</p></div>
 <div class="controls" aria-label="Movement controls"><button data-key="w" aria-label="Walk forward">↑</button><button data-key="a" aria-label="Turn left">←</button><button data-key="s" aria-label="Walk backward">↓</button><button data-key="d" aria-label="Turn right">→</button></div>
 <button class="action" hidden>Make room</button>
 <button class="reset">Back to entrance</button>
-<script type="module" src="./scene.js?v=5"></script>
+<script type="module" src="./scene.js?v=6"></script>
 </body>
 </html>
