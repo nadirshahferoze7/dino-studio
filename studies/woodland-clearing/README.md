@@ -7,7 +7,7 @@ Serve this directory as static files and open index.html. Use W/S or up/down to 
 
 ## Make room
 
-Approach Dino and select **Make room** or press E. Dino steps aside and plays the approved “Let's make room for everyone” recording while the blue bird crosses to join the two birds on the log. Reset returns the entire scene to its starting state. The pair use separate cutouts from the woodland painting. Rebuild the sprites and copy the approved audio with `python prepare-art.py` in the recovery checkout (requires OpenCV and NumPy).
+Select the **Make room** tag beside Dino or press E from the entrance. Dino steps aside and plays the approved “Let's make room for everyone” recording while the blue bird crosses to join the two birds on the log. Reset returns the entire scene to its starting state. The pair use separate cutouts from the woodland painting. Rebuild the sprites and copy the approved audio with `python prepare-art.py` in the recovery checkout (requires OpenCV and NumPy).
 
 ## Reusing cutouts
 
