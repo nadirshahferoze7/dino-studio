@@ -1,0 +1,211 @@
+{
+  "voice": "dino_fenrir_michael_30_70",
+  "key": "dino-arrival",
+  "text": "I'm here for my checkup.",
+  "intention": "dino-arrival",
+  "line": 0,
+  "label": "Dino \u2014 locked Voice B v1.1",
+  "recipe": {
+    "am_fenrir": 0.3,
+    "am_michael": 0.7
+  },
+  "engineInput": "I'm here for my checkup.",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "modelRevision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "engine": "HeadTTS 1.3.0",
+  "speed": 1,
+  "sampleRate": 24000,
+  "durationMs": 2175,
+  "wavSha256": "56e208e557347033acb603cf3fa0442e21af43696625cc45f0874f6e1c6e680d",
+  "pcmSha256": "a929cb507376f716fd3338afd4316faec0f25c467294321d328f3f33f10d8dbc",
+  "container": "Standard RIFF header around unchanged engine PCM; avoids upstream WAV header bug",
+  "timingSource": "Kokoro predicted token durations via HeadTTS; no acoustic forced alignment",
+  "cues": [
+    {
+      "id": "I",
+      "phoneme": "I",
+      "start": 364,
+      "duration": 138,
+      "pose": 3
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 492,
+      "duration": 41,
+      "pose": 1
+    },
+    {
+      "id": "I",
+      "phoneme": "i",
+      "start": 584,
+      "duration": 107,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 681,
+      "duration": 60,
+      "pose": 4
+    },
+    {
+      "id": "FF",
+      "phoneme": "f",
+      "start": 806,
+      "duration": 51,
+      "pose": 6
+    },
+    {
+      "id": "O",
+      "phoneme": "\u0254",
+      "start": 847,
+      "duration": 110,
+      "pose": 4
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 947,
+      "duration": 56,
+      "pose": 4
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 1036,
+      "duration": 43,
+      "pose": 1
+    },
+    {
+      "id": "I",
+      "phoneme": "I",
+      "start": 1069,
+      "duration": 110,
+      "pose": 3
+    },
+    {
+      "id": "CH",
+      "phoneme": "\u02a7",
+      "start": 1247,
+      "duration": 64,
+      "pose": 3
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 1301,
+      "duration": 136,
+      "pose": 3
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 1427,
+      "duration": 84,
+      "pose": 2
+    },
+    {
+      "id": "E",
+      "phoneme": "\u0259",
+      "start": 1501,
+      "duration": 157,
+      "pose": 3
+    },
+    {
+      "id": "PP",
+      "phoneme": "p",
+      "start": 1648,
+      "duration": 330,
+      "pose": 1
+    }
+  ],
+  "raw": {
+    "phonemes": [
+      "I",
+      "m",
+      "i",
+      "\u0279",
+      "f",
+      "\u0254",
+      "\u0279",
+      "m",
+      "I",
+      "\u02a7",
+      "\u025b",
+      "k",
+      "\u0259",
+      "p"
+    ],
+    "words": [
+      "I'm ",
+      "here ",
+      "for ",
+      "my ",
+      "checkup."
+    ],
+    "wtimes": [
+      364,
+      558,
+      806,
+      1036,
+      1247
+    ],
+    "wdurations": [
+      204,
+      258,
+      240,
+      221,
+      916
+    ],
+    "visemes": [
+      "I",
+      "PP",
+      "I",
+      "RR",
+      "FF",
+      "O",
+      "RR",
+      "PP",
+      "I",
+      "CH",
+      "E",
+      "kk",
+      "E",
+      "PP"
+    ],
+    "vtimes": [
+      364,
+      492,
+      584,
+      681,
+      806,
+      847,
+      947,
+      1036,
+      1069,
+      1247,
+      1301,
+      1427,
+      1501,
+      1648
+    ],
+    "vdurations": [
+      138,
+      41,
+      107,
+      60,
+      51,
+      110,
+      56,
+      43,
+      110,
+      64,
+      136,
+      84,
+      157,
+      330
+    ],
+    "audioEncoding": "pcm"
+  }
+}

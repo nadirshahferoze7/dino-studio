@@ -1,0 +1,53 @@
+{
+  "dino": {
+    "files": [
+      "art/dino/waiting.png",
+      "art/dino/glance-down.png",
+      "art/dino/checks-band.png",
+      "art/dino/raises-wrist.png",
+      "art/dino/reads-card.png",
+      "art/dino/concern.png",
+      "art/dino/turns-to-nurse.png",
+      "art/dino/raises-hand.png",
+      "art/dino/speaks-open.png",
+      "art/dino/speaks-narrow.png",
+      "art/dino/nods.png",
+      "art/dino/relief.png"
+    ],
+    "footLineY": 370,
+    "cellPixels": [
+      400,
+      400
+    ]
+  },
+  "nurse": {
+    "files": [
+      "art/nurse/idle.png",
+      "art/nurse/step.png",
+      "art/nurse/offers-card.png",
+      "art/nurse/listens.png",
+      "art/nurse/checks-card.png",
+      "art/nurse/speaks.png",
+      "art/nurse/apologetic.png",
+      "art/nurse/reassures.png"
+    ],
+    "footLineY": 370,
+    "cellPixels": [
+      400,
+      400
+    ]
+  },
+  "fox": {
+    "files": [
+      "art/fox/seated.png",
+      "art/fox/waiting.png",
+      "art/fox/looks-over.png",
+      "art/fox/waves.png"
+    ],
+    "footLineY": 370,
+    "cellPixels": [
+      400,
+      400
+    ]
+  }
+}

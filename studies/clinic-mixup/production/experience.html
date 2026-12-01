@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dino Spots the Clinic Mix-Up</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#132b28;color:#fff8e8;font:16px/1.45 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:clamp(14px,4vw,42px)}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(30px,5vw,52px);margin:0 0 16px}.scene{position:relative;aspect-ratio:2;overflow:hidden;border-radius:20px;background:var(--room) center 68%/cover;border:1px solid #839184}.actor{position:absolute;bottom:1%;width:40%;height:82%;object-fit:contain;filter:drop-shadow(0 4px 5px #1c2a2060);transition:transform .2s ease}.dino{left:12%}.nurse{right:9%;height:94%;bottom:1%}.fox{left:-2%;width:29%;height:56%;bottom:24%}.actor[hidden], [hidden]{display:none!important}.panel{margin-top:10px;padding:clamp(16px,3vw,26px);background:#214039;border:1px solid #537367;border-radius:18px}.panel h2{margin:0 0 8px;font-size:clamp(23px,4vw,32px)}p{margin:8px 0 16px;max-width:65ch}.options{display:flex;flex-wrap:wrap;gap:10px}button{padding:10px 17px;font:inherit;font-weight:650;background:#ffdb9a;color:#172f27;border:1px solid #ffdb9a;border-radius:12px;cursor:pointer;min-height:44px}button:hover{background:#ffe8bb}button.alt{background:transparent;color:#fff8e8;border-color:#83a99a}button:focus-visible,h2:focus-visible{outline:3px solid #f6c875;outline-offset:4px}.evidence{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}.evidence img{display:block;width:100%;max-height:200px;object-fit:contain}footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:12px}footer button{font-size:14px} @media(max-width:550px){main{padding:14px}.scene{aspect-ratio:1.55}.evidence{grid-template-columns:1fr}.evidence img{max-height:140px}}@media(prefers-reduced-motion:reduce){.actor{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Dino Spots the Clinic Mix-Up</h1>
+<div class="scene" aria-label="Woodland clinic"><img alt="" class="actor fox"><img alt="" class="actor dino"><img alt="" class="actor nurse"></div>
+<section class="panel" aria-labelledby="heading">
+<h2 id="heading" tabindex="-1">A checkup for Dino</h2>
+<p id="caption" aria-live="polite">Watch Dino’s visit. When the nurse brings a card, you get to compare the clues.</p>
+<div class="evidence" hidden><img id="band" alt="Dino’s wristband: Dino Alder, 12 June 2016"><img id="card" alt=""></div>
+<div class="options"></div>
+</section>
+<footer><button class="alt" id="sound" aria-pressed="false">Mute voices</button><button class="alt" id="restart">Start over</button></footer>
+</main>
+<script id="media-data" type="application/json">__MEDIA_DATA__</script>
+<script>
+'use strict';
+const media=JSON.parse(document.getElementById('media-data').textContent);
+document.querySelector('.scene').style.setProperty('--room','url('+media.room+')');
+const sprites=Object.fromEntries(['dino','nurse','fox'].map(name=>[name,document.querySelector('.'+name)]));
+const heading=document.getElementById('heading'), caption=document.getElementById('caption');
+const evidence=document.querySelector('.evidence'), options=document.querySelector('.options');
+const card=document.getElementById('card'), audio=new Audio();
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let generation=0, poseTimer, muted=false;
+document.getElementById('band').src=media.band;
+
+function pose(actor,name){sprites[actor].src=media[actor+'/'+name];}
+function setScene(title, copy, actions, focus=true){
+ heading.textContent=title; caption.textContent=copy;
+ options.replaceChildren(...actions.map(([label,fn],i)=>{
+  const el=document.createElement('button');el.textContent=label;if(i)el.className='alt';
+  el.addEventListener('click',fn);return el;
+ }));
+ if(focus)heading.focus();
+}
+function showCards(matches){
+ evidence.hidden=false;card.src=media[matches?'matched':'wrong'];
+ card.alt=matches?'Correct care card: Dino Alder, 12 June 2016':'Care card: Dino Ash, 21 June 2016';
+}
+function stopVoice(){
+ clearInterval(poseTimer);
+ audio.onended=null; audio.pause();audio.removeAttribute('src');
+}
+function speak(actor,key,label,line,poses,next){
+ stopVoice();
+ const turn=++generation;
+ let frame=0;
+ pose(actor,poses[0]);
+ setScene(label,line,[['Continue',next]]);
+ if(muted)return;
+ if(!reducedMotion.matches && poses.length>1){
+  poseTimer=setInterval(()=>pose(actor,poses[++frame%poses.length]),260);
+ }
+ audio.src=media[key];
+ audio.onended=()=>{if(generation===turn){clearInterval(poseTimer);pose(actor,poses.at(-1));}};
+ audio.play().catch(()=>{if(generation===turn)clearInterval(poseTimer);});
+}
+function start(focus=true){
+ generation++;stopVoice();evidence.hidden=true;
+ pose('dino','waiting');pose('nurse','idle');pose('fox','seated');
+ setScene('A checkup for Dino','Watch Dino’s visit. When the nurse brings a card, you get to compare the clues.',[['Start visit',arrival]],focus);
+}
+function arrival(){speak('dino','dino-arrival','Dino','“I’m here for my checkup.”',['relief','waiting'],greet);}
+function greet(){speak('nurse','nurse-greeting','Nurse','“Hello, Dino. Can you tell me your name and birthday?”',['speaks','listens'],identify);}
+function identify(){speak('dino','dino-identifies','Dino','“My name is Dino Alder. My birthday is June twelfth.”',['speaks-open','speaks-narrow','raises-wrist'],present);}
+function present(){speak('nurse','nurse-card','Nurse','“Thanks. Let me check your card.”',['checks-card','offers-card'],compare);}
+function compare(){
+ generation++;stopVoice();pose('dino','reads-card');pose('nurse','offers-card');showCards(false);
+ setScene('Compare the clues','Look at Dino’s wristband and the card. What would you have Dino do?',[
+  ['Point out the mismatch',speakUp],['Let the visit continue',lookAgain]
+ ]);
+}
+function lookAgain(){
+ pose('dino','concern');
+ setScene('Take another look','Dino hesitates. Read the full names and birth dates on both items before the visit continues.',[['Compare again',compare]]);
+}
+function speakUp(){
+ evidence.hidden=true;pose('nurse','listens');
+ speak('dino','dino-question','Dino speaks up','“Wait. That card says June twenty-first. Mine says June twelfth.”',['speaks-open','speaks-narrow','raises-hand'],recheck);
+}
+function recheck(){
+ pose('dino','concern');pose('fox','looks-over');
+ speak('nurse','nurse-rechecks','The nurse checks again','“Thanks for speaking up. This card belongs to another patient. Let me get yours.”',['checks-card','speaks','reassures'],correction);
+}
+function correction(){
+ showCards(true);
+ speak('dino','dino-relief','Dino','“I’m glad I asked.”',['nods','relief'],finish);
+}
+function finish(){
+ generation++;stopVoice();
+ setScene('Mix-up spotted','Dino noticed the mismatch and spoke up. The nurse checked the details and brought a card that matches his wristband.',[['Play again',()=>start()]]);
+}
+document.getElementById('sound').addEventListener('click',event=>{
+ muted=!muted;audio.muted=muted;
+ event.currentTarget.setAttribute('aria-pressed',String(muted));
+ event.currentTarget.textContent=muted?'Unmute voices':'Mute voices';
+});
+document.getElementById('restart').addEventListener('click',()=>start());
+start(false);
+</script>
+</body>
+</html>
