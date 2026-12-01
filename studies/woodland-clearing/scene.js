@@ -84,31 +84,106 @@ for(const x of [2.35,3.1,3.9,4.56]) obstacles.push([x,-2.7,.58]);
 
 const textures = new T.TextureLoader();
 const sprites=[];
-async function character(name,x,z,base,height,tint=0xffffff){
+async function loadTexture(name) {
   const texture = await textures.loadAsync('./'+name+'.webp');
   texture.colorSpace=T.SRGBColorSpace;
-  const width=height*texture.image.width/texture.image.height;
-  const actor=new T.Mesh(new T.PlaneGeometry(width,height),new T.MeshBasicMaterial({map:texture,color:tint,alphaTest:.4,side:T.DoubleSide}));
+  return texture;
+}
+function character(texture,x,z,base,height) {
+  const actor=new T.Mesh(new T.PlaneGeometry(1,height),new T.MeshBasicMaterial({map:texture,alphaTest:.46,side:T.DoubleSide}));
+  actor.scale.x=height*texture.image.width/texture.image.height;
   actor.position.set(x,base+height/2,z);
   scene.add(actor);
   sprites.push(actor);
-  const shadow = object(new T.CircleGeometry(1,28),0x677649,x,base+.008,z);
-  shadow.rotation.x=-Math.PI/2;
-  shadow.scale.set(width*.32,width*.19,1);
-  shadow.castShadow=false;
+  return actor;
 }
-Promise.all([character('dino',0,-2.4,0,2.65),character('bird',-3.1,-1.8,0,.66),character('bird',3.05,-2.7,.96,.57,0xffdc80),character('bird',4.01,-2.7,.96,.52,0xffcf75)]).catch(()=>{hint.textContent='Some characters could not load. Reload to try again.';});
+const held=new Set(), player=new T.Vector3(0,1.56,7.2);
+const action=document.querySelector('.action');
+const voice=new Audio('./kindness.wav');
+voice.preload='auto';
+let heading=0,drag=null, started=null, state='waiting', actors=null, audioBlocked=false;
+const birdStart=new T.Vector3(-3.1,.33,-1.8);
+const birdFinish=new T.Vector3(2.27,1.27,-2.7);
+const dinoStart=new T.Vector3(0,1.325,-2.4);
+const dinoFinish=new T.Vector3(-.76,1.325,-3.1);
+let framed=false;
+const groundShadows=[[-3.1,-1.8,.26,.15],[0,-2.4,.57,.28]].map(([x,z,w,h])=>{
+  const shadow=object(new T.CircleGeometry(1,28),0x77754b,x,.012,z);
+  shadow.rotation.x=-Math.PI/2;
+  shadow.scale.set(w,h,1);
+  shadow.castShadow=false;
+  return shadow;
+});
+const loadNames=['dino','dino-1','dino-2','dino-3','dino-4','bird','perch-left','perch-right'];
+Promise.all(loadNames.map(loadTexture)).then(([idle,lift,raise,open,invite,blue,left,right])=>{
+  const dino=character(idle,0,-2.4,0,2.65);
+  const bird=character(blue,-3.1,-1.8,0,.66);
+  character(left,3.22,-2.7,.946,.58);
+  character(right,4.08,-2.7,.935,.53);
+  actors={dino,bird,poses:[idle,lift,raise,open,invite]};
+}).catch(()=>{state='failed';});
 obstacles.push([0,-2.4,.75]);
 
-const held=new Set(), player=new T.Vector3(0,1.56,7.2);
-let heading=0,drag=null, near=false;
+function setPose(actor,texture) {
+  if(actor.material.map===texture)return;
+  actor.material.map=texture;
+  actor.scale.x=2.65*texture.image.width/texture.image.height;
+}
 function reset(){
-  player.set(0,1.56,7.2);heading=0;near=false;
-  hint.textContent='Follow the path to Dino.';
+  player.set(0,1.56,7.2);heading=0;started=null;state='waiting';audioBlocked=false;framed=false;
+  voice.pause();voice.currentTime=0;
+  if(actors){
+    actors.dino.position.copy(dinoStart);
+    actors.bird.position.copy(birdStart);
+    setPose(actors.dino,actors.poses[0]);
+  }
+}
+function begin(){
+  if(state!=='waiting'||!actors||!inRange())return;
+  state='crossing';started=performance.now();audioBlocked=false;
+  voice.play().catch(()=>{if(state==='crossing')audioBlocked=true;});
+}
+function inRange(){return Math.hypot(player.x,player.z+2.4)<3.25;}
+action.addEventListener('click',begin);
+function updateStory(now){
+  if(state==='crossing'){
+    const elapsed=(now-started)/1000;
+    const step=Math.min(1,elapsed/1.2);
+    if(!framed && elapsed>1.65){
+      heading=Math.atan2(player.x-2.0,player.z+2.7);
+      framed=true;
+    }
+    actors.dino.position.lerpVectors(dinoStart,dinoFinish,step*step*(3-2*step));
+    const sequence=[0,1,2,3,4,4,4,4,3,2,1,0];
+    setPose(actors.dino,actors.poses[sequence[Math.min(11,Math.floor(elapsed*6))]]);
+    const u=T.MathUtils.clamp((elapsed-1.15)/2.5,0,1);
+    actors.bird.position.lerpVectors(birdStart,birdFinish,u);
+    actors.bird.position.z+=Math.sin(Math.PI*u)*1.7;
+    actors.bird.position.y=.33+(birdFinish.y-.33)*Math.pow(u,9)+.18*Math.abs(Math.sin(Math.PI*5*u));
+    if(u===1)state='together';
+  }
+  const ready=state==='waiting'&&actors&&inRange();
+  action.hidden=!ready;
+  const message=state==='failed'?'The character art could not load. Reload to try again.'
+    :!actors?'Loading the clearing…'
+    :state==='crossing'?(audioBlocked?'Let’s make room for everyone.':'The blue bird is crossing the clearing.')
+    :state==='together'?'The blue bird has joined the others.'
+    :ready?'Dino is here. Make room for the blue bird.':'Follow the path to Dino.';
+  if(hint.textContent!==message)hint.textContent=message;
+  if(actors){
+    groundShadows[0].position.x=actors.bird.position.x;
+    groundShadows[0].position.z=actors.bird.position.z;
+    groundShadows[0].visible=state!=='together';
+    groundShadows[1].position.x=actors.dino.position.x;
+    groundShadows[1].position.z=actors.dino.position.z;
+    const dinoObstacle=obstacles.at(-1);
+    dinoObstacle[0]=actors.dino.position.x;
+    dinoObstacle[1]=actors.dino.position.z;
+  }
 }
 const keys={ArrowUp:'w',ArrowDown:'s',ArrowLeft:'a',ArrowRight:'d'};
 const key=e=>keys[e.key]||e.key.toLowerCase();
-window.addEventListener('keydown',e=>{if('wasd'.includes(key(e))&&key(e).length===1){e.preventDefault();held.add(key(e));}});
+window.addEventListener('keydown',e=>{if(key(e)==='e'&&!e.repeat)begin();if('wasd'.includes(key(e))&&key(e).length===1){e.preventDefault();held.add(key(e));}});
 window.addEventListener('keyup',e=>held.delete(key(e)));
 window.addEventListener('blur',()=>held.clear());
 for(const button of document.querySelectorAll('[data-key]')){
@@ -124,7 +199,8 @@ function resize(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMa
 window.addEventListener('resize',resize);resize();
 function canWalk(x,z){return Math.abs(x)<10&&z>-9&&z<10&&obstacles.every(([a,b,r])=>Math.hypot(x-a,z-b)>r+.2);}
 const clock=new T.Clock();
-renderer.setAnimationLoop(()=>{
+renderer.setAnimationLoop(now=>{
+  updateStory(now);
   const dt=Math.min(.04,clock.getDelta());
   heading+=(Number(held.has('a'))-Number(held.has('d')))*1.8*dt;
   const distance=(Number(held.has('w'))-Number(held.has('s')))*3.2*dt;
@@ -134,7 +210,5 @@ renderer.setAnimationLoop(()=>{
   camera.position.copy(player);
   camera.rotation.set(-.045,heading,0,'YXZ');
   for(const actor of sprites)actor.rotation.y=Math.atan2(player.x-actor.position.x,player.z-actor.position.z);
-  const close=Math.hypot(player.x,player.z+2.4)<3.25;
-  if(close!==near){near=close;hint.textContent=near?'You’ve reached Dino. Look toward the log.':'Follow the path to Dino.';}
   renderer.render(scene,camera);
 });
