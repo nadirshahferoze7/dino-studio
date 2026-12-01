@@ -86,11 +86,51 @@ const textures = new T.TextureLoader();
 const sprites=[];
 async function loadTexture(name) {
   const texture = await textures.loadAsync('./'+name+'.webp');
-  texture.colorSpace=T.SRGBColorSpace;
-  return texture;
+  const {width,height} = texture.image;
+  const canvas = Object.assign(document.createElement('canvas'), {width,height});
+  const context = canvas.getContext('2d');
+  context.drawImage(texture.image,0,0);
+  const pixels = context.getImageData(0,0,width,height);
+  const original = pixels.data.slice();
+  const contact = name.startsWith('dino') || name === 'bird';
+  for(let y=0;y<height;y++) for(let x=0;x<width;x++){
+    const i=(y*width+x)*4;
+    if(original[i+3]<24) continue;
+    const rgb=original.subarray(i,i+3);
+    const low=Math.min(...rgb), high=Math.max(...rgb);
+    // Tint the baked-in pale ground between the feet. Keep the darker claws.
+    if(contact && y>height*.956 && low>145 && high-low<48){
+      pixels.data[i]=115; pixels.data[i+1]=103; pixels.data[i+2]=67;
+      pixels.data[i+3]=Math.min(original[i+3],120);
+      continue;
+    }
+    if(low<148 || high-low>65) continue;
+    let edge=false;
+    for(let dy=-2;dy<=2&&!edge;dy++) for(let dx=-2;dx<=2;dx++){
+      if(x+dx<0||x+dx>=width||y+dy<0||y+dy>=height||
+         original[((y+dy)*width+x+dx)*4+3]<75){edge=true;break;}
+    }
+    if(!edge) continue;
+    // Replace the pale fringe with a gentle tint sampled just inside the art.
+    let sum=[0,0,0], count=0;
+    for(let dy=-4;dy<=4;dy++) for(let dx=-4;dx<=4;dx++){
+      if(x+dx<0||x+dx>=width||y+dy<0||y+dy>=height)continue;
+      const j=((y+dy)*width+x+dx)*4;
+      const sample=original.subarray(j,j+3);
+      if(original[j+3]<230||Math.min(...sample)>low-9)continue;
+      count++;
+      for(let c=0;c<3;c++)sum[c]+=sample[c];
+    }
+    for(let c=0;c<3;c++)pixels.data[i+c]=count?rgb[c]*.24+sum[c]/count*.76:rgb[c]*.9;
+  }
+  context.putImageData(pixels,0,0);
+  texture.dispose();
+  const masked=new T.CanvasTexture(canvas);
+  masked.colorSpace=T.SRGBColorSpace;
+  return masked;
 }
 function character(texture,x,z,base,height) {
-  const actor=new T.Mesh(new T.PlaneGeometry(1,height),new T.MeshBasicMaterial({map:texture,alphaTest:.46,side:T.DoubleSide}));
+  const actor=new T.Mesh(new T.PlaneGeometry(1,height),new T.MeshBasicMaterial({map:texture,alphaTest:.18,transparent:true,side:T.DoubleSide}));
   actor.scale.x=height*texture.image.width/texture.image.height;
   actor.position.set(x,base+height/2,z);
   scene.add(actor);
@@ -107,11 +147,21 @@ const birdFinish=new T.Vector3(2.27,1.27,-2.7);
 const dinoStart=new T.Vector3(0,1.325,-2.4);
 const dinoFinish=new T.Vector3(-.76,1.325,-3.1);
 let framed=false;
-const groundShadows=[[-3.1,-1.8,.26,.15],[0,-2.4,.57,.28]].map(([x,z,w,h])=>{
-  const shadow=object(new T.CircleGeometry(1,28),0x77754b,x,.012,z);
+const shadowCanvas=Object.assign(document.createElement('canvas'),{width:64,height:64});
+const shadowContext=shadowCanvas.getContext('2d');
+const falloff=shadowContext.createRadialGradient(32,32,4,32,32,31);
+falloff.addColorStop(0,'rgba(65,49,25,.48)');
+falloff.addColorStop(.55,'rgba(65,49,25,.26)');
+falloff.addColorStop(1,'rgba(65,49,25,0)');
+shadowContext.fillStyle=falloff;
+shadowContext.fillRect(0,0,64,64);
+const shadowTexture=new T.CanvasTexture(shadowCanvas);
+shadowTexture.colorSpace=T.SRGBColorSpace;
+const groundShadows=[[-3.1,-1.8,.86,.5],[0,-2.4,2.02,.92]].map(([x,z,w,h])=>{
+  const shadow=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:shadowTexture,transparent:true,depthWrite:false}));
   shadow.rotation.x=-Math.PI/2;
-  shadow.scale.set(w,h,1);
-  shadow.castShadow=false;
+  shadow.position.set(x,.012,z);
+  scene.add(shadow);
   return shadow;
 });
 const loadNames=['dino','dino-1','dino-2','dino-3','dino-4','bird','perch-left','perch-right'];
