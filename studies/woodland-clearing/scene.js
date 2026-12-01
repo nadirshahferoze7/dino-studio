@@ -157,7 +157,7 @@ const held=new Set(), player=new T.Vector3(0,1.56,7.2);
 const action=document.querySelector('.action');
 const voice=new Audio('./kindness.wav');
 voice.preload='auto';
-let heading=0,drag=null, started=null, state='waiting', actors=null, audioBlocked=false;
+let heading=0,drag=null, started=null, state='waiting', actors=null;
 const birdStart=new T.Vector3(-3.1,.33,-1.8);
 const birdFinish=new T.Vector3(2.27,1.27,-2.7);
 const dinoStart=new T.Vector3(0,1.325,-2.4);
@@ -196,7 +196,7 @@ function setPose(actor,texture) {
   actor.scale.x=2.65*texture.image.width/texture.image.height;
 }
 function reset(){
-  player.set(0,1.56,7.2);heading=0;started=null;state='waiting';audioBlocked=false;framed=false;
+  player.set(0,1.56,7.2);heading=0;started=null;state='waiting';framed=false;
   voice.pause();voice.currentTime=0;
   if(actors){
     actors.dino.position.copy(dinoStart);
@@ -205,9 +205,10 @@ function reset(){
   }
 }
 function begin(){
-  if(state!=='waiting'||!actors)return;
-  state='crossing';started=performance.now();audioBlocked=false;
-  voice.play().catch(()=>{if(state==='crossing')audioBlocked=true;});
+  if(!actors || (state!=='waiting' && state!=='together'))return;
+  if(state==='together')reset();
+  state='crossing';started=performance.now();
+  voice.play().catch(()=>{ /* The on-screen dialogue remains visible. */ });
 }
 action.addEventListener('click',begin);
 function updateStory(now){
@@ -229,7 +230,7 @@ function updateStory(now){
   }
   const message=state==='failed'?'The character art could not load. Reload to try again.'
     :!actors?'Loading the clearing…'
-    :state==='crossing'?(audioBlocked?'Let’s make room for everyone.':'The blue bird is crossing the clearing.')
+    :state==='crossing'?'Dino: “Let’s make room for everyone.”'
     :state==='together'?'The blue bird has joined the others.'
     :'Select Make room beside Dino, or press E.';
   if(hint.textContent!==message)hint.textContent=message;
@@ -263,8 +264,10 @@ window.addEventListener('resize',resize);resize();
 function canWalk(x,z){return Math.abs(x)<10&&z>-9&&z<10&&obstacles.every(([a,b,r])=>Math.hypot(x-a,z-b)>r+.2);}
 const tagPoint=new T.Vector3();
 function placeAction(){
-  action.hidden=state!=='waiting'||!actors;
+  action.hidden=!actors || (state!=='waiting' && state!=='together');
   if(action.hidden)return;
+  const label=state==='together'?'Replay Make room':'Make room';
+  if(action.textContent!==label)action.textContent=label;
   const dino=actors.dino;
   camera.updateMatrixWorld();
   tagPoint.copy(dino.position);
