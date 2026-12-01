@@ -93,6 +93,19 @@ async function loadTexture(name) {
   const pixels = context.getImageData(0,0,width,height);
   const original = pixels.data.slice();
   const contact = name.startsWith('dino') || name === 'bird';
+  // Measure inward from every alpha boundary, including gaps between limbs.
+  const edgeBand=Math.max(2,Math.round(Math.min(width,height)*.013));
+  const stride=width+2;
+  const distance=new Uint16Array(stride*(height+2));
+  for(let y=1;y<=height;y++) for(let x=1;x<=width;x++){
+    const i=y*stride+x;
+    if(original[((y-1)*width+x-1)*4+3]>180)
+      distance[i]=1+Math.min(distance[i-1],distance[i-stride],distance[i-stride-1],distance[i-stride+1]);
+  }
+  for(let y=height;y>0;y--) for(let x=width;x>0;x--){
+    const i=y*stride+x;
+    distance[i]=Math.min(distance[i],1+Math.min(distance[i+1],distance[i+stride],distance[i+stride-1],distance[i+stride+1]));
+  }
   for(let y=0;y<height;y++) for(let x=0;x<width;x++){
     const i=(y*width+x)*4;
     if(original[i+3]<24) continue;
@@ -104,24 +117,27 @@ async function loadTexture(name) {
       pixels.data[i+3]=Math.min(original[i+3],120);
       continue;
     }
-    if(low<148 || high-low>65) continue;
-    let edge=false;
-    for(let dy=-2;dy<=2&&!edge;dy++) for(let dx=-2;dx<=2;dx++){
-      if(x+dx<0||x+dx>=width||y+dy<0||y+dy>=height||
-         original[((y+dy)*width+x+dx)*4+3]<75){edge=true;break;}
+    const depth=distance[(y+1)*stride+x+1];
+    if(depth>edgeBand || low<172 || high-low>72) continue;
+    // Borrow local color from solid interior pixels. Favor darker samples so
+    // a bright backdrop cannot simply be averaged back into the rim.
+    const radius=edgeBand*3;
+    const sum=[0,0,0];
+    let weight=0;
+    for(let dy=-radius;dy<=radius;dy++) for(let dx=-radius;dx<=radius;dx++){
+      const sx=x+dx,sy=y+dy;
+      if(sx<0||sx>=width||sy<0||sy>=height||
+         distance[(sy+1)*stride+sx+1]<=edgeBand) continue;
+      const j=(sy*width+sx)*4;
+      const sampleLow=Math.min(original[j],original[j+1],original[j+2]);
+      const w=Math.max(0,low-sampleLow-7)/(1+Math.hypot(dx,dy));
+      weight+=w;
+      for(let c=0;c<3;c++)sum[c]+=original[j+c]*w;
     }
-    if(!edge) continue;
-    // Replace the pale fringe with a gentle tint sampled just inside the art.
-    let sum=[0,0,0], count=0;
-    for(let dy=-4;dy<=4;dy++) for(let dx=-4;dx<=4;dx++){
-      if(x+dx<0||x+dx>=width||y+dy<0||y+dy>=height)continue;
-      const j=((y+dy)*width+x+dx)*4;
-      const sample=original.subarray(j,j+3);
-      if(original[j+3]<230||Math.min(...sample)>low-9)continue;
-      count++;
-      for(let c=0;c<3;c++)sum[c]+=sample[c];
-    }
-    for(let c=0;c<3;c++)pixels.data[i+c]=count?rgb[c]*.24+sum[c]/count*.76:rgb[c]*.9;
+    const blend=.98-.36*depth/edgeBand;
+    for(let c=0;c<3;c++)pixels.data[i+c]=weight
+      ? rgb[c]*(1-blend)+sum[c]/weight*blend
+      : rgb[c]*(1-.14*blend);
   }
   context.putImageData(pixels,0,0);
   texture.dispose();

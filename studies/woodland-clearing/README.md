@@ -8,3 +8,7 @@ Serve this directory as static files and open index.html. Use W/S or up/down to 
 ## Make room
 
 Approach Dino and select **Make room** or press E. Dino steps aside and plays the approved “Let's make room for everyone” recording while the blue bird crosses to join the two birds on the log. Reset returns the entire scene to its starting state. The pair use separate cutouts from the woodland painting. Rebuild the sprites and copy the approved audio with `python prepare-art.py` in the recovery checkout (requires OpenCV and NumPy).
+
+## Reusing cutouts
+
+All sprites pass through the same alpha-edge treatment in scene.js. Use a transparent cutout, then let the renderer blend the pale rim toward nearby interior colors. Internal gaps use the same treatment. Keep the feathered contact shadow on the terrain as a separate layer. An opaque piece of background larger than the edge band still needs a transparent opening in the source mask, as with the gap between the blue bird’s feet.
