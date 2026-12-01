@@ -85,7 +85,7 @@ for(const x of [2.35,3.1,3.9,4.56]) obstacles.push([x,-2.7,.58]);
 const textures = new T.TextureLoader();
 const sprites=[];
 async function loadTexture(name) {
-  const texture = await textures.loadAsync('./'+name+'.webp');
+  const texture = await textures.loadAsync('./'+name+'.webp'+(name==='bird'?'?v=4':''));
   const {width,height} = texture.image;
   const canvas = Object.assign(document.createElement('canvas'), {width,height});
   const context = canvas.getContext('2d');

@@ -33,6 +33,11 @@ blue = art[635:,580:1000]
 outline = [(18,93),(54,81),(64,54),(87,30),(118,16),(150,13),(180,20),(206,33),(231,56),(253,93),(280,120),(304,158),(329,194),(350,244),(344,252),(373,276),(392,293),(387,296),(368,301),(346,300),(309,279),(285,295),(250,311),(215,319),(206,338),(224,341),(223,347),(175,351),(154,349),(156,344),(102,345),(88,342),(99,335),(123,334),(139,319),(104,309),(77,296),(56,277),(36,245),(24,224),(21,198),(25,169),(38,133),(48,111)]
 mask = np.zeros(blue.shape[:2],np.uint8)
 cv.fillPoly(mask,[np.array(outline)],255)
+# The white backdrop also shows through the opening between the two feet.
+foot = blue[317:]
+light = foot.min(2) > 175
+neutral = foot.max(2).astype(int) - foot.min(2) < 30
+mask[317:][light & neutral] = 0
 save('bird',blue,mask)
 for pose in range(5):
     extract('dino' if pose==0 else f'dino-{pose}',atlas[:440,pose*320:(pose+1)*320],24,True)
