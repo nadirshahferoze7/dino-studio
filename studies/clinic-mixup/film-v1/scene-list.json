@@ -1,0 +1,277 @@
+{
+  "title": "Dino Spots the Clinic Mix-Up",
+  "version": "clinic-film-v1",
+  "status": "director review cut",
+  "duration": 55,
+  "fps": 24,
+  "size": [
+    1280,
+    720
+  ],
+  "comparison": {
+    "start": 19,
+    "end": 27,
+    "interactivePrompt": "Which details do not match?",
+    "choices": [
+      "Ask the nurse to check",
+      "Continue without asking"
+    ],
+    "correctChoice": 0
+  },
+  "scenes": [
+    {
+      "id": "welcome",
+      "start": 0,
+      "end": 3,
+      "title": "A checkup at the Woodland Clinic",
+      "story": "Establish Dino, the nurse, and the waiting patient.",
+      "dino": "waiting",
+      "nurse": "idle"
+    },
+    {
+      "id": "arrival",
+      "start": 3,
+      "end": 6,
+      "title": "Dino arrives",
+      "story": "Dino explains why he is here.",
+      "dino": "waiting",
+      "nurse": "listens"
+    },
+    {
+      "id": "greeting",
+      "start": 6,
+      "end": 10.5,
+      "title": "Two details",
+      "story": "The nurse asks Dino to identify himself.",
+      "dino": "waiting",
+      "nurse": "speaks"
+    },
+    {
+      "id": "identity",
+      "start": 10.5,
+      "end": 15.6,
+      "title": "Dino Alder",
+      "story": "Dino gives his name and birthday.",
+      "dino": "raises-wrist",
+      "nurse": "listens"
+    },
+    {
+      "id": "card",
+      "start": 15.6,
+      "end": 19,
+      "title": "A card to check",
+      "story": "The nurse holds out a card.",
+      "dino": "reads-card",
+      "nurse": "offers-card"
+    },
+    {
+      "id": "compare",
+      "start": 19,
+      "end": 27,
+      "title": "Look closely",
+      "story": "Compare the full name and birth date on both items.",
+      "dino": "reads-card",
+      "nurse": "offers-card"
+    },
+    {
+      "id": "speak-up",
+      "start": 27,
+      "end": 32.3,
+      "title": "Dino speaks up",
+      "story": "Dino politely points out the different birth date.",
+      "dino": "raises-hand",
+      "nurse": "listens"
+    },
+    {
+      "id": "recheck",
+      "start": 32.3,
+      "end": 38.4,
+      "title": "The nurse checks again",
+      "story": "The nurse acknowledges the mix-up and retrieves Dino\u2019s card.",
+      "dino": "concern",
+      "nurse": "checks-card"
+    },
+    {
+      "id": "match",
+      "start": 38.4,
+      "end": 42.3,
+      "title": "The matching card",
+      "story": "Hold on the corrected name and birth date.",
+      "dino": "nods",
+      "nurse": "reassures"
+    },
+    {
+      "id": "relief",
+      "start": 42.3,
+      "end": 45,
+      "title": "A little question helped",
+      "story": "Dino is relieved.",
+      "dino": "relief",
+      "nurse": "reassures"
+    },
+    {
+      "id": "other-patient",
+      "start": 45,
+      "end": 49.2,
+      "title": "Another Dino",
+      "story": "The fox reveals the similar name behind the mix-up.",
+      "dino": "relief",
+      "nurse": "listens"
+    },
+    {
+      "id": "ending",
+      "start": 49.2,
+      "end": 55,
+      "title": "Mix-up spotted",
+      "story": "Dino noticed, asked, and helped the nurse check.",
+      "dino": "relief",
+      "nurse": "reassures"
+    }
+  ],
+  "dialogue": [
+    {
+      "key": "dino-arrival",
+      "start": 3.15,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup.",
+      "audio": "../audio/dino-arrival.wav"
+    },
+    {
+      "key": "nurse-greeting",
+      "start": 6.2,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?",
+      "audio": "../audio/nurse-greeting.wav"
+    },
+    {
+      "key": "dino-identifies",
+      "start": 10.7,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder. My birthday is June twelfth.",
+      "audio": "../audio/dino-identifies.wav"
+    },
+    {
+      "key": "nurse-card",
+      "start": 15.85,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card.",
+      "audio": "../audio/nurse-card.wav"
+    },
+    {
+      "key": "dino-question",
+      "start": 27.2,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+      "audio": "../audio/dino-question.wav"
+    },
+    {
+      "key": "nurse-rechecks",
+      "start": 32.55,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours.",
+      "audio": "../audio/nurse-rechecks.wav"
+    },
+    {
+      "key": "dino-relief",
+      "start": 42.55,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked.",
+      "audio": "../audio/dino-relief.wav"
+    },
+    {
+      "key": "fox-waiting",
+      "start": 45.25,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too.",
+      "audio": "../audio/fox-waiting.wav"
+    }
+  ],
+  "captions": [
+    {
+      "start": 3.434,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup."
+    },
+    {
+      "start": 6.456,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?"
+    },
+    {
+      "start": 11.005,
+      "end": 12.827,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder."
+    },
+    {
+      "start": 12.827,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My birthday is June twelfth."
+    },
+    {
+      "start": 16.123,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card."
+    },
+    {
+      "start": 27.527,
+      "end": 29.995,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first."
+    },
+    {
+      "start": 29.995,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Mine says June twelfth."
+    },
+    {
+      "start": 32.818,
+      "end": 34.357,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up."
+    },
+    {
+      "start": 34.357,
+      "end": 36.697,
+      "speaker": "Nurse",
+      "text": "This card belongs to another patient."
+    },
+    {
+      "start": 36.697,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Let me get yours."
+    },
+    {
+      "start": 42.844,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked."
+    },
+    {
+      "start": 45.411,
+      "end": 46.649,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash."
+    },
+    {
+      "start": 46.649,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "I'm waiting for my checkup too."
+    }
+  ]
+}

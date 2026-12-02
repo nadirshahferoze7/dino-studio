@@ -1,0 +1,534 @@
+{
+  "voice": "dino_fenrir_michael_30_70",
+  "key": "dino-question",
+  "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+  "intention": "dino-question",
+  "line": 4,
+  "label": "Dino \u2014 locked Voice B v1.1",
+  "recipe": {
+    "am_fenrir": 0.3,
+    "am_michael": 0.7
+  },
+  "engineInput": "Wait. That card says June twenty-first. Mine says June twelfth.",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "modelRevision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "engine": "HeadTTS 1.3.0",
+  "speed": 1,
+  "sampleRate": 24000,
+  "durationMs": 4725,
+  "wavSha256": "f71810eadc959ad13904acea427f0560fc7867f97fcfece339ac7266758453a5",
+  "pcmSha256": "136622da1c500ee1e4889cfcd29807e61bc75e6734b88b16e9b4bc7c692c48c4",
+  "container": "Standard RIFF header around unchanged engine PCM; avoids upstream WAV header bug",
+  "timingSource": "Kokoro predicted token durations via HeadTTS; no acoustic forced alignment",
+  "cues": [
+    {
+      "id": "U",
+      "phoneme": "w",
+      "start": 407,
+      "duration": 60,
+      "pose": 5
+    },
+    {
+      "id": "E",
+      "phoneme": "A",
+      "start": 457,
+      "duration": 165,
+      "pose": 3
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 612,
+      "duration": 48,
+      "pose": 7
+    },
+    {
+      "id": "TH",
+      "phoneme": "\u00f0",
+      "start": 725,
+      "duration": 53,
+      "pose": 7
+    },
+    {
+      "id": "aa",
+      "phoneme": "\u00e6",
+      "start": 768,
+      "duration": 135,
+      "pose": 2
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 893,
+      "duration": 44,
+      "pose": 7
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 977,
+      "duration": 57,
+      "pose": 2
+    },
+    {
+      "id": "aa",
+      "phoneme": "\u0251",
+      "start": 1024,
+      "duration": 123,
+      "pose": 2
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 1137,
+      "duration": 60,
+      "pose": 4
+    },
+    {
+      "id": "DD",
+      "phoneme": "d",
+      "start": 1187,
+      "duration": 54,
+      "pose": 7
+    },
+    {
+      "id": "SS",
+      "phoneme": "s",
+      "start": 1281,
+      "duration": 44,
+      "pose": 3
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 1315,
+      "duration": 110,
+      "pose": 3
+    },
+    {
+      "id": "SS",
+      "phoneme": "z",
+      "start": 1415,
+      "duration": 59,
+      "pose": 3
+    },
+    {
+      "id": "CH",
+      "phoneme": "\u02a4",
+      "start": 1529,
+      "duration": 50,
+      "pose": 3
+    },
+    {
+      "id": "U",
+      "phoneme": "u",
+      "start": 1569,
+      "duration": 114,
+      "pose": 5
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 1673,
+      "duration": 59,
+      "pose": 7
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 1773,
+      "duration": 61,
+      "pose": 7
+    },
+    {
+      "id": "U",
+      "phoneme": "w",
+      "start": 1824,
+      "duration": 35,
+      "pose": 5
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 1849,
+      "duration": 64,
+      "pose": 3
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 1903,
+      "duration": 40,
+      "pose": 7
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 1933,
+      "duration": 60,
+      "pose": 7
+    },
+    {
+      "id": "I",
+      "phoneme": "i",
+      "start": 1983,
+      "duration": 100,
+      "pose": 3
+    },
+    {
+      "id": "FF",
+      "phoneme": "f",
+      "start": 2073,
+      "duration": 60,
+      "pose": 6
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025c",
+      "start": 2123,
+      "duration": 111,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 2224,
+      "duration": 85,
+      "pose": 4
+    },
+    {
+      "id": "SS",
+      "phoneme": "s",
+      "start": 2299,
+      "duration": 82,
+      "pose": 3
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 2371,
+      "duration": 251,
+      "pose": 7
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 2795,
+      "duration": 60,
+      "pose": 1
+    },
+    {
+      "id": "I",
+      "phoneme": "I",
+      "start": 2845,
+      "duration": 179,
+      "pose": 3
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 3014,
+      "duration": 60,
+      "pose": 7
+    },
+    {
+      "id": "SS",
+      "phoneme": "s",
+      "start": 3117,
+      "duration": 57,
+      "pose": 3
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 3164,
+      "duration": 110,
+      "pose": 3
+    },
+    {
+      "id": "SS",
+      "phoneme": "z",
+      "start": 3264,
+      "duration": 60,
+      "pose": 3
+    },
+    {
+      "id": "CH",
+      "phoneme": "\u02a4",
+      "start": 3389,
+      "duration": 57,
+      "pose": 3
+    },
+    {
+      "id": "U",
+      "phoneme": "u",
+      "start": 3436,
+      "duration": 130,
+      "pose": 5
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 3556,
+      "duration": 61,
+      "pose": 7
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 3678,
+      "duration": 84,
+      "pose": 7
+    },
+    {
+      "id": "U",
+      "phoneme": "w",
+      "start": 3752,
+      "duration": 60,
+      "pose": 5
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 3802,
+      "duration": 158,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "l",
+      "start": 3950,
+      "duration": 88,
+      "pose": 4
+    },
+    {
+      "id": "FF",
+      "phoneme": "f",
+      "start": 4028,
+      "duration": 92,
+      "pose": 6
+    },
+    {
+      "id": "TH",
+      "phoneme": "\u03b8",
+      "start": 4110,
+      "duration": 351,
+      "pose": 7
+    }
+  ],
+  "raw": {
+    "phonemes": [
+      "w",
+      "A",
+      "t",
+      "\u00f0",
+      "\u00e6",
+      "t",
+      "k",
+      "\u0251",
+      "\u0279",
+      "d",
+      "s",
+      "\u025b",
+      "z",
+      "\u02a4",
+      "u",
+      "n",
+      "t",
+      "w",
+      "\u025b",
+      "n",
+      "t",
+      "i",
+      "f",
+      "\u025c",
+      "\u0279",
+      "s",
+      "t",
+      "m",
+      "I",
+      "n",
+      "s",
+      "\u025b",
+      "z",
+      "\u02a4",
+      "u",
+      "n",
+      "t",
+      "w",
+      "\u025b",
+      "l",
+      "f",
+      "\u03b8"
+    ],
+    "words": [
+      "Wait. ",
+      "That ",
+      "card ",
+      "says ",
+      "June ",
+      "twenty-first. ",
+      "Mine ",
+      "says ",
+      "June ",
+      "twelfth."
+    ],
+    "wtimes": [
+      407,
+      725,
+      977,
+      1281,
+      1529,
+      1773,
+      2795,
+      3117,
+      3389,
+      3678
+    ],
+    "wdurations": [
+      328,
+      262,
+      314,
+      258,
+      254,
+      1032,
+      332,
+      282,
+      299,
+      960
+    ],
+    "visemes": [
+      "U",
+      "E",
+      "DD",
+      "TH",
+      "aa",
+      "DD",
+      "kk",
+      "aa",
+      "RR",
+      "DD",
+      "SS",
+      "E",
+      "SS",
+      "CH",
+      "U",
+      "nn",
+      "DD",
+      "U",
+      "E",
+      "nn",
+      "DD",
+      "I",
+      "FF",
+      "E",
+      "RR",
+      "SS",
+      "DD",
+      "PP",
+      "I",
+      "nn",
+      "SS",
+      "E",
+      "SS",
+      "CH",
+      "U",
+      "nn",
+      "DD",
+      "U",
+      "E",
+      "RR",
+      "FF",
+      "TH"
+    ],
+    "vtimes": [
+      407,
+      457,
+      612,
+      725,
+      768,
+      893,
+      977,
+      1024,
+      1137,
+      1187,
+      1281,
+      1315,
+      1415,
+      1529,
+      1569,
+      1673,
+      1773,
+      1824,
+      1849,
+      1903,
+      1933,
+      1983,
+      2073,
+      2123,
+      2224,
+      2299,
+      2371,
+      2795,
+      2845,
+      3014,
+      3117,
+      3164,
+      3264,
+      3389,
+      3436,
+      3556,
+      3678,
+      3752,
+      3802,
+      3950,
+      4028,
+      4110
+    ],
+    "vdurations": [
+      60,
+      165,
+      48,
+      53,
+      135,
+      44,
+      57,
+      123,
+      60,
+      54,
+      44,
+      110,
+      59,
+      50,
+      114,
+      59,
+      61,
+      35,
+      64,
+      40,
+      60,
+      100,
+      60,
+      111,
+      85,
+      82,
+      251,
+      60,
+      179,
+      60,
+      57,
+      110,
+      60,
+      57,
+      130,
+      61,
+      84,
+      60,
+      158,
+      88,
+      92,
+      351
+    ],
+    "audioEncoding": "pcm"
+  }
+}

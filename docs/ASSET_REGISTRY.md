@@ -99,3 +99,7 @@ v0.9.7-depth adds one exact30/70 style bank,3 fresh original chapter WAVs/engine
 
 ## 2026-11-28 — independent studio handoff
 Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+
+
+## 2026-12-02 — clinic film v1
+Recovered original clinic art/audio/timing from TestingClinicSimulationv0.1 (1ce763a), and original acting-test source from the supplied archive (d11fdf7). Whole-character poses remain secondary candidates; approved hero/turnaround and locked Voice B unchanged. Added studies/clinic-mixup/film-v1 with 55s rendered review cut, CPU build/finish scripts, shared scene list, captions, illustrated story, preview player and QA evidence. Branch: production/clinic-film-v1; no master approval or Pages publication claimed.
