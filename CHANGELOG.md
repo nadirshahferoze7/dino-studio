@@ -248,3 +248,7 @@ Film: studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4, 1280x720, 24fps, 
 
 ## 2026-12-02 — director rejects clinic v1 acting
 Director reports missing/mismatched opening expressions and static expressions unrelated to dialogue. Agent review confirms smile-heavy pose selection by filename, one animated concern shot, static listeners, and missing motivated gaze/reactions. Film v1 is rejected for acting quality; technical playback checks do not constitute artistic acceptance. Preserve the cut and assets. Requirements: studies/clinic-mixup/film-v1/ACTING_REBUILD.md. Next: author/validate appropriate expression assets and a continuous speaking/listening/reaction exchange before another full render. No corrected movie produced yet; do not claim this feedback checkpoint fixes the acting.
+
+
+## 2026-12-02 — short listening/answering candidate
+Produced studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4, 12 seconds. New closed-mouth listening artwork derived with built-in image edit from the clinic waiting pose; approved originals unchanged. Stable drawing, coarse two-mouth blend, active-speaker timing, bounded gaze and restrained acknowledgement. Original nurse greeting and locked Voice B identification WAVs reused. Full decode and managed Chrome normal-speed playback/replay passed. Direct smile-compression experiment distorted muzzle and was rejected/preserved. This is a limited test, not professional full facial acting, not a complete film revision or approved new master. Director review remains pending before the full cut is rebuilt.

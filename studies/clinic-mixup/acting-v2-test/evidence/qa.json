@@ -1,0 +1,12 @@
+{
+  "duration": 12.0,
+  "full_decode": "passed",
+  "browser_play_to_ended": true,
+  "browser_replay_seconds": 0.155022,
+  "rate": 1,
+  "no_media_error": true,
+  "status": "limited acting candidate; director review pending",
+  "limits": "two mouth drawings; subtle gaze/acknowledgement; static body pose; no full facial rig",
+  "source_image_sha256": "e27816496f93bcc7f0da84eb9f7b5e95b380f0f14ded08e00fd17fbd00f0e29f",
+  "video_sha256": "1e601353ca5a37c66320ab5bcfa80cc94b48599ada4219d6072d9804a140e9f7"
+}
