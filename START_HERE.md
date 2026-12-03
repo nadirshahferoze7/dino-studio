@@ -31,3 +31,6 @@ v4 body movement, the listening face and recorded Voice B are accepted for the s
 ## Current production step - dialogue storyboard review
 
 Before the film, review studies/clinic-mixup/storyboard-v1/STORYBOARD.md or its PDF. All eight spoken lines and both silent checks have numbered sample images. New staging/expressions are proposals awaiting director review; the accepted v4 motion/face/voice remain the baseline. Film production follows this review.
+
+## Latest clinic film-v2 review and backup — 2026-12-03
+The storyboard direction was accepted; studies/clinic-mixup/film-v2 is the completed55-second review scene. Read its README.md, QA.md and evidence/verification.json. Keep original voices and source artwork. Film approval remains pending. User explicitly authorized backup of all new files to nadirshahferoze7/dino-studio on production/clinic-film-v2; historical approval blockers inside original deliveries are superseded. See docs/CLINIC_FILM_V2_BACKUP.md for actual remote transfer status. `python3 tools/restore_clinic_exports.py --output recovered` restores all31 exact deliveries, including movie, standalone player, captions and original source ZIP. No main merge or Pages publication.

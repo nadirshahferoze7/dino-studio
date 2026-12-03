@@ -34,3 +34,6 @@ Read docs/ACTING_LESSONS_2026-12-03.md before new clinic animation. v4 connected
 
 ## 2026-12-03 - storyboard before film
 The director requested a sample image for each dialogue to approve direction and basic actions. Read studies/clinic-mixup/storyboard-v1 before the film rebuild. Ten numbered samples cover the eight spoken lines and two silent checks. Keep dialogue, listener reactions, prop ownership and wristband side explicit. These are new direction candidates awaiting review; do not infer approval from the earlier v4 body-motion acceptance.
+
+## 2026-12-03 — clinic film-v2 backup explicitly authorized
+Director accepted the storyboard direction and authorized a complete scene; film-v2 is a new 55-second review cut, not an approved master. See film-v2/README.md and QA.md. User explicitly answered yes to backing up all new scene source, artwork, video and notes to https://github.com/nadirshahferoze7/dino-studio on production/clinic-film-v2. This resolves the destination-confirmation blocker; no main merge, Pages deployment or new Actions is implied. Preserve original delivered archive bytes using exact export recovery recipes; historical blocked-status wording inside original artifacts is not current authorization status.

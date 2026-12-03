@@ -294,3 +294,8 @@ Director requests a sample image for each dialogue to confirm direction and basi
 
 ## 2026-12-03 — ten-frame dialogue storyboard ready for director review
 Created studies/clinic-mixup/storyboard-v1: eight exact recorded dialogue lines plus two silent checking moments, with selected full-colour PNGs, speaker/listener action notes, timing/continuity JSON, prompt provenance, a ten-page PDF and deterministic PDF assembly source. Corrected frame 09's card style and restored the missing corrected card in frame 10; initial variants are preserved. All ten PDF pages rendered/inspected and dialogue/bounds checks passed. These are direction candidates, not a new approved master or a film. The full-film rebuild is paused for storyboard review, as the director requested. Accepted v4 motion, existing artwork and voice remain unchanged.
+
+## 2026-12-03 — clinic film-v2 and authorized recovery backup
+- Completed the storyboard-directed55-second limited 2.5D review: original voices/captions, connected weight/breathing/head/arm response, stable quiet identity checks, softer source-pixel mouths and nurse acknowledgement close-up.
+- Preserved rejected seam/painted-lid studies, generated production layers/patches, runtime/source and verification evidence. Final artistic approval remains pending.
+- User explicitly confirmed backup to nadirshahferoze7/dino-studio. Recovered the delivered source after scratch maintenance, verified146 original files, added byte-exact recovery for four new deliveries, and tested all31 export restorations. Remote asset transfer/verification pending at this checkpoint.
