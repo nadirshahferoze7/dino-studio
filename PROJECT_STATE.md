@@ -1,4 +1,8 @@
-# Project state — updated 2026-11-28
+# Project state — updated 2026-12-03
+
+## Current checkpoint — 3 December 2026
+Accepted clinic body baseline: `studies/clinic-mixup/acting-v4-body/`, with the accepted listening face and recorded Voice B. Read `docs/ACTING_LESSONS_2026-12-03.md` and the final dated entries before earlier history. The 55-second film still needs an acting rebuild.
+
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
@@ -245,3 +249,53 @@ Reconciled latest canonical voice.json and VOICE_MILESTONE_COMPLETE.md: director
 
 ## 2026-11-28 — independent studio handoff
 Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+
+
+## 2026-12-02 — clinic film production resumed
+Director requests a complete 45–60 second review cut, existing clinic/voice/poses, captions, reusable scene list and editable source. Restored clinic source from TestingClinicSimulationv0.1 commit 1ce763a; recovered acting-test source from the supplied ZIP. Approved reference hashes match identity.json. New version: studies/clinic-mixup/film-v1, 55-second deterministic Python/Pillow/SciPy + FFmpeg cut. Quiet comparison 19–27 seconds before Dino speaks. Source checkpoint precedes rendering and playback QA; no new master approval claimed. Local Chromium launcher cannot find its executable, so HyperFrames is not a production dependency. Windows PC and Blender unnecessary for this cut. Next: finish render, inspect motion/captions, test actual browser playback/replay, save evidence and final media.
+
+
+## 2026-12-02 — clinic 55-second review cut completed
+Film: studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4, 1280x720, 24fps, 1320 frames, H.264/AAC. Eight existing dialogue recordings, 13 captions, 19–27s quiet comparison before Dino speaks, matching-card hold 38.4–42.3s. Source PCM uniformly attenuated 1dB for AAC headroom; original WAVs unchanged (one full-scale sample inherited in nurse greeting). Complete decode, timeline/caption checks and sample-exact mix verification passed. Managed Chrome preview played final cut to ended at normal speed; replay and pause passed, no media error. Actual motion sampled, fox seated continuity fixed. Scene JSON also drives an illustrated story and carries interaction metadata; existing interactive lesson retained. Review cut only; director creative/master approval remains pending. System Chromium missing; no HyperFrames dependency, no Blender/Windows production. Default-main push was rejected by automatic approval review; use production/clinic-film-v1 and a reviewable PR. See film README and evidence/verification.json. Next: director reviews this complete cut; publish through existing Pages only after merge authorization.
+
+
+## 2026-12-02 — director rejects clinic v1 acting
+Director reports missing/mismatched opening expressions and static expressions unrelated to dialogue. Agent review confirms smile-heavy pose selection by filename, one animated concern shot, static listeners, and missing motivated gaze/reactions. Film v1 is rejected for acting quality; technical playback checks do not constitute artistic acceptance. Preserve the cut and assets. Requirements: studies/clinic-mixup/film-v1/ACTING_REBUILD.md. Next: author/validate appropriate expression assets and a continuous speaking/listening/reaction exchange before another full render. No corrected movie produced yet; do not claim this feedback checkpoint fixes the acting.
+
+
+## 2026-12-02 — short listening/answering candidate
+Produced studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4, 12 seconds. New closed-mouth listening artwork derived with built-in image edit from the clinic waiting pose; approved originals unchanged. Stable drawing, coarse two-mouth blend, active-speaker timing, bounded gaze and restrained acknowledgement. Original nurse greeting and locked Voice B identification WAVs reused. Full decode and managed Chrome normal-speed playback/replay passed. Direct smile-compression experiment distorted muzzle and was rejected/preserved. This is a limited test, not professional full facial acting, not a complete film revision or approved new master. Director review remains pending before the full cut is rebuilt.
+
+
+## 2026-12-02 — calmer mouth and conversation motion v3
+Director accepts the new listening face/exchange direction (“much much better”) but finds the mouth perceptually too fast despite synchronization. Director requests softer syllabic movement and conversational gaze/body acting, then says proceed. New 12-second study: studies/clinic-mixup/acting-v3-conversation. Nearby vowel cues grouped/smoothed, smaller opaque mouth aperture, eyes lead a thinking glance before response, attentive upper-body lean, local head acknowledgements, preparation breath and small hand emphasis. Original voice WAV and encoded AAC streams are byte-identical to v2. Dino mouth-envelope peaks reduced 25 to 8; nurse 18 to 7. Sampled feet and foreground-component checks pass; final full decode and managed Chrome normal-speed playback/replay pass. Translucent-mouth first v3 encode rejected/preserved. Final mouth/resting frames inspected. No new blink/brow system or full rig claimed; body gestures remain restrained 2D source-pixel warps. v2 accepted direction and all prior renders preserved. v3 is pending director motion review; complete film rebuild remains next after this bounded study.
+
+
+## 2026-12-03 — interrupted conversation v3 transfer resumed
+Recovered the existing final v3 bytes without regenerating artwork, voice or animation. Independently rechecked the complete MP4 decode, its recorded SHA-256, ZIP CRC, and byte-identical encoded AAC against v2. Extracted the delivered source ZIP into a fresh folder and rendered frames at 1.5, 4.3, 7.7 and 11 seconds successfully. Earlier normal-speed browser evidence is retained as historical QA; no new browser playback is claimed. Added final source, media, rejected experiment and evidence to the production branch checkpoint. Current review remains the 12-second v3 conversation; director creative approval and full-film rebuild remain pending. No main merge or Pages publication.
+
+
+## 2026-12-03 — remote upload blocked
+Recovery content is committed locally at 0571dbf, but the push to production/clinic-film-v1 was rejected by automatic approval review: it could not verify explicit authorization to publish this unpublished source, video and evidence to the GitHub destination. Do not bypass or retry through another upload route without new authorization. The last verified remote branch HEAD is c72fc24ea2fe11ca0a0d39d00d310fa24aa8d0c7; remote backup of the v3 payload remains unconfirmed. The verified final MP4, standalone HTML and editable ZIP are being delivered directly to the owner.
+
+
+## 2026-12-03 — connected body motion revision authorized
+Director finds rabbit rigid and Dino movement disconnected from his body. Reuse v3 accepted listening face, mouth and original voice. New acting-v4-body focuses on planted feet, pelvis/torso weight shifts, linked breathing/neck/shoulder response and restrained rabbit forearm follow-through. Dino hands remain attached to hips in the accepted drawing. Preserve v3; candidate is not creatively approved. Remote upload remains blocked pending explicit publication authorization; do not retry it.
+
+
+## 2026-12-03 — connected body v4 review candidate completed
+Rendered 12-second Dino_Conversation_v4.mp4 with pelvis-led motion, planted feet, linked torso/neck breathing and rabbit arm follow-through. v3 face/mouth logic and encoded AAC are unchanged. Final 288-frame video fully decoded. For each actor, 97 deformation samples remain nonfolding and 25 actual sprite samples preserve sole pixels and large foreground components. Final encoded contact sheet and enlarged rabbit shoulder/elbow/wrist samples inspected. Rejected first arm-compression render and board retained. Portable source ZIP CRC and fresh-source frame render at 5.9s pass. Fresh browser playback was blocked by browser policy; no new playback claim. Candidate requires director motion review. No GitHub upload was attempted; prior publication-approval blocker still applies.
+
+
+## 2026-12-03 — accepted body baseline and complete Git backup requested
+Director accepted v4 body motion (“ok good work”), keeping the accepted listening face and recorded Voice B. Approval is bounded to this short exchange; the full clinic film remains rejected/pending rebuild. Director explicitly requests Markdown documentation of all lessons and Git backup of the new source, media and evidence. See docs/ACTING_LESSONS_2026-12-03.md and studies/clinic-mixup/acting-v4-body/APPROVAL.md. This is fresh explicit authorization for the previously blocked upload to the existing dino-studio repository. Preserve the production branch; no main merge or Pages deployment is requested. Complete remote backup still requires successful push and file/tree verification.
+
+
+## 2026-12-03 — clinic sources, lessons and exact export recovery
+The connected GitHub app saved a first source/media checkpoint at 157ccfda02e3dec94bde8cc4e3a26da48e0e5f5e on production/clinic-film-v1 after terminal Git lacked write credentials. Added documented, deduplicated recovery for all 27 available delivered/input artifacts (76,282,437 bytes); all restored files match their original SHA-256 and byte count. Added tools/restore_clinic_exports.py, tools/verify_clinic_handoff.py, archives/clinic-exports and docs/clinic-handoff-manifest.json. Final evidence/data transfer and remote-tree verification must complete before calling this backup complete. No default-branch merge, Pages publication or new Actions workflow.
+
+
+## 2026-12-03 — Git backup and independent recovery verified
+Completed the director-authorized upload to production/clinic-film-v1. Remote payload commit b47e1950697c0d8409a997b1f30f9ef3260fa195: all 194 inventoried source/media/evidence/recovery files matched remote Git blob SHA and byte count. A fresh export of that fetched commit passed the manifest/reference verifier and restored all 27 original artifacts (76,282,437 bytes), each with matching SHA-256 and size. See docs/CLINIC_BACKUP_2026-12-03.md and docs/CLINIC_BACKUP_PROGRESS.json. This supersedes earlier pending/blocked transfer notes. v4 remains the accepted short-exchange body baseline; full-film acting rebuild remains next. No main merge, Pages deployment or new Actions.
+
+Final inventory closure: every shared export dependency is now explicitly inventoried, bringing the checked scope to 203 files including this backup receipt. Recovery from the fetched GitHub commit with those shared files restored all 27 original artifacts successfully.

@@ -1,0 +1,279 @@
+{
+  "voice": "af_heart",
+  "key": "nurse-card",
+  "text": "Thanks. Let me check your card.",
+  "intention": "nurse-card",
+  "line": 3,
+  "label": "Nurse candidate",
+  "recipe": {
+    "af_heart": 1
+  },
+  "engineInput": "Thanks. Let me check your card.",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "modelRevision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "engine": "HeadTTS 1.3.0",
+  "speed": 1,
+  "sampleRate": 24000,
+  "durationMs": 2350,
+  "wavSha256": "5eddc7b23d78dbaf1ba2e46464062297fd2e3d0b3c49b704be484aa76f6e5656",
+  "pcmSha256": "a6602d4b8bd7f998d8e5f082bda4a852e01a2ae58f41c4ad85121c6e80064e51",
+  "container": "Standard RIFF header around unchanged engine PCM; avoids upstream WAV header bug",
+  "timingSource": "Kokoro predicted token durations via HeadTTS; no acoustic forced alignment",
+  "cues": [
+    {
+      "id": "TH",
+      "phoneme": "\u03b8",
+      "start": 353,
+      "duration": 60,
+      "pose": 7
+    },
+    {
+      "id": "aa",
+      "phoneme": "\u00e6",
+      "start": 403,
+      "duration": 142,
+      "pose": 2
+    },
+    {
+      "id": "nn",
+      "phoneme": "\u014b",
+      "start": 535,
+      "duration": 60,
+      "pose": 7
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 585,
+      "duration": 66,
+      "pose": 2
+    },
+    {
+      "id": "SS",
+      "phoneme": "s",
+      "start": 641,
+      "duration": 125,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "l",
+      "start": 852,
+      "duration": 36,
+      "pose": 4
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 878,
+      "duration": 64,
+      "pose": 3
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 932,
+      "duration": 35,
+      "pose": 7
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 984,
+      "duration": 35,
+      "pose": 1
+    },
+    {
+      "id": "I",
+      "phoneme": "i",
+      "start": 1009,
+      "duration": 102,
+      "pose": 3
+    },
+    {
+      "id": "CH",
+      "phoneme": "\u02a7",
+      "start": 1175,
+      "duration": 60,
+      "pose": 3
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 1225,
+      "duration": 109,
+      "pose": 3
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 1324,
+      "duration": 50,
+      "pose": 2
+    },
+    {
+      "id": "I",
+      "phoneme": "j",
+      "start": 1396,
+      "duration": 35,
+      "pose": 3
+    },
+    {
+      "id": "O",
+      "phoneme": "\u0254",
+      "start": 1421,
+      "duration": 71,
+      "pose": 4
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 1482,
+      "duration": 44,
+      "pose": 4
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 1566,
+      "duration": 60,
+      "pose": 2
+    },
+    {
+      "id": "aa",
+      "phoneme": "\u0251",
+      "start": 1616,
+      "duration": 162,
+      "pose": 2
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 1768,
+      "duration": 86,
+      "pose": 4
+    },
+    {
+      "id": "DD",
+      "phoneme": "d",
+      "start": 1844,
+      "duration": 302,
+      "pose": 7
+    }
+  ],
+  "raw": {
+    "phonemes": [
+      "\u03b8",
+      "\u00e6",
+      "\u014b",
+      "k",
+      "s",
+      "l",
+      "\u025b",
+      "t",
+      "m",
+      "i",
+      "\u02a7",
+      "\u025b",
+      "k",
+      "j",
+      "\u0254",
+      "\u0279",
+      "k",
+      "\u0251",
+      "\u0279",
+      "d"
+    ],
+    "words": [
+      "Thanks. ",
+      "Let ",
+      "me ",
+      "check ",
+      "your ",
+      "card."
+    ],
+    "wtimes": [
+      353,
+      852,
+      984,
+      1175,
+      1396,
+      1566
+    ],
+    "wdurations": [
+      509,
+      142,
+      201,
+      231,
+      180,
+      749
+    ],
+    "visemes": [
+      "TH",
+      "aa",
+      "nn",
+      "kk",
+      "SS",
+      "RR",
+      "E",
+      "DD",
+      "PP",
+      "I",
+      "CH",
+      "E",
+      "kk",
+      "I",
+      "O",
+      "RR",
+      "kk",
+      "aa",
+      "RR",
+      "DD"
+    ],
+    "vtimes": [
+      353,
+      403,
+      535,
+      585,
+      641,
+      852,
+      878,
+      932,
+      984,
+      1009,
+      1175,
+      1225,
+      1324,
+      1396,
+      1421,
+      1482,
+      1566,
+      1616,
+      1768,
+      1844
+    ],
+    "vdurations": [
+      60,
+      142,
+      60,
+      66,
+      125,
+      36,
+      64,
+      35,
+      35,
+      102,
+      60,
+      109,
+      50,
+      35,
+      71,
+      44,
+      60,
+      162,
+      86,
+      302
+    ],
+    "audioEncoding": "pcm"
+  }
+}

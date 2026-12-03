@@ -1,0 +1,45 @@
+{
+  "duration": 12.0,
+  "fps": "24/1",
+  "frames": 288,
+  "full_decode": "passed",
+  "voice_wav_identical_to_v2": true,
+  "encoded_aac_identical_to_v2": true,
+  "browser": {
+    "final_video_play_to_ended_seconds": 12,
+    "playback_rate": 1,
+    "muted": false,
+    "media_error": null,
+    "replay_restarted_at": 0.151244
+  },
+  "visual_review": "Final resting, thinking, speaking and settled renders inspected; normal-speed browser playback to ended. Initial translucent-mouth encode rejected and replaced with an opaque smaller aperture.",
+  "motion_checks": {
+    "Dino": {
+      "previous_opening_peaks": 25,
+      "new_opening_peaks": 8,
+      "previous_max_opening": 1.0,
+      "new_max_opening": 0.42274547921363836,
+      "new_max_frame_change": 0.15865448530027784,
+      "structure": [
+        "feet and foreground-component count stable in 96 motion samples"
+      ]
+    },
+    "Nurse": {
+      "previous_opening_peaks": 18,
+      "new_opening_peaks": 7,
+      "previous_max_opening": 1.0,
+      "new_max_opening": 0.4482127512857997,
+      "new_max_frame_change": 0.1307943599852173,
+      "structure": [
+        "feet and foreground-component count stable in 96 motion samples"
+      ]
+    }
+  },
+  "limitations": [
+    "2D source-pixel animation, not full skeletal/facial rig",
+    "subtle body/hand gestures",
+    "no new blink or eyebrow animation",
+    "director approval of this revised motion pending"
+  ],
+  "sha256": "c4d79ff5bd79f27f67f14c15a03f4e658c54c9bef1659aabd9b80699c7b6839d"
+}

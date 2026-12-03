@@ -1,0 +1,22 @@
+{
+  "Dino": {
+    "previous_opening_peaks": 25,
+    "new_opening_peaks": 8,
+    "previous_max_opening": 1.0,
+    "new_max_opening": 0.42274547921363836,
+    "new_max_frame_change": 0.15865448530027784,
+    "structure": [
+      "feet and foreground-component count stable in 96 motion samples"
+    ]
+  },
+  "Nurse": {
+    "previous_opening_peaks": 18,
+    "new_opening_peaks": 7,
+    "previous_max_opening": 1.0,
+    "new_max_opening": 0.4482127512857997,
+    "new_max_frame_change": 0.1307943599852173,
+    "structure": [
+      "feet and foreground-component count stable in 96 motion samples"
+    ]
+  }
+}

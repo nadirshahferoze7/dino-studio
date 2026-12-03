@@ -1,0 +1,65 @@
+{
+  "duration": 12,
+  "fps": 24,
+  "purpose": "Speaking/listening test, not a revised complete film",
+  "method": "Grouped vowel cues, smoothed reduced mouth opening, authored gaze/head/torso/hand envelopes",
+  "syllable_centers": {
+    "Nurse": [
+      0.512,
+      0.792,
+      1.059,
+      1.601,
+      1.943,
+      2.309,
+      2.711,
+      3.135
+    ],
+    "Dino": [
+      0.484,
+      0.769,
+      1.174,
+      1.588,
+      1.836,
+      2.219,
+      2.458,
+      2.823,
+      3.187,
+      3.599
+    ]
+  },
+  "dialogue": [
+    {
+      "key": "nurse-greeting",
+      "start": 0.6,
+      "end": 4.175,
+      "speaker": "Nurse"
+    },
+    {
+      "key": "dino-identifies",
+      "start": 4.85,
+      "end": 9.225,
+      "speaker": "Dino"
+    }
+  ],
+  "caption_cues": [
+    [
+      0.856,
+      4.175,
+      "Nurse",
+      "Hello, Dino. Can you tell me your name and birthday?"
+    ],
+    [
+      5.155,
+      6.977,
+      "Dino",
+      "My name is Dino Alder."
+    ],
+    [
+      6.977,
+      9.225,
+      "Dino",
+      "My birthday is June twelfth."
+    ]
+  ],
+  "status": "candidate; requires visual review"
+}

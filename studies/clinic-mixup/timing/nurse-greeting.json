@@ -1,0 +1,423 @@
+{
+  "voice": "af_heart",
+  "key": "nurse-greeting",
+  "text": "Hello, Dino. Can you tell me your name and birthday?",
+  "intention": "nurse-greeting",
+  "line": 1,
+  "label": "Nurse candidate",
+  "recipe": {
+    "af_heart": 1
+  },
+  "engineInput": "Hello, Dino. Can you tell me your name and birthday?",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "modelRevision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "engine": "HeadTTS 1.3.0",
+  "speed": 1,
+  "sampleRate": 24000,
+  "durationMs": 3575,
+  "wavSha256": "0cd032c519277cf388d6f2eb124a22124b0aad3002a561eb6988e7a37d2f0c9a",
+  "pcmSha256": "e6f3e79477179b726b30e9958a3f3e5fba87e503c14597b473beadfb4368f43d",
+  "container": "Standard RIFF header around unchanged engine PCM; avoids upstream WAV header bug",
+  "timingSource": "Kokoro predicted token durations via HeadTTS; no acoustic forced alignment",
+  "cues": [
+    {
+      "id": "E",
+      "phoneme": "\u0259",
+      "start": 385,
+      "duration": 80,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "l",
+      "start": 455,
+      "duration": 60,
+      "pose": 4
+    },
+    {
+      "id": "O",
+      "phoneme": "O",
+      "start": 505,
+      "duration": 148,
+      "pose": 4
+    },
+    {
+      "id": "DD",
+      "phoneme": "d",
+      "start": 717,
+      "duration": 36,
+      "pose": 7
+    },
+    {
+      "id": "I",
+      "phoneme": "i",
+      "start": 743,
+      "duration": 110,
+      "pose": 3
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 843,
+      "duration": 109,
+      "pose": 7
+    },
+    {
+      "id": "O",
+      "phoneme": "O",
+      "start": 942,
+      "duration": 261,
+      "pose": 4
+    },
+    {
+      "id": "kk",
+      "phoneme": "k",
+      "start": 1378,
+      "duration": 60,
+      "pose": 2
+    },
+    {
+      "id": "aa",
+      "phoneme": "\u00e6",
+      "start": 1428,
+      "duration": 99,
+      "pose": 2
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 1517,
+      "duration": 35,
+      "pose": 7
+    },
+    {
+      "id": "I",
+      "phoneme": "j",
+      "start": 1592,
+      "duration": 36,
+      "pose": 3
+    },
+    {
+      "id": "U",
+      "phoneme": "u",
+      "start": 1618,
+      "duration": 98,
+      "pose": 5
+    },
+    {
+      "id": "DD",
+      "phoneme": "t",
+      "start": 1756,
+      "duration": 55,
+      "pose": 7
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025b",
+      "start": 1801,
+      "duration": 81,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "l",
+      "start": 1872,
+      "duration": 44,
+      "pose": 4
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 1948,
+      "duration": 35,
+      "pose": 1
+    },
+    {
+      "id": "I",
+      "phoneme": "i",
+      "start": 1973,
+      "duration": 109,
+      "pose": 3
+    },
+    {
+      "id": "I",
+      "phoneme": "j",
+      "start": 2122,
+      "duration": 35,
+      "pose": 3
+    },
+    {
+      "id": "O",
+      "phoneme": "\u0254",
+      "start": 2147,
+      "duration": 106,
+      "pose": 4
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 2243,
+      "duration": 42,
+      "pose": 4
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 2313,
+      "duration": 43,
+      "pose": 7
+    },
+    {
+      "id": "E",
+      "phoneme": "A",
+      "start": 2346,
+      "duration": 129,
+      "pose": 3
+    },
+    {
+      "id": "PP",
+      "phoneme": "m",
+      "start": 2465,
+      "duration": 40,
+      "pose": 1
+    },
+    {
+      "id": "E",
+      "phoneme": "\u0259",
+      "start": 2520,
+      "duration": 35,
+      "pose": 3
+    },
+    {
+      "id": "nn",
+      "phoneme": "n",
+      "start": 2545,
+      "duration": 35,
+      "pose": 7
+    },
+    {
+      "id": "DD",
+      "phoneme": "d",
+      "start": 2570,
+      "duration": 35,
+      "pose": 7
+    },
+    {
+      "id": "PP",
+      "phoneme": "b",
+      "start": 2645,
+      "duration": 36,
+      "pose": 1
+    },
+    {
+      "id": "E",
+      "phoneme": "\u025c",
+      "start": 2671,
+      "duration": 100,
+      "pose": 3
+    },
+    {
+      "id": "RR",
+      "phoneme": "\u0279",
+      "start": 2761,
+      "duration": 80,
+      "pose": 4
+    },
+    {
+      "id": "TH",
+      "phoneme": "\u03b8",
+      "start": 2831,
+      "duration": 78,
+      "pose": 7
+    },
+    {
+      "id": "DD",
+      "phoneme": "d",
+      "start": 2899,
+      "duration": 61,
+      "pose": 7
+    },
+    {
+      "id": "E",
+      "phoneme": "A",
+      "start": 2950,
+      "duration": 410,
+      "pose": 3
+    }
+  ],
+  "raw": {
+    "phonemes": [
+      "\u0259",
+      "l",
+      "O",
+      "d",
+      "i",
+      "n",
+      "O",
+      "k",
+      "\u00e6",
+      "n",
+      "j",
+      "u",
+      "t",
+      "\u025b",
+      "l",
+      "m",
+      "i",
+      "j",
+      "\u0254",
+      "\u0279",
+      "n",
+      "A",
+      "m",
+      "\u0259",
+      "n",
+      "d",
+      "b",
+      "\u025c",
+      "\u0279",
+      "\u03b8",
+      "d",
+      "A"
+    ],
+    "words": [
+      "Hello, ",
+      "Dino. ",
+      "Can ",
+      "you ",
+      "tell ",
+      "me ",
+      "your ",
+      "name ",
+      "and ",
+      "birthday?"
+    ],
+    "wtimes": [
+      336,
+      717,
+      1378,
+      1592,
+      1756,
+      1948,
+      2122,
+      2313,
+      2520,
+      2645
+    ],
+    "wdurations": [
+      391,
+      671,
+      224,
+      174,
+      202,
+      184,
+      201,
+      217,
+      135,
+      902
+    ],
+    "visemes": [
+      "E",
+      "RR",
+      "O",
+      "DD",
+      "I",
+      "nn",
+      "O",
+      "kk",
+      "aa",
+      "nn",
+      "I",
+      "U",
+      "DD",
+      "E",
+      "RR",
+      "PP",
+      "I",
+      "I",
+      "O",
+      "RR",
+      "nn",
+      "E",
+      "PP",
+      "E",
+      "nn",
+      "DD",
+      "PP",
+      "E",
+      "RR",
+      "TH",
+      "DD",
+      "E"
+    ],
+    "vtimes": [
+      385,
+      455,
+      505,
+      717,
+      743,
+      843,
+      942,
+      1378,
+      1428,
+      1517,
+      1592,
+      1618,
+      1756,
+      1801,
+      1872,
+      1948,
+      1973,
+      2122,
+      2147,
+      2243,
+      2313,
+      2346,
+      2465,
+      2520,
+      2545,
+      2570,
+      2645,
+      2671,
+      2761,
+      2831,
+      2899,
+      2950
+    ],
+    "vdurations": [
+      80,
+      60,
+      148,
+      36,
+      110,
+      109,
+      261,
+      60,
+      99,
+      35,
+      36,
+      98,
+      55,
+      81,
+      44,
+      35,
+      109,
+      35,
+      106,
+      42,
+      43,
+      129,
+      40,
+      35,
+      35,
+      35,
+      36,
+      100,
+      80,
+      78,
+      61,
+      410
+    ],
+    "audioEncoding": "pcm"
+  }
+}

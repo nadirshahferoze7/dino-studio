@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bc39f131-f65b-40d4-88c0-51ef85ec77d3",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "cues.js": {
+      "hash": "66d5df5fa70ddc0b65264c24a86822d3938c43b151818e857f829d5b993dd4a2",
+      "content": "/home/agent/.cache/hyperframes/history/bc39f131-f65b-40d4-88c0-51ef85ec77d3/blobs/66/66d5df5fa70ddc0b65264c24a86822d3938c43b151818e857f829d5b993dd4a2"
+    },
+    "dino-clean.png": {
+      "hash": "93beed73a296c161cddc4a85e9a9e51cf37254df5f50b4a74e1563760c7d6a04",
+      "content": "/home/agent/.cache/hyperframes/history/bc39f131-f65b-40d4-88c0-51ef85ec77d3/blobs/93/93beed73a296c161cddc4a85e9a9e51cf37254df5f50b4a74e1563760c7d6a04"
+    },
+    "gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/home/agent/.cache/hyperframes/history/bc39f131-f65b-40d4-88c0-51ef85ec77d3/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "index.html": {
+      "hash": "53388fb221a62be8a35ff792fe652ceb93cbf955c6a560dd1c577d131af19024",
+      "content": "/home/agent/.cache/hyperframes/history/bc39f131-f65b-40d4-88c0-51ef85ec77d3/blobs/53/53388fb221a62be8a35ff792fe652ceb93cbf955c6a560dd1c577d131af19024"
+    },
+    "shot.js": {
+      "hash": "02eb6d624a56a4e9929e3ca460fd8f39299399b1d1026a91771b4b6caa502fb7",
+      "content": "/home/agent/.cache/hyperframes/history/bc39f131-f65b-40d4-88c0-51ef85ec77d3/blobs/02/02eb6d624a56a4e9929e3ca460fd8f39299399b1d1026a91771b4b6caa502fb7"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8961cb03-a40c-419d-9717-a457b2a78062",
+      "completedAt": 1796128588319,
+      "output": "/workspace/scratch/4c099dc8d365/deliverables/Dino_Clinic_Acting_Test.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

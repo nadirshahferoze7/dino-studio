@@ -1,0 +1,5545 @@
+{
+  "format": 1,
+  "date": "2026-12-03",
+  "purpose": "Byte-exact recovery of all delivered clinic files and original local inputs without duplicating shared source/media.",
+  "artifacts": [
+    {
+      "original_path": "acting-assets.jpg",
+      "size_bytes": 99332,
+      "sha256": "987c6e22382f5b0c3f645be929f1e719139aad071f3235a3329523c2f6052ced",
+      "method": "copy",
+      "source": "archives/clinic-exports/data/987c6e22382f5b0c3f645be929f1e719139aad071f3235a3329523c2f6052ced.jpg"
+    },
+    {
+      "original_path": "asset-board.jpg",
+      "size_bytes": 66759,
+      "sha256": "bf247323be2c41fba91f3d828badad9918564759d832dd41c8981a425a4d7433",
+      "method": "copy",
+      "source": "archives/clinic-exports/data/bf247323be2c41fba91f3d828badad9918564759d832dd41c8981a425a4d7433.jpg"
+    },
+    {
+      "original_path": "deliverables/Dino_Acting_Exchange_v2.html",
+      "size_bytes": 954898,
+      "sha256": "9d982be46467b20969a3204b8dfd3867a0eb704cfe0de29c8c1373e9fd6d344d",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino \u2014 listening and answering test</title><style>body{max-width:1100px;margin:30px auto;padding:0 20px;background:#16362d;color:#fff4db;font:18px/1.5 system-ui}h1{font:36px Georgia}video{width:100%;border-radius:14px}button{font:inherit;padding:12px 20px;border:0;border-radius:8px;background:#f4d08a;color:#17382b;cursor:pointer}p{max-width:70ch}</style><h1>Dino: listening and answering</h1><p>12-second acting study. The nurse asks; Dino listens, answers, then settles. This is a candidate for review.</p><video id=\"v\" controls playsinline preload=\"metadata\" src=\"data:video/mp4;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4"
+        },
+        {
+          "text": "\"></video><p><button id=\"replay\">Replay</button></p><script>document.querySelector('#replay').onclick=()=>{const v=document.querySelector('#v');v.currentTime=0;v.play()};</script></html>\n"
+        }
+      ]
+    },
+    {
+      "original_path": "deliverables/Dino_Acting_Exchange_v2.mp4",
+      "size_bytes": 715493,
+      "sha256": "1e601353ca5a37c66320ab5bcfa80cc94b48599ada4219d6072d9804a140e9f7",
+      "method": "copy",
+      "source": "studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4"
+    },
+    {
+      "original_path": "deliverables/Dino_Acting_Test_v2_Source.zip",
+      "size_bytes": 5729192,
+      "sha256": "a248f03c8405f7ed39d99adfef87c36bb27ccc9b2e466ad2dff3979d427ea459",
+      "method": "zip",
+      "entries": [
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/build.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            7,
+            54
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/build.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/index.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            4,
+            38
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/performance.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/performance.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/listening-registered.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/ff738dba5cbd42519efc5791d4aef55f8fa8489327b6180287c1aa0d445c7a25.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/listening-source.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            4,
+            48
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/listening-source.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/deformation-rejected.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            4,
+            4
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/deformation-rejected.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/dialogue.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/c17b4e0d6dc03c43b6de74b122c467dc588b8b6d11163dc07f8c1720d39a25b6.wav.zlib"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            7,
+            54
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/qa.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            7,
+            56
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/qa.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/deformation-rejected.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            4,
+            48
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/deformation-rejected.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/8.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/10.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/10.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/mouth-check.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/mouth-check.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/5.9.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/5.9.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/evidence/1.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            6,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/evidence/1.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/clinic-room.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/clinic-room.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/waiting.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/waiting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/speaks.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/speaks.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-greeting.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-identifies.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-greeting.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-identifies.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-identifies.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/ASSET_PROVENANCE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            27,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/da79146c1fb3570244d3cea06ee3c9f4d10e95b88c7d157b2cee98c9f4e93461.md"
+        }
+      ],
+      "comment": "",
+      "compression_level": 6
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Editable_Source_v1.zip",
+      "size_bytes": 20648338,
+      "sha256": "1925088b3bdc8f3707c7d3c6021576050364929f4adf37e2dde94752703240ec",
+      "method": "zip",
+      "entries": [
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/poses.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/poses.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/spec.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/spec.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/index.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/asset-preview.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/asset-preview.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/SHA256SUMS",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/SHA256SUMS"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/voice-banks.sha256",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/voice-banks.sha256"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/clinic-voice-preview.mp3",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/clinic-voice-preview.mp3"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/production/make-props.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/production/make-props.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/production/build-experience.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/production/build-experience.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/production/generate.mjs",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/production/generate.mjs"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/production/slice-poses.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/production/slice-poses.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/production/experience.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/production/experience.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-identifies.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-identifies.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-relief.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-relief.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-arrival.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-arrival.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-question.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-question.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-card.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-card.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/fox-waiting.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/fox-waiting.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-greeting.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-rechecks.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-rechecks.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/build.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            10
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/build.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/illustrated-story.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/illustrated-story.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/captions.srt",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/captions.srt"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/poster.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/poster.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/dialogue-master.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/f9421d3e11824142b918e381ceea56efb166094b353e48ce7a6dc6ef62e094a8.wav.zlib"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/index.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/SHA256SUMS",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            30,
+            46
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/SHA256SUMS"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/scene-list.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            22,
+            40
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/scene-list.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/finish.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            26,
+            0
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/finish.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/make_timeline.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            22,
+            40
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/make_timeline.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/captions.vtt",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/captions.vtt"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/.gitignore",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            26,
+            2
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/.gitignore"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            30,
+            46
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/fox-waiting.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/fox-waiting.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-relief.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-relief.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-identifies.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-card.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-card.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-question.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-question.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-arrival.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-arrival.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-rechecks.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-rechecks.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-greeting.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/clinic-room.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/clinic-room.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/card-confirmed.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/card-confirmed.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/card-mismatch.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/card-mismatch.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/wristband-dino.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/wristband-dino.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/animation-test/index.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            20,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/animation-test/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/animation-test/cues.js",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            20,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/animation-test/cues.js"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/animation-test/dino-clean.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            20,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/animation-test/dino-clean.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/animation-test/shot.js",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            20,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/animation-test/shot.js"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/animation-test/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            20,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/animation-test/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/27.8.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/27.8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/08.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/08.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/51.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/51.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/39.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/39.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/contact.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/contact.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/verification.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            30,
+            46
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/verification.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/17.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/17.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/12.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/12.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/01.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/01.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/34.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/34.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/43.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/43.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/lesson-qa.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            33,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/lesson-qa.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/04.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/04.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/24.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/24.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/29.8.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/29.8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/20.0.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/20.0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/film-v1/evidence/46.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            28,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/film-v1/evidence/46.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/checks-card.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/checks-card.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/idle.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/idle.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/step.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/step.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/reassures.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/reassures.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/speaks.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/speaks.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/apologetic.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/apologetic.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/offers-card.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/offers-card.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/listens.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/listens.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/raises-hand.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/raises-hand.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/checks-band.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/checks-band.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/reads-card.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/reads-card.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/speaks-narrow.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/speaks-narrow.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/waiting.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/waiting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/nods.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/nods.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/speaks-open.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/speaks-open.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/raises-wrist.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/raises-wrist.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/glance-down.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/glance-down.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/concern.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/concern.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/relief.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/relief.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/turns-to-nurse.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/turns-to-nurse.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/source/supporting-cast.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/source/supporting-cast.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/source/dino-acting.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/source/dino-acting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/fox/looks-over.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/fox/looks-over.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/fox/waiting.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/fox/waiting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/fox/waves.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/fox/waves.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/fox/seated.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/fox/seated.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "characters/DINO-001/voice.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "characters/DINO-001/voice.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "characters/DINO-001/identity.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "characters/DINO-001/identity.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "characters/DINO-001/approved/hero.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "characters/DINO-001/approved/hero.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "characters/DINO-001/approved/turnaround.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "characters/DINO-001/approved/turnaround.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "docs/CHARACTER_BIBLE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "docs/CHARACTER_BIBLE.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "docs/VOICE_PIPELINE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "docs/VOICE_PIPELINE.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "docs/VOICE_BIBLE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            18,
+            52
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "docs/VOICE_BIBLE.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 25165824,
+          "filename": "START_HERE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            33,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/ff94aca41a98dd305391d27216bd6f02c611a525fefd5cb3e0b319bab2ad4e9c.md"
+        }
+      ],
+      "comment": "",
+      "compression_level": 6
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_English.srt",
+      "size_bytes": 887,
+      "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v1/captions.srt"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Illustrated_Story.html",
+      "size_bytes": 2780925,
+      "sha256": "97ecf55784d27a6b37b75bf0b4132412664388f685541389d31454c560f1de02",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino \u2014 illustrated story</title><style>body{max-width:900px;margin:30px auto;padding:0 18px;background:#102d27;color:#fff5dd;font:19px/1.55 system-ui}h1,h2{font-family:Georgia}img{width:100%;border-radius:14px}article{margin:45px 0}a{color:#f6cf8b}blockquote{border-left:3px solid #f6cf8b;padding-left:18px}</style><a href=\"Dino_Clinic_Playable_Preview.html\">\u2190 Watch the film</a><h1>Dino Spots the Clinic Mix-Up</h1>\n<article id=\"welcome\"><h2>A checkup at the Woodland Clinic</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/01.5.jpg"
+        },
+        {
+          "text": "\" alt=\"Establish Dino, the nurse, and the waiting patient.\"><p>Establish Dino, the nurse, and the waiting patient.</p>\n</article>\n<article id=\"arrival\"><h2>Dino arrives</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/04.0.jpg"
+        },
+        {
+          "text": "\" alt=\"Dino explains why he is here.\"><p>Dino explains why he is here.</p>\n<blockquote><b>Dino:</b> I&#x27;m here for my checkup.</blockquote>\n</article>\n<article id=\"greeting\"><h2>Two details</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/08.0.jpg"
+        },
+        {
+          "text": "\" alt=\"The nurse asks Dino to identify himself.\"><p>The nurse asks Dino to identify himself.</p>\n<blockquote><b>Nurse:</b> Hello, Dino. Can you tell me your name and birthday?</blockquote>\n</article>\n<article id=\"identity\"><h2>Dino Alder</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/12.0.jpg"
+        },
+        {
+          "text": "\" alt=\"Dino gives his name and birthday.\"><p>Dino gives his name and birthday.</p>\n<blockquote><b>Dino:</b> My name is Dino Alder. My birthday is June twelfth.</blockquote>\n</article>\n<article id=\"card\"><h2>A card to check</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/17.0.jpg"
+        },
+        {
+          "text": "\" alt=\"The nurse holds out a card.\"><p>The nurse holds out a card.</p>\n<blockquote><b>Nurse:</b> Thanks. Let me check your card.</blockquote>\n</article>\n<article id=\"compare\"><h2>Look closely</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/24.0.jpg"
+        },
+        {
+          "text": "\" alt=\"Compare the full name and birth date on both items.\"><p>Compare the full name and birth date on both items.</p>\n</article>\n<article id=\"speak-up\"><h2>Dino speaks up</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/29.8.jpg"
+        },
+        {
+          "text": "\" alt=\"Dino politely points out the different birth date.\"><p>Dino politely points out the different birth date.</p>\n<blockquote><b>Dino:</b> Wait. That card says June twenty-first. Mine says June twelfth.</blockquote>\n</article>\n<article id=\"recheck\"><h2>The nurse checks again</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/34.0.jpg"
+        },
+        {
+          "text": "\" alt=\"The nurse acknowledges the mix-up and retrieves Dino\u2019s card.\"><p>The nurse acknowledges the mix-up and retrieves Dino\u2019s card.</p>\n<blockquote><b>Nurse:</b> Thanks for speaking up. This card belongs to another patient. Let me get yours.</blockquote>\n</article>\n<article id=\"match\"><h2>The matching card</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/39.5.jpg"
+        },
+        {
+          "text": "\" alt=\"Hold on the corrected name and birth date.\"><p>Hold on the corrected name and birth date.</p>\n</article>\n<article id=\"relief\"><h2>A little question helped</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/43.5.jpg"
+        },
+        {
+          "text": "\" alt=\"Dino is relieved.\"><p>Dino is relieved.</p>\n<blockquote><b>Dino:</b> I&#x27;m glad I asked.</blockquote>\n</article>\n<article id=\"other-patient\"><h2>Another Dino</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/46.5.jpg"
+        },
+        {
+          "text": "\" alt=\"The fox reveals the similar name behind the mix-up.\"><p>The fox reveals the similar name behind the mix-up.</p>\n<blockquote><b>Fox:</b> Hi. I&#x27;m Dino Ash. I&#x27;m waiting for my checkup too.</blockquote>\n</article>\n<article id=\"ending\"><h2>Mix-up spotted</h2><img src=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/evidence/51.0.jpg"
+        },
+        {
+          "text": "\" alt=\"Dino noticed, asked, and helped the nurse check.\"><p>Dino noticed, asked, and helped the nurse check.</p>\n</article></html>"
+        }
+      ]
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Interactive_Lesson.html",
+      "size_bytes": 762833,
+      "sha256": "d118cac996e17d9c125013e3fe96b69c27790bffd10f6441b94973fa024ec6d6",
+      "method": "copy",
+      "source": "studies/clinic-mixup/index.html"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Mix_Up_55s.mp4",
+      "size_bytes": 2870290,
+      "sha256": "09614e0d6a5715acb17cdeba65b901936513f8b897fa7a2fbc9b658cfccbf1c7",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Playable_Preview.html",
+      "size_bytes": 4010741,
+      "sha256": "b0b4c1088161553b1ff987df6da25f3fc5b70fd48570fb6df726495cd8eb9151",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino Spots the Clinic Mix-Up \u2014 55-second film</title><style>\n*{box-sizing:border-box}body{margin:0;background:#102d27;color:#fff6dd;font:17px/1.55 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:28px 20px}header{display:flex;align-items:center;justify-content:space-between;gap:20px}h1{font:700 clamp(28px,4vw,44px)/1.13 Georgia,serif;margin:12px 0}small,.meta{color:#b7d0c2}.tag{font-size:12px;letter-spacing:2px;color:#f3d092}video{display:block;width:100%;aspect-ratio:16/9;background:#061912;border:1px solid #547066;border-radius:14px;margin:20px 0 12px}button,a{font:inherit}button,.button{display:inline-block;padding:10px 18px;background:#f6d28e;color:#132c25;border:0;border-radius:9px;cursor:pointer;font-weight:650;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:4px}.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.alt{background:#23483b;color:#fff5dd}p{max-width:72ch}details{padding:18px 0;border-top:1px solid #456455;margin-top:25px}a{color:#f7d699}li{margin:8px 0}#status{min-height:26px;color:#b7d0c2}footer{margin-top:25px;font-size:13px;color:#b7d0c2}\n</style><main><div class=\"tag\">DINO \u00b7 WOODLAND STORIES</div><header><h1>Dino Spots the Clinic Mix-Up</h1><small>55 seconds<br>Review cut \u00b7 v1</small></header><p>A routine checkup. Two similar names. A small question that helps.</p>\n<video id=\"film\" controls playsinline preload=\"metadata\" poster=\"data:image/jpeg;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/poster.jpg"
+        },
+        {
+          "text": "\" aria-label=\"Dino Spots the Clinic Mix-Up, with dialogue and visible English captions\"><source src=\"data:video/mp4;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v1/Dino_Clinic_Mix_Up_55s.mp4"
+        },
+        {
+          "text": "\" type=\"video/mp4\"></video>\n<div class=\"controls\"><button id=\"play\">Play film</button><button id=\"replay\" class=\"alt\">Replay from start</button><a class=\"button alt\" href=\"Dino_Clinic_Interactive_Lesson.html\">Try the interactive lesson</a></div><p id=\"status\" role=\"status\">Dialogue and English captions included. Take your time comparing the two clues.</p>\n<details><summary>Story and editable source</summary><ul><li><a href=\"Dino_Clinic_Illustrated_Story.html\">Read the illustrated story</a></li><li><a href=\"Dino_Clinic_Scene_List.json\">Reusable scene list and dialogue timing</a></li><li><a href=\"Dino_Clinic_English.srt\">English captions (SRT)</a></li><li><a href=\"https://github.com/nadirshahferoze7/dino-studio/tree/production/clinic-film-v1/studies/clinic-mixup\">Editable source on GitHub</a></li><li><a href=\"Dino_Clinic_Production_Notes.md\">Production and rebuild notes</a></li></ul></details><footer>Fictional characters and details. Existing Dino artwork and locked Voice B reused. This cut awaits the director\u2019s creative approval.</footer></main><script>\nconst film=document.querySelector('#film'),play=document.querySelector('#play'),status=document.querySelector('#status');\nasync function go(restart=false){if(restart)film.currentTime=0;try{await film.play()}catch(e){status.textContent='Use the video controls to start playback.'}}\nplay.onclick=()=>film.paused?go():film.pause();document.querySelector('#replay').onclick=()=>go(true);\nfilm.addEventListener('play',()=>{play.textContent='Pause film';status.textContent='Playing \u00b7 English captions are visible in the film.'});\nfilm.addEventListener('pause',()=>{play.textContent=film.ended?'Play again':'Resume film'});\nfilm.addEventListener('ended',()=>{play.textContent='Play again';status.textContent='Mix-up spotted. Replay the film or try the interactive lesson.'});\nfilm.addEventListener('error',()=>status.textContent='The video could not load. Try the MP4 link or reload the page.');\n</script></html>\n"
+        }
+      ]
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Production_Notes.md",
+      "size_bytes": 4216,
+      "sha256": "fd56913ff06db8caa67dab956ac0fb1a98f170cd1d7c9113d600b9c7896ffa37",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v1/README.md"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Scene_List.json",
+      "size_bytes": 6501,
+      "sha256": "06896e7005e2ba37795c659a98a36119d793c86c8461795798256b4b6d0799f6",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v1/scene-list.json"
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v3.html",
+      "size_bytes": 1147656,
+      "sha256": "3bd2c24911031cc1e4cb6fac11dfa3cbe93be7f33c1408f59a384c596934e93a",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino \u2014 calmer conversation v3</title><style>body{max-width:1100px;margin:30px auto;padding:0 20px;background:#16362d;color:#fff4db;font:18px/1.5 system-ui}h1{font:36px Georgia}video{width:100%;border-radius:14px}button{font:inherit;padding:12px 20px;border:0;border-radius:8px;background:#f4d08a;color:#17382b;cursor:pointer}a{color:#f4d08a}</style><h1>Dino: calmer conversation</h1><p>Softer speech movement, a thinking glance, attentive posture and restrained reactions. 12-second review study.</p><video id=\"v\" controls playsinline preload=\"metadata\" src=\"data:video/mp4;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/acting-v3-conversation/Dino_Conversation_v3.mp4"
+        },
+        {
+          "text": "\"></video><p><button id=\"replay\">Replay</button></p><script>document.querySelector('#replay').onclick=()=>{const v=document.querySelector('#v');v.currentTime=0;v.play()};</script></html>"
+        }
+      ]
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v3.mp4",
+      "size_bytes": 860070,
+      "sha256": "c4d79ff5bd79f27f67f14c15a03f4e658c54c9bef1659aabd9b80699c7b6839d",
+      "method": "copy",
+      "source": "studies/clinic-mixup/acting-v3-conversation/Dino_Conversation_v3.mp4"
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v3_Source.zip",
+      "size_bytes": 9029959,
+      "sha256": "8155a58e5090bf555392ead34866602db22bab4c6685bfebcec33e69858890f7",
+      "method": "zip",
+      "entries": [
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/build.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            5,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/build.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/Dino_Conversation_v3.mp4",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/Dino_Conversation_v3.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/index.html",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            3,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/performance.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/performance.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/listening-registered.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/ff738dba5cbd42519efc5791d4aef55f8fa8489327b6180287c1aa0d445c7a25.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/finish.py",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/finish.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/dialogue.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            2
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/c17b4e0d6dc03c43b6de74b122c467dc588b8b6d11163dc07f8c1720d39a25b6.wav.zlib"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            2
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/rejected/translucent-mouth.mp4",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            20
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/rejected/translucent-mouth.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/rejected/README.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            20
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/rejected/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/qa.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            30
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/qa.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/motion-checks.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            3,
+            56
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/motion-checks.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/contact.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/contact.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-9.7.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-9.7.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-11.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/10.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-6.9.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-6.9.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-7.7.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-7.7.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/8.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-5.65.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-5.65.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/10.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/10.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-4.65.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-4.65.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-1.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/1.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/mouth-check.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            2
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/mouth-check.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/5.9.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/5.9.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/1.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            6,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/1.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-4.3.jpg",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            28
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/frame-4.3.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/listening-source.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            16,
+            4,
+            48
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/listening-source.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/clinic-room.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/clinic-room.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/waiting.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/waiting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/speaks.png",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/speaks.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-greeting.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-identifies.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-greeting.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-identifies.json",
+          "date_time": [
+            2026,
+            12,
+            2,
+            14,
+            19,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-identifies.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 25165824,
+          "filename": "START_HERE.md",
+          "date_time": [
+            2026,
+            12,
+            2,
+            18,
+            7,
+            30
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/1c40590744c6a72d94f79987848e56c34dfab0aa8a8bd40acdfdfcf867659eb9.md"
+        }
+      ],
+      "comment": "",
+      "compression_level": 6
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v4.html",
+      "size_bytes": 1150198,
+      "sha256": "7681153ef600bb5dcbae8483609b9870fc0c83adc7d493757faa8e80638d0c03",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino \u2014 connected body movement v4</title><style>body{max-width:1100px;margin:30px auto;padding:0 20px;background:#16362d;color:#fff4db;font:18px/1.5 system-ui}h1{font:36px Georgia}video{width:100%;border-radius:14px}button{font:inherit;padding:12px 20px;border:0;border-radius:8px;background:#f4d08a;color:#17382b;cursor:pointer}a{color:#f4d08a}</style><h1>Dino: connected body movement</h1><p>Light weight shifts, connected breathing, shoulder movement and listening reactions. 12-second review study.</p><video id=\"v\" controls playsinline preload=\"metadata\" src=\"data:video/mp4;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/acting-v4-body/Dino_Conversation_v4.mp4"
+        },
+        {
+          "text": "\"></video><p><button id=\"replay\">Replay</button></p><script>document.querySelector('#replay').onclick=()=>{const v=document.querySelector('#v');v.currentTime=0;v.play()};</script></html>"
+        }
+      ]
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v4.mp4",
+      "size_bytes": 861970,
+      "sha256": "f13e02b09d77c8849b333b32ad6d2cc000ed4a9b30833dc42ed28f2d8d59c573",
+      "method": "copy",
+      "source": "studies/clinic-mixup/acting-v4-body/Dino_Conversation_v4.mp4"
+    },
+    {
+      "original_path": "deliverables/Dino_Conversation_v4_Source.zip",
+      "size_bytes": 9519443,
+      "sha256": "bdd2603147e92ccf781b3b53adc96445e82ee98e2a2ac62f0ab2c780a4f63634",
+      "method": "zip",
+      "entries": [
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/build.py",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            10
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/build.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/package.py",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/package.py"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/index.html",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            56
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/index.html"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/performance.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/performance.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/listening-registered.png",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            18
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/ff738dba5cbd42519efc5791d4aef55f8fa8489327b6180287c1aa0d445c7a25.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/dialogue.wav",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            36
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/c17b4e0d6dc03c43b6de74b122c467dc588b8b6d11163dc07f8c1720d39a25b6.wav.zlib"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/.gitignore",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            2,
+            58
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/.gitignore"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/Dino_Conversation_v4.mp4",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/Dino_Conversation_v4.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/README.md",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            56
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/1ef0e76fd8f535096c593bce420f85ec859f823444b06aa6cbeede67664e703f.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/rejected/arm-compression.mp4",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            4,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/rejected/arm-compression.mp4"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-11.6.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            26
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-11.6.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/rabbit-joints.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            26
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/rabbit-joints.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/dino-deformation-check.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            12
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/dino-deformation-check.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-4.7.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-4.7.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-9.8.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            26
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-9.8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-0.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-0.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-3.3.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-3.3.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/nurse-deformation-check.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/nurse-deformation-check.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-7.8.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-7.8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/8.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/8.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-1.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-1.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/10.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/10.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/mouth-check.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            16,
+            36
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v3-conversation/evidence/mouth-check.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/5.9.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/5.9.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/1.5.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            17,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/1.5.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/encoded-6.2.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            24
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/encoded-6.2.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/final-contact.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            26
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/final-contact.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v2-test/listening-source.png",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v2-test/listening-source.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/clinic-room.png",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/clinic-room.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/dino/waiting.png",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/dino/waiting.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/art/nurse/speaks.png",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/art/nurse/speaks.png"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/nurse-greeting.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/audio/dino-identifies.wav"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/nurse-greeting.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/timing/dino-identifies.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            10,
+            34,
+            42
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/timing/dino-identifies.json"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 25165824,
+          "filename": "START_HERE.txt",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            18,
+            26
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "archives/clinic-exports/data/ac7fef22f0f244c43fc58a70f7dcd2d9488a3d110b9deb050e665fc884b71c54.txt"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/rejected/initial-body-contact.jpg",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            3,
+            22
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/rejected/initial-body-contact.jpg"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/rejected/README.md",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            19,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/rejected/README.md"
+        },
+        {
+          "compress_type": 8,
+          "create_system": 3,
+          "create_version": 20,
+          "extract_version": 20,
+          "reserved": 0,
+          "flag_bits": 0,
+          "volume": 0,
+          "internal_attr": 0,
+          "external_attr": 2175008768,
+          "filename": "studies/clinic-mixup/acting-v4-body/evidence/verification.json",
+          "date_time": [
+            2026,
+            12,
+            3,
+            11,
+            19,
+            14
+          ],
+          "comment": "",
+          "extra": "",
+          "source": "studies/clinic-mixup/acting-v4-body/evidence/verification.json"
+        }
+      ],
+      "comment": "",
+      "compression_level": 6
+    },
+    {
+      "original_path": "deliverables/SHA256SUMS.txt",
+      "size_bytes": 779,
+      "sha256": "c9a84de949459ac939c4a28d8983d58769ed1b5663e13f1e8bbb03b52872919f",
+      "method": "copy",
+      "source": "archives/clinic-exports/data/c9a84de949459ac939c4a28d8983d58769ed1b5663e13f1e8bbb03b52872919f.txt"
+    },
+    {
+      "original_path": "generated_images/exec-ec485392-12c5-4604-bb53-ce234b2a6fd4.png",
+      "size_bytes": 1117639,
+      "sha256": "e27816496f93bcc7f0da84eb9f7b5e95b380f0f14ded08e00fd17fbd00f0e29f",
+      "method": "copy",
+      "source": "studies/clinic-mixup/acting-v2-test/listening-source.png"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Acting_Test.mp4",
+      "size_bytes": 494228,
+      "sha256": "50d3ccaed401675b425b1c10911bd660e7d60239e34d6611ce5634fbe9819940",
+      "method": "copy",
+      "source": "archives/clinic-exports/data/50d3ccaed401675b425b1c10911bd660e7d60239e34d6611ce5634fbe9819940.mp4"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Acting_Test_Source.zip",
+      "size_bytes": 2547287,
+      "sha256": "3016d98e3b68523dce4b530b712e463016f1791f472452fb05bb3d6715e48484",
+      "method": "zip_binary_segments",
+      "segments": [
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAIAAkAc3R1ZGllcy9VVAUAAWS/Dms="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAVAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvVVQFAAFkvw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAkAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvVVQFAAFkvw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV1JbMalKAAAACgAAAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvLmdpdGlnbm9yZVVUBQABZL8Oaw=="
+        },
+        {
+          "raw_source": "archives/clinic-exports/data/ca64975b88ea0960a39e17936ba13498599183cbba48a83b4f4ebe80babea508.bin"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAxAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvLmh5cGVyZnJhbWVzL1VUBQABZL8Oaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV3jFpcVJQAAACUAAAA7AAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvLmh5cGVyZnJhbWVzL2hpc3RvcnktaWRVVAUAAWS/Dms="
+        },
+        {
+          "raw_source": "archives/clinic-exports/data/eac28b95f16f7e4cc3745bfe3e2868118ddab9f854ec112eeecaf572c5a63f9b.bin"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV1+wCvdowIAAAcIAABBAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvLmh5cGVyZnJhbWVzL3ZpZGVvLXN0YXRlLmpzb25VVAUAAWS/Dms="
+        },
+        {
+          "deflate_source": "archives/clinic-exports/data/637658a1758fd554b7a4530c050c4197040d075be9616d448da54c27874f612a.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV3Zam7XggIAAE0EAAAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvUkVBRE1FLm1kVVQFAAFkvw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/animation-test/README.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV1DkWJ1EQIAAHYKAAArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvY3Vlcy5qc1VUBQABZL8Oaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/animation-test/cues.js",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV2qXm5Kzp8BAFehAQAyAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvZGluby1jbGVhbi5wbmdVVAUAAWS/Dms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/animation-test/dino-clean.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV2XCMH/6AIAAMEGAAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3QvaW5kZXguaHRtbFVUBQABZL8Oaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/animation-test/index.html",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV2vsS2I6gQAAMQJAAArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYW5pbWF0aW9uLXRlc3Qvc2hvdC5qc1VUBQABZL8Oaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/animation-test/shot.js",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAZAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L1VUBQABZL8Oaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV0xrDuXd7IhAGA9IwAoAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2NsaW5pYy1yb29tLnBuZ1VUBQABZL8Oaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/clinic-room.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAfAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL1VUBQABZL8Oaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV2QW+nIM+YAAIToAAAqAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL2xpc3RlbnMucG5nVVQFAAFkvw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/listens.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAbAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vVVQFAAFkvw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV2x37nWXYICABx2AwAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1xdWVzdGlvbi53YXZVVAUAAWS/Dms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-question.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAJqMgV0AAAAAAAAAAAAAAAAcAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL1VUBQABZL8Oaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAJqMgV1PkN/6YwYAAFogAAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcXVlc3Rpb24uanNvblVUBQABZL8Oaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-question.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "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"
+        }
+      ],
+      "zlib_version": "1.3.2"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Asset_Pack.zip",
+      "size_bytes": 9669977,
+      "sha256": "f484a5fbc19d8633d12d1a5fcb50707c774296dab8634f805d69349fa3823363",
+      "method": "zip_binary_segments",
+      "segments": [
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAIAAkAc3R1ZGllcy9VVAUAAc6nDms="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAVAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvVVQFAAHOpw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1tmxYOYQQAAG0IAAAeAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvUkVBRE1FLm1kVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "archives/clinic-exports/data/7e930c9bfcd05786ad8439124c7e9b94d3afe6f34a6eb49738abd4caa5de1ef9.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3+rRqFQAkAACoRAAAfAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvU0hBMjU2U1VNU1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/SHA256SUMS",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAZAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L1VUBQABzqcOaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3jhMPddlIAAM5YAAArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2NhcmQtY29uZmlybWVkLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/card-confirmed.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1bjZlSnk8AAP5VAAAqAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2NhcmQtbWlzbWF0Y2gucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/card-mismatch.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0xrDuXd7IhAGA9IwAoAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2NsaW5pYy1yb29tLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/clinic-room.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAeAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vVVQFAAHOpw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0Gk/P7cJcBADGZAQAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vY2hlY2tzLWJhbmQucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/checks-band.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3JNGeU75oBANqcAQApAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vY29uY2Vybi5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/concern.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3quh9iTJgBAByaAQAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vZ2xhbmNlLWRvd24ucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/glance-down.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1fW5uIZpwBAEueAQAmAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vbm9kcy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/nods.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2+q/+0368BAD+xAQAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vcmFpc2VzLWhhbmQucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/raises-hand.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3X8kN/2JoBAL+cAQAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vcmFpc2VzLXdyaXN0LnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/raises-wrist.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV24py/52aQBANumAQAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vcmVhZHMtY2FyZC5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/reads-card.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3edtwYHZ8BAOWgAQAoAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vcmVsaWVmLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/relief.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV27InmHpqwBAGSuAQAvAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vc3BlYWtzLW5hcnJvdy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/speaks-narrow.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3tylXOYLcBAHS4AQAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vc3BlYWtzLW9wZW4ucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/speaks-open.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV39rHGkDa0BANquAQAwAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vdHVybnMtdG8tbnVyc2UucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/turns-to-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1e3WPGsqkBAHurAQApAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2Rpbm8vd2FpdGluZy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/dino/waiting.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAdAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2ZveC9VVAUAAc6nDms="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3x2fmRj04BAPJPAQArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2ZveC9sb29rcy1vdmVyLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/fox/looks-over.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0p921wTH0BACp/AQAnAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2ZveC9zZWF0ZWQucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/fox/seated.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2Pl/UIo0cBAEZJAQAoAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2ZveC93YWl0aW5nLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/fox/waiting.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2cEBqDxl4BANFgAQAmAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L2ZveC93YXZlcy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/fox/waves.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAfAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL1VUBQABzqcOaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0jyZ5Zz+cAACjqAAAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL2Fwb2xvZ2V0aWMucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/apologetic.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1kFS4LlPMAAMb1AAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL2NoZWNrcy1jYXJkLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/checks-card.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0NFXCj+OQAAEjnAAAnAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL2lkbGUucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/idle.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2QW+nIM+YAAIToAAAqAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL2xpc3RlbnMucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/listens.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2LzDv+bP0AALr/AAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL29mZmVycy1jYXJkLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/offers-card.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2IAyn3mwIBAK0EAQAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL3JlYXNzdXJlcy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/reassures.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2VhAs9PPwAAHz+AAApAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL3NwZWFrcy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/speaks.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0A0iYSJQQBAP4FAQAnAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L251cnNlL3N0ZXAucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/nurse/step.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAgAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L3NvdXJjZS9VVAUAAc6nDms="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1e/DMM6ngmAHX1KgAvAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L3NvdXJjZS9kaW5vLWFjdGluZy5wbmdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/source/dino-acting.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2ffMo99n4UAOqxFQAzAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L3NvdXJjZS9zdXBwb3J0aW5nLWNhc3QucG5nVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/source/supporting-cast.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1l4tzfTUUAAO5JAAArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXJ0L3dyaXN0YmFuZC1kaW5vLnBuZ1VUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/art/wristband-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0Ui2QSkwADAGXJAwAmAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXNzZXQtcHJldmlldy5qcGdVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/asset-preview.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAbAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vVVQFAAHOpw5r"
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2IhUSEH/sAAPyXAQArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1hcnJpdmFsLndhdlVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-arrival.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3dxX1/BEgCAHw0AwAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1pZGVudGlmaWVzLndhdlVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2x37nWXYICABx2AwAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1xdWVzdGlvbi53YXZVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-question.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0AndXO0OMAADyFAQAqAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1yZWxpZWYud2F2VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-relief.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV238SlVbuYBANynAgAqAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZm94LXdhaXRpbmcud2F2VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/fox-waiting.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3nNjPPpBwBAMy4AQApAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtY2FyZC53YXZVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-card.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3zCzimINEBAHyeAgAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtZ3JlZXRpbmcud2F2VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0jxWQrf+kCAFz5AwAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtcmVjaGVja3Mud2F2VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-rechecks.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2upGMM9VADAIRiAwAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvY2xpbmljLXZvaWNlLXByZXZpZXcubXAzVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/clinic-voice-preview.mp3",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3QFudRGwEAAD8EAAAfAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvcG9zZXMuanNvblVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/poses.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAgAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvcHJvZHVjdGlvbi9VVAUAAc6nDms="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2EdxYi3AYAAL0PAAAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvcHJvZHVjdGlvbi9nZW5lcmF0ZS5tanNVVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/production/generate.mjs",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0zvHjZtwIAAJAFAAAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvcHJvZHVjdGlvbi9tYWtlLXByb3BzLnB5VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/production/make-props.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2InFqitwQAAFcJAAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvcHJvZHVjdGlvbi9zbGljZS1wb3Nlcy5weVVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/production/slice-poses.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV2cuCM4jwMAABwJAAAeAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3BlYy5qc29uVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/spec.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAAAAd/gV0AAAAAAAAAAAAAAAAcAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL1VUBQABzqcOaw=="
+        },
+        {
+          "raw_source": ".nojekyll"
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3w2OXoBAQAAM0NAAAtAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tYXJyaXZhbC5qc29uVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-arrival.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1TuS9t8AUAANYbAAAwAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8taWRlbnRpZmllcy5qc29uVVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-identifies.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV1PkN/6YwYAAFogAAAuAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcXVlc3Rpb24uanNvblVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-question.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3f1xA+rwMAAKQLAAAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcmVsaWVmLmpzb25VVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-relief.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3ovHkTRgUAAC8XAAAsAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2ZveC13YWl0aW5nLmpzb25VVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/fox-waiting.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV0YpJpcfwQAAJYRAAArAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLWNhcmQuanNvblVUBQABzqcOaw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-card.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3hdnSWigUAAKwZAAAvAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLWdyZWV0aW5nLmpzb25VVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV3c+i/NmgcAAEspAAAvAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLXJlY2hlY2tzLmpzb25VVAUAAc6nDms="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-rechecks.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBAoAAAAIAAd/gV37yaN7rwAAAP0AAAAnAAkAc3R1ZGllcy9jbGluaWMtbWl4dXAvdm9pY2UtYmFua3Muc2hhMjU2VVQFAAHOpw5r"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/voice-banks.sha256",
+          "level": 6
+        },
+        {
+          "bytes_base64": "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"
+        }
+      ],
+      "zlib_version": "1.3.2"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Mix_Up.html",
+      "size_bytes": 762833,
+      "sha256": "d118cac996e17d9c125013e3fe96b69c27790bffd10f6441b94973fa024ec6d6",
+      "method": "copy",
+      "source": "studies/clinic-mixup/index.html"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Pose_Preview.jpg",
+      "size_bytes": 248165,
+      "sha256": "80b19d77d0cf29b9d357f0c8f49c51845b9e35e6477c28a0cc19047856bcbe31",
+      "method": "copy",
+      "source": "studies/clinic-mixup/asset-preview.jpg"
+    },
+    {
+      "original_path": "inputs/Dino_Clinic_Voice_Preview.mp3",
+      "size_bytes": 221828,
+      "sha256": "6d0972f7f69e8443e9cd7f2dc35624e3ea19d48ae66bdfec8cb6fc780ba742ac",
+      "method": "copy",
+      "source": "studies/clinic-mixup/clinic-voice-preview.mp3"
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 # START HERE — Project DINO independent production handoff
-Updated 2026-11-28. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
+Updated 2026-12-03. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
 
 ## Current approved baseline
 - DINO-001 exact visual authority: characters/DINO-001/approved/hero.png and turnaround.png; identity.json contains SHA-256 and asymmetry/proportions. Character Bible describes personality and design. No redesign, no mirroring.
 - Palm-forward wave and connected shoulder: releases/v0.2.1. Concerned expression correction: releases/v0.4.1. Gait: releases/v0.5.1. Lowering: releases/v0.7.4. Complete rest sequence: releases/v0.8.0, explicitly approved. Older candidate labels in immutable releases are historical.
 - Voice: characters/DINO-001/voice.json is authoritative: DINO-voice-1.1, 30% am_fenrir / 70% am_michael, HeadTTS 1.3.0, timestamped Kokoro pinned revision dd4401a9add81ac692d20e240d22ec9dda82cc29, CPU FP32, US English, 24kHz mono, speed 1. Exact derivative style bank stored. Prior 70/30 superseded; no recasting.
 - Accepted voice recording: studies/v0.9.7-depth/media/kindness.wav, .mp3, .mp4, performance.json and captions. Option B in its review page. Existing speaking sprites remain noncanonical study artwork; coarse predicted visemes and static body are not a complete acting system.
-- Next: studies/v0.9.8-acting. Opening 11.05s of the existing kindness recording, greeting → thoughtful emphasis → empathy. Only the beat sheet exists. No new acting art or video has been rendered. World setting proposals are not canon.
+- Current acting baseline: studies/clinic-mixup/acting-v4-body — accepted 12-second clinic body movement, with accepted listening face and recorded Voice B. See docs/ACTING_LESSONS_2026-12-03.md. Next: extend this behaviour through the remaining clinic story; the earlier 55-second cut remains rejected for acting. The v0.9.8 kindness beat sheet remains a separate historical plan. World-setting proposals are not canon.
 
 ## Read in this order
 1. This handoff, AGENTS.md, docs/STORAGE_POLICY.md.
@@ -21,3 +21,8 @@ Reuse the original approved references and exact recorded voice; do not redo app
 
 ## Recovery and portability
 A full clone including Git history is recommended; static site can be served on any ordinary HTTP host. A GitHub ZIP contains current tracked files but not history. See portable production instructions for clone, verification, archive extraction and voice generation. Keep a separate offline or independently hosted backup if you also want protection from GitHub loss. This handoff does not itself create that external backup.
+
+
+## 2026-12-03 — accepted clinic acting and portable exports
+
+v4 body movement, the listening face and recorded Voice B are accepted for the short exchange. Read docs/ACTING_LESSONS_2026-12-03.md. Verify stored files with `python3 tools/verify_clinic_handoff.py`. Restore all 27 original export/input artifacts using `python3 tools/restore_clinic_exports.py --output recovered-clinic-files`; restoration uses Python standard library and checks exact SHA-256/size. The prior full-film acting rejection remains in effect until the rebuild is reviewed.

@@ -1,0 +1,97 @@
+{
+  "version": "clinic-assets-1",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "modelRevision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "voices": [
+    "dino_fenrir_michael_30_70",
+    "af_heart",
+    "am_puck"
+  ],
+  "lines": [
+    {
+      "voice": "dino_fenrir_michael_30_70",
+      "key": "dino-arrival",
+      "text": "I'm here for my checkup."
+    },
+    {
+      "voice": "af_heart",
+      "key": "nurse-greeting",
+      "text": "Hello, Dino. Can you tell me your name and birthday?"
+    },
+    {
+      "voice": "dino_fenrir_michael_30_70",
+      "key": "dino-identifies",
+      "text": "My name is Dino Alder. My birthday is June twelfth."
+    },
+    {
+      "voice": "af_heart",
+      "key": "nurse-card",
+      "text": "Thanks. Let me check your card."
+    },
+    {
+      "voice": "dino_fenrir_michael_30_70",
+      "key": "dino-question",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth."
+    },
+    {
+      "voice": "af_heart",
+      "key": "nurse-rechecks",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours."
+    },
+    {
+      "voice": "dino_fenrir_michael_30_70",
+      "key": "dino-relief",
+      "text": "I'm glad I asked."
+    },
+    {
+      "voice": "am_puck",
+      "key": "fox-waiting",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too."
+    }
+  ],
+  "speed": 1,
+  "poseMap": {
+    "sil": 0,
+    "PP": 1,
+    "aa": 2,
+    "E": 3,
+    "I": 3,
+    "O": 4,
+    "U": 5,
+    "FF": 6,
+    "TH": 7,
+    "nn": 7,
+    "DD": 7,
+    "SS": 3,
+    "CH": 3,
+    "kk": 2,
+    "RR": 4
+  },
+  "evaluationWeights": {
+    "Naturalness": 30,
+    "Character suitability": 25,
+    "Emotional expressiveness": 20,
+    "Voice consistency": 15,
+    "Pronunciation and clarity": 10
+  },
+  "voiceLabels": {
+    "dino_fenrir_michael_30_70": "Dino \u2014 locked Voice B v1.1",
+    "af_heart": "Nurse candidate",
+    "am_puck": "Fox patient candidate"
+  },
+  "voiceRecipes": {
+    "dino_fenrir_michael_30_70": {
+      "am_fenrir": 0.3,
+      "am_michael": 0.7
+    },
+    "af_heart": {
+      "af_heart": 1
+    },
+    "am_puck": {
+      "am_puck": 1
+    }
+  },
+  "title": "Dino Spots the Clinic Mix-Up",
+  "voiceVersion": "DINO-voice-1.1",
+  "styleBankSha256": "7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4"
+}

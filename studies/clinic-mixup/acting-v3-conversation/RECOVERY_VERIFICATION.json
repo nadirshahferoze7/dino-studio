@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "full_video_decode": "passed",
+  "matches_recorded_sha256": true,
+  "source_zip_crc": "passed",
+  "source_zip_sample_renders_seconds": [
+    1.5,
+    4.3,
+    7.7,
+    11
+  ],
+  "encoded_aac_identical_to_v2": true,
+  "fresh_browser_test": false,
+  "creative_status": "pending director review",
+  "remote_push": "blocked by automatic approval review",
+  "verified_remote_head": "c72fc24ea2fe11ca0a0d39d00d310fa24aa8d0c7"
+}

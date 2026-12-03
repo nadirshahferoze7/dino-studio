@@ -1,0 +1,10 @@
+{
+  "verified_commit": "252e44aaf37f50621719dec07b04205acb89f76c",
+  "branch": "production/clinic-film-v1",
+  "pull_request": "https://github.com/nadirshahferoze7/dino-studio/pull/1",
+  "changed_files_byte_verified": 97,
+  "original_pack_files_identical": 46,
+  "video_sha256": "09614e0d6a5715acb17cdeba65b901936513f8b897fa7a2fbc9b658cfccbf1c7",
+  "status": "Complete 55-second director review cut; draft PR saved; main not modified.",
+  "next": "Director reviews the complete cut; merge/publication requires approval after automatic review blocked direct main push."
+}

@@ -1,0 +1,18 @@
+{
+  "checked": "2026-12-02",
+  "browser": "managed Chrome",
+  "source": "existing clinic interactive HTML",
+  "checks": [
+    "Start visit",
+    "all dialogue Continue controls",
+    "comparison cards visible with full names and birth dates",
+    "Let the visit continue leads to Take another look",
+    "Compare again restores choices",
+    "Point out the mismatch reaches Dino concern",
+    "nurse recheck",
+    "matching card",
+    "Mix-up spotted ending",
+    "Play again restores Start visit"
+  ],
+  "result": "passed"
+}
