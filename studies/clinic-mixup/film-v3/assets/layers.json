@@ -1,0 +1,313 @@
+[
+  {
+    "file": "assets/layers/01-fox.png",
+    "actor": "Fox",
+    "shot": 1,
+    "origin": [
+      69,
+      295
+    ],
+    "size": [
+      273,
+      395
+    ],
+    "source": "storyboard-v1/frames/01-dino-arrival.png"
+  },
+  {
+    "file": "assets/layers/01-dino.png",
+    "actor": "Dino",
+    "shot": 1,
+    "origin": [
+      317,
+      202
+    ],
+    "size": [
+      552,
+      726
+    ],
+    "source": "storyboard-v1/frames/01-dino-arrival.png",
+    "repair": "full-resolution original nail/palm foreground constraints; no generated hand"
+  },
+  {
+    "file": "assets/layers/01-nurse.png",
+    "actor": "Nurse",
+    "shot": 1,
+    "origin": [
+      1205,
+      159
+    ],
+    "size": [
+      288,
+      757
+    ],
+    "source": "storyboard-v1/frames/01-dino-arrival.png"
+  },
+  {
+    "file": "assets/layers/02-dino.png",
+    "actor": "Dino",
+    "shot": 2,
+    "origin": [
+      329,
+      214
+    ],
+    "size": [
+      572,
+      702
+    ],
+    "source": "storyboard-v1/frames/02-nurse-greeting.png"
+  },
+  {
+    "file": "assets/layers/02-nurse.png",
+    "actor": "Nurse",
+    "shot": 2,
+    "origin": [
+      1060,
+      143
+    ],
+    "size": [
+      431,
+      775
+    ],
+    "source": "storyboard-v1/frames/02-nurse-greeting.png"
+  },
+  {
+    "file": "assets/layers/03-dino.png",
+    "actor": "Dino",
+    "shot": 3,
+    "origin": [
+      317,
+      200
+    ],
+    "size": [
+      596,
+      728
+    ],
+    "source": "storyboard-v1/frames/03-dino-identifies.png",
+    "repair": "full-resolution original nail/palm foreground constraints; no generated hand"
+  },
+  {
+    "file": "assets/layers/03-nurse.png",
+    "actor": "Nurse",
+    "shot": 3,
+    "origin": [
+      1159,
+      149
+    ],
+    "size": [
+      316,
+      767
+    ],
+    "source": "storyboard-v1/frames/03-dino-identifies.png"
+  },
+  {
+    "file": "assets/layers/04-dino.png",
+    "actor": "Dino",
+    "shot": 4,
+    "origin": [
+      329,
+      208
+    ],
+    "size": [
+      452,
+      708
+    ],
+    "source": "storyboard-v1/frames/04-nurse-card.png"
+  },
+  {
+    "file": "assets/layers/04-nurse.png",
+    "actor": "Nurse",
+    "shot": 4,
+    "origin": [
+      1104,
+      117
+    ],
+    "size": [
+      387,
+      799
+    ],
+    "source": "storyboard-v1/frames/04-nurse-card.png"
+  },
+  {
+    "file": "assets/layers/06-dino.png",
+    "actor": "Dino",
+    "shot": 6,
+    "origin": [
+      329,
+      206
+    ],
+    "size": [
+      580,
+      710
+    ],
+    "source": "storyboard-v1/frames/06-dino-question.png"
+  },
+  {
+    "file": "assets/layers/06-nurse.png",
+    "actor": "Nurse",
+    "shot": 6,
+    "origin": [
+      1060,
+      135
+    ],
+    "size": [
+      345,
+      781
+    ],
+    "source": "storyboard-v1/frames/06-dino-question.png"
+  },
+  {
+    "file": "assets/layers/07-dino.png",
+    "actor": "Dino",
+    "shot": 7,
+    "origin": [
+      329,
+      212
+    ],
+    "size": [
+      572,
+      704
+    ],
+    "source": "storyboard-v1/frames/07-nurse-rechecks.png"
+  },
+  {
+    "file": "assets/layers/07-nurse.png",
+    "actor": "Nurse",
+    "shot": 7,
+    "origin": [
+      1142,
+      109
+    ],
+    "size": [
+      349,
+      809
+    ],
+    "source": "storyboard-v1/frames/07-nurse-rechecks.png"
+  },
+  {
+    "file": "assets/layers/09-dino.png",
+    "actor": "Dino",
+    "shot": 9,
+    "origin": [
+      317,
+      202
+    ],
+    "size": [
+      596,
+      726
+    ],
+    "source": "storyboard-v1/frames/09-dino-relief.png",
+    "repair": "full-resolution original nail/palm foreground constraints; no generated hand"
+  },
+  {
+    "file": "assets/layers/09-nurse.png",
+    "actor": "Nurse",
+    "shot": 9,
+    "origin": [
+      1197,
+      155
+    ],
+    "size": [
+      294,
+      761
+    ],
+    "source": "storyboard-v1/frames/09-dino-relief.png"
+  },
+  {
+    "file": "assets/layers/10-fox.png",
+    "actor": "Fox",
+    "shot": 10,
+    "origin": [
+      67,
+      289
+    ],
+    "size": [
+      291,
+      409
+    ],
+    "source": "storyboard-v1/frames/10-fox-waiting.png"
+  },
+  {
+    "file": "assets/layers/10-dino.png",
+    "actor": "Dino",
+    "shot": 10,
+    "origin": [
+      329,
+      224
+    ],
+    "size": [
+      572,
+      692
+    ],
+    "source": "storyboard-v1/frames/10-fox-waiting.png"
+  },
+  {
+    "file": "assets/layers/10-nurse.png",
+    "actor": "Nurse",
+    "shot": 10,
+    "origin": [
+      1181,
+      155
+    ],
+    "size": [
+      312,
+      761
+    ],
+    "source": "storyboard-v1/frames/10-fox-waiting.png"
+  },
+  {
+    "file": "assets/layers/05-dino.png",
+    "actor": "Dino",
+    "shot": 5,
+    "origin": [
+      152,
+      102
+    ],
+    "size": [
+      791,
+      839
+    ],
+    "source": "storyboard-v1/frames/05-quiet-comparison.png"
+  },
+  {
+    "file": "assets/layers/05-nurse.png",
+    "actor": "Nurse",
+    "shot": 5,
+    "origin": [
+      874,
+      0
+    ],
+    "size": [
+      709,
+      941
+    ],
+    "source": "storyboard-v1/frames/05-quiet-comparison.png"
+  },
+  {
+    "file": "assets/layers/08-dino.png",
+    "actor": "Dino",
+    "shot": 8,
+    "origin": [
+      152,
+      102
+    ],
+    "size": [
+      789,
+      839
+    ],
+    "source": "storyboard-v1/frames/08-matching-card.png"
+  },
+  {
+    "file": "assets/layers/08-nurse.png",
+    "actor": "Nurse",
+    "shot": 8,
+    "origin": [
+      874,
+      0
+    ],
+    "size": [
+      709,
+      941
+    ],
+    "source": "storyboard-v1/frames/08-matching-card.png"
+  }
+]

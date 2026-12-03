@@ -91,3 +91,11 @@ The accepted storyboard is production direction for film v2. A voiced, user-adva
 
 ### Eye reconstruction gate
 The first partial-lid overlay passed static thumbnails but made a horizontal bar across Dino's eye at blink apex. Inspect consecutive enlarged frames, including the maximum closure, before full encoding. For this limited 2.5D cut retain the accepted source contours and bounded gaze rather than claiming a full blink rig. The rejected first encode and sequential evidence remain available; the final cut omits that painted-lid overlay.
+
+## Director screenshot corrections — mouth overlays and cut fingertips
+
+Matching pose alone does not make a pasted muzzle seamless: v2 imported the generated crop's lighting across a rectangular area. The director found it visible on every speaker. The replacement first matches the resting lips to native skin using an aligned screened gradient solve, confined to a narrow lip-contour support; native boundary pixels remain exact. Only the dark/pink mouth cavity is resampled during speech. No surrounding skin rectangle is opacity-animated. Explicitly protect actual noses; a loose red/yellow threshold can misclassify cream muzzle skin and introduce a straight mask edge. Check lips in rest, half-open, peak speech and return, on every speaker/pose, at enlarged scale. Geometric closure alone was rejected because it distorted angled rabbit jaw contours.
+
+Small brown nails must be definite foreground during matting. Coarse half-resolution segmentation cut fingers off in Dino poses01,03,09. Repair at native resolution against the original drawing, including nail-colour/foreground constraints and padded bounds. Compare all10 poses and test the actual fingertip alpha, not just whole-layer component counts. Preserve original RGB; neither smoothing the motion nor enlarging the crop can recover alpha already removed from the hand.
+
+These are renderer/matte corrections; preserve accepted voice, captions, scene timing and connected body performance. Technical regressions support the director's review and do not establish artistic acceptance.

@@ -1,0 +1,73 @@
+{
+  "mouths": {
+    "(1, 'Dino')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(3, 'Dino')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(6, 'Dino')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(9, 'Dino')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(2, 'Nurse')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(4, 'Nurse')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(7, 'Nurse')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(10, 'Fox')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    },
+    "(6, 'Nurse')": {
+      "amounts_checked": 19,
+      "rectangle_edge_max_change": 0,
+      "nose_max_change": 0,
+      "alpha_and_exterior_identical": true
+    }
+  },
+  "hands": {
+    "1": {
+      "original_rgb_identical": true,
+      "fingertip_alpha_landmarks_passed": true
+    },
+    "3": {
+      "original_rgb_identical": true,
+      "fingertip_alpha_landmarks_passed": true
+    },
+    "9": {
+      "original_rgb_identical": true,
+      "fingertip_alpha_landmarks_passed": true
+    }
+  },
+  "scope": "pixel/support regression checks plus enlarged visual evidence; not creative acceptance"
+}

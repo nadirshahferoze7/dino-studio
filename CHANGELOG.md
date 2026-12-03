@@ -303,3 +303,8 @@ Created studies/clinic-mixup/storyboard-v1: eight exact recorded dialogue lines 
 Clinic film-v2 backup transfer:90 binary blobs SHA-verified; exact four-delivery reconstruction reuses stored artwork/movie bytes. Frozen shared documentation protects original ZIP recovery. Final tree and fresh Git-only verification follow.
 
 Clinic film-v2 backup verified complete at 6b1176a56d05474a5fa8dbf1f65b9d9135e6f91d:134 changed paths and347 scoped file identities match GitHub; a fresh fetched-commit export passes canonical-reference/manifest verification and restores all31 byte-exact deliveries. Final director scene review remains pending.
+
+## Clinic film-v3 — director-reported overlay and finger repair
+- Skin-matched rounded gradient solve before animation; only native mouth-cavity pixels vary during speech. Nose, silhouette and surrounding exterior remain native.
+- Full-resolution fingertip matte repairs for Dino poses01,03,09; original RGB and complete tips retained.
+- Preserved v2 and the rejected contour-deforming closure. Face/hand regression checks and enlarged comparisons added; full render/verification pending.
