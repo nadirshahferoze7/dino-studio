@@ -26,3 +26,8 @@ A full clone including Git history is recommended; static site can be served on 
 ## 2026-12-03 — accepted clinic acting and portable exports
 
 v4 body movement, the listening face and recorded Voice B are accepted for the short exchange. Read docs/ACTING_LESSONS_2026-12-03.md. Verify stored files with `python3 tools/verify_clinic_handoff.py`. Restore all 27 original export/input artifacts using `python3 tools/restore_clinic_exports.py --output recovered-clinic-files`; restoration uses Python standard library and checks exact SHA-256/size. The prior full-film acting rejection remains in effect until the rebuild is reviewed.
+
+
+## Current production step - dialogue storyboard review
+
+Before the film, review studies/clinic-mixup/storyboard-v1/STORYBOARD.md or its PDF. All eight spoken lines and both silent checks have numbered sample images. New staging/expressions are proposals awaiting director review; the accepted v4 motion/face/voice remain the baseline. Film production follows this review.

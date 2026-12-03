@@ -70,3 +70,7 @@ The director explicitly requested Markdown documentation and Git backup of all t
 ## Exact backup of deliveries
 
 All 27 available clinic exports, original inputs and source boards can be restored using `python3 tools/restore_clinic_exports.py --output recovered-clinic-files`. The backup reuses existing identical bytes and preserves exact packaging metadata instead of duplicating artwork/audio across source ZIPs. All 27 original outputs were restored and SHA-256/size-verified during this session. See archives/clinic-exports/README.md and docs/clinic-handoff-manifest.json.
+
+## Storyboard gate added by the director
+
+Before a full film, show a sample image for each dialogue, including the listener and the important silent beats. Put the exact existing dialogue and short action notes alongside the image. Check card design/ownership, wristband side and the order of discovery, acknowledgement and relief across the whole sequence. Static approval sets direction; it does not prove animation quality. The first ten-frame storyboard lives at studies/clinic-mixup/storyboard-v1. Its new poses and expressions await director review.

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scope": "clinic source/media/evidence, learned direction, exact export recovery and every shared export dependency",
+  "scope": "clinic source/media/evidence, dialogue storyboard candidates, learned direction and exact export recovery",
   "files": [
     {
       "path": ".nojekyll",
@@ -10,21 +10,21 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 5414,
-      "sha256": "a143f142efdbd34fd8011d4a8d7210dd448c83ee4e54ad67d7e3bf150435a148",
-      "git_blob_sha1": "d29828d74d508589ecb3b66a1ae0a2171bff954e"
+      "size_bytes": 5886,
+      "sha256": "94732cebdd94a83890c6cc0a2851b106e0ea757d70dc37c329ce9e5e0b849dd9",
+      "git_blob_sha1": "5b03b403b4bef63b08e96173295445990542c69d"
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 51859,
-      "sha256": "df39e12d82e85102ce91eb4b48b0faa237c136e82b77968ad1d91f8f5efccf4f",
-      "git_blob_sha1": "ed02755693469c61e9a51d719b162f2a737ac56c"
+      "size_bytes": 53021,
+      "sha256": "6913244604c2bd81b764a65af262ea3cae7fc4451bcde97708bec13bbc478270",
+      "git_blob_sha1": "dae1c75e5e68707151bd153b5189f6376a52228c"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 68516,
-      "sha256": "9ab05c95e47b5ec1f883db57a53c137606d80635e0a2caf19469a61495802180",
-      "git_blob_sha1": "b8e889132b9fcd7fd8e718b79d7dfba9397beaf0"
+      "size_bytes": 69799,
+      "sha256": "025165aa333515b242bab485a417661fca0e5f978f9ddc9c114d818cf0254865",
+      "git_blob_sha1": "088de97e0bbdc4b87740d7fdffcc85345fd53471"
     },
     {
       "path": "README.md",
@@ -34,9 +34,9 @@
     },
     {
       "path": "START_HERE.md",
-      "size_bytes": 4631,
-      "sha256": "ff7df95ccc9874615112544a3c8f7d069a402dc40843e629bd34aa1772cc9ce3",
-      "git_blob_sha1": "fe987aa54375bb7513b61dd861dc967229628b99"
+      "size_bytes": 5006,
+      "sha256": "15c35db7132d021466488aca222aa65d37e58a877fbf9a90c6a41a29b70d203b",
+      "git_blob_sha1": "4d51e2aceb7b43dd86fe58cbd4f87ad5f91b31a9"
     },
     {
       "path": "archives/clinic-exports/README.md",
@@ -172,15 +172,15 @@
     },
     {
       "path": "docs/ACTING_LESSONS_2026-12-03.md",
-      "size_bytes": 8347,
-      "sha256": "ce1b232955b44f131ff743cecd67f00d84a7934329a140e3cea41269b1567734",
-      "git_blob_sha1": "ada88ea3fa05cce2d6fee1e8d366beee4fa502e7"
+      "size_bytes": 8904,
+      "sha256": "1521f4b77a95f707108fdaf2e5c6bf4779ae293628c3e96ddaecbf2de3c9f51a",
+      "git_blob_sha1": "1c9a4db6595698a5b8d6ceff80019f19b4907264"
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
-      "size_bytes": 15321,
-      "sha256": "05fa12102801c4a890080679665c106d2341aa2d0228ec4c66fb3e95cfebbb9c",
-      "git_blob_sha1": "0c9d7640f525f8015f30173512b4b834cac357ca"
+      "size_bytes": 15689,
+      "sha256": "d92487754a2b188f7f68ac6f0bfbf327f4e9e5d48bfb9c6f01830c9ebbfed1fc",
+      "git_blob_sha1": "96db010c9d7770ab68d054fa9e951cddbc30eb65"
     },
     {
       "path": "docs/CHARACTER_BIBLE.md",
@@ -1153,6 +1153,126 @@
       "size_bytes": 2332,
       "sha256": "a1ff74be804036258b0982e97367a79993d8b9eb31b368d58ccb2280cdfc328e",
       "git_blob_sha1": "3375421f044aeb0ec7e88c2d55dd93b3c4ffc213"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/Dino_Clinic_Dialogue_Storyboard_v1.pdf",
+      "size_bytes": 5685900,
+      "sha256": "adbdd733451ecb4a41faf835d80a49b220bf91b65f97530749a2518e6cefdade",
+      "git_blob_sha1": "30e602e7fd0f5866cfd4a8318916b44dc3ecdb37"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/README.md",
+      "size_bytes": 2186,
+      "sha256": "00af3567fa6d0071cc1614f900d6f1a3d9fbe58af4e94dd4a2fa90cc69ba9171",
+      "git_blob_sha1": "79c921c01d621a4e4c5444d96462b04821a3250b"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/STORYBOARD.md",
+      "size_bytes": 3241,
+      "sha256": "06e68da686501793a4e6e5802578066eedddb1238f0bc2ea740f35f2863e9ba3",
+      "git_blob_sha1": "fb7b7e9d69a43fb86e001e4b5bef955c8ed02b0f"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/build_pdf.py",
+      "size_bytes": 3017,
+      "sha256": "3b3359c71f77c97f980e942ac2dca0b768fffabb7b9f13468d2e8d2828b9262c",
+      "git_blob_sha1": "86244174a4ac8b1a7921c898d223bf794477fe0d"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png",
+      "size_bytes": 2006274,
+      "sha256": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1",
+      "git_blob_sha1": "623a36fe386a80b4610ff0a19435d7b1aca95462"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/02-nurse-greeting.png",
+      "size_bytes": 1938993,
+      "sha256": "1eb426466a7322a6724d7de0ab624a5a372264c774557684dec2ebe5f616779c",
+      "git_blob_sha1": "9e176163312a596f4c9e80639fe148202a233d5f"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/03-dino-identifies.png",
+      "size_bytes": 1935031,
+      "sha256": "78c27f7e2a182129d67dfa97b96077aa8a64943ed177faaeb64a4907a95bc075",
+      "git_blob_sha1": "0d33075bc281d96e1bf0c4b014a03e59cc441103"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/04-nurse-card.png",
+      "size_bytes": 1962351,
+      "sha256": "2e3e4125e374f31676f1ca43d25e09658426ff9f737a619a875de006be9c1fbe",
+      "git_blob_sha1": "c4ee531d4eb7a34e7d88b8b41a004e861e05f2ba"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png",
+      "size_bytes": 2160361,
+      "sha256": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5",
+      "git_blob_sha1": "2ac84bfb3bcc629a075e15ab8ad4af86f30a8929"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/06-dino-question.png",
+      "size_bytes": 1979091,
+      "sha256": "29034f1c98bd914646b6dc5d61293ddbd9c59e045d067153ed3eb69b1bac340c",
+      "git_blob_sha1": "bb6d828ed93aad247e00375c5a613135de8aeeeb"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/07-nurse-rechecks.png",
+      "size_bytes": 1986770,
+      "sha256": "4426772c1890e58788863e60c7d2e90602f1702e18d002db487ac3d4bfdfa277",
+      "git_blob_sha1": "5484af77128487bf1a812557ab7f96ea7a7a0b13"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png",
+      "size_bytes": 2067302,
+      "sha256": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991",
+      "git_blob_sha1": "6084626b390feb2e8e41c3d386e15bed8c6bb0bc"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/09-dino-relief.png",
+      "size_bytes": 1997550,
+      "sha256": "38eb8e462e6b6c9522a8846e421951d138377cbf684509ccf9c45bbf98ab7491",
+      "git_blob_sha1": "33e8c7ad2ef947e16233fc6f2a7ab1e78aa47d7c"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png",
+      "size_bytes": 1937582,
+      "sha256": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29",
+      "git_blob_sha1": "eabf1ee379d57f597156aa2318b3a194fd087006"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/image_prompts.json",
+      "size_bytes": 27069,
+      "sha256": "8896ada9a62b7fcc69af1eb41c92abec1843462e056f9147ab28f80c5dc1b2fe",
+      "git_blob_sha1": "6789383eb240d373585036eb9ccac1092de1abb1"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/qa.json",
+      "size_bytes": 2106,
+      "sha256": "591ad5b1f90353029c399956de6d5b4c355a68cb133b3fdd167ebd2786ce202c",
+      "git_blob_sha1": "0d99ce1da4097a5a94b67efd9da4e8acded1567f"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/storyboard.json",
+      "size_bytes": 6061,
+      "sha256": "2942778e2c318103eee110e548059fc904247120a2494495c38beab1cc9a70a0",
+      "git_blob_sha1": "8ef3efaf1ab6c6aa47fa651ba13589a2c00c2505"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/superseded/09-card-continuity-before-correction.png",
+      "size_bytes": 1965521,
+      "sha256": "ae12c2531a437e5fb06043bcab8135092d3d8305f20137caebb4bfe01142108e",
+      "git_blob_sha1": "433bdc674ca12e3ae2a9e62883e525985f31bea8"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/superseded/10-card-continuity-before-correction.png",
+      "size_bytes": 1986918,
+      "sha256": "7e3fb0fcf6e4f3027bc4264dfd02288df32b0bdef6b14773243a25f00022674f",
+      "git_blob_sha1": "d40ef947ec43cbd0865331346a3be19f4e3631e5"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/superseded/README.md",
+      "size_bytes": 384,
+      "sha256": "f81c793ca65d8709c65fe1d1fd5e019849a1e5ff9861221fd12c1a0fc75fd56a",
+      "git_blob_sha1": "22e9d7bb6cfe6c9272e18397a6ca125df776a499"
     },
     {
       "path": "studies/clinic-mixup/timing/dino-arrival.json",

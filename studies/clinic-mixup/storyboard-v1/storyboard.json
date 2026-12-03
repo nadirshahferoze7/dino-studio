@@ -1,0 +1,135 @@
+{
+  "title": "Dino Spots the Clinic Mix-Up",
+  "purpose": "Dialogue-by-dialogue direction approval before the full film",
+  "status": "proposed storyboard; director review pending",
+  "accepted_baseline": "v4 body movement, accepted listening face and recorded Voice B",
+  "continuity": {
+    "Dino": "screen-left; jade/green smooth skin, cream muzzle/belly, amber eyes, red scarf, correct satchel side; no crests/scales/hair",
+    "Nurse": "screen-right; same cream rabbit in teal scrubs",
+    "Fox": "same seated patient in navy cardigan and brown trousers; never stands during this exchange",
+    "wristband": "Dino wrist nearest nurse (his left); retain that side throughout",
+    "wrong_card": "Dino Ash \u2014 21 June 2016",
+    "correct_card_and_band": "Dino Alder \u2014 12 June 2016"
+  },
+  "frames": [
+    {
+      "id": "01-dino-arrival",
+      "speaker": "Dino",
+      "text": "I'm here for my checkup.",
+      "title": "Dino explains his visit",
+      "speaker_action": "Small speaking mouth; relaxed shoulders; one modest open hand.",
+      "listener_action": "Nurse meets his eyes and listens. Fox remains seated in the background.",
+      "time": "3.15\u20135.325 s",
+      "generated": true,
+      "source_dialogue_key": "dino-arrival",
+      "image": "frames/01-dino-arrival.png"
+    },
+    {
+      "id": "02-nurse-greeting",
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?",
+      "title": "Nurse asks; Dino attends",
+      "speaker_action": "Warm questioning brow; one open palm toward Dino.",
+      "listener_action": "Dino watches with his accepted closed-mouth listening face, hands resting.",
+      "time": "6.2\u20139.775 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-greeting",
+      "image": "frames/02-nurse-greeting.png"
+    },
+    {
+      "id": "03-dino-identifies",
+      "speaker": "Dino",
+      "text": "My name is Dino Alder. My birthday is June twelfth.",
+      "title": "Dino gives two details",
+      "speaker_action": "Calm eye contact; raises the wrist nearest the nurse slightly on the birthday phrase.",
+      "listener_action": "Nurse follows the wrist gesture and acknowledges after his answer.",
+      "time": "10.7\u201315.075 s",
+      "generated": true,
+      "source_dialogue_key": "dino-identifies",
+      "image": "frames/03-dino-identifies.png"
+    },
+    {
+      "id": "04-nurse-card",
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card.",
+      "title": "The card comes into view",
+      "speaker_action": "Nurse looks down and presents the card between them.",
+      "listener_action": "Dino follows the card with his eyes, then begins to read it.",
+      "time": "15.85\u201318.2 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-card",
+      "image": "frames/04-nurse-card.png"
+    },
+    {
+      "id": "05-quiet-comparison",
+      "speaker": "Silent",
+      "text": "No dialogue. Hold the comparison for eight seconds.",
+      "title": "Notice before speaking",
+      "speaker_action": "Dino looks from the wrong card to his wristband; mouth closed; a small brow change.",
+      "listener_action": "Nurse waits patiently. Concern begins only after Dino notices the difference.",
+      "time": "19\u201327 s",
+      "generated": true,
+      "image": "frames/05-quiet-comparison.png"
+    },
+    {
+      "id": "06-dino-question",
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+      "title": "Dino politely speaks up",
+      "speaker_action": "Mild questioning brow; indicates the card, then his band. Small mouth opening.",
+      "listener_action": "Nurse stops and gives Dino full attention; no premature apology.",
+      "time": "27.2\u201331.925 s",
+      "generated": true,
+      "source_dialogue_key": "dino-question",
+      "image": "frames/06-dino-question.png"
+    },
+    {
+      "id": "07-nurse-rechecks",
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours.",
+      "title": "Acknowledge, verify, correct",
+      "speaker_action": "Look at Dino for thanks; look down to verify the card, then retrieve his own.",
+      "listener_action": "Dino follows the check, remaining mildly uncertain until confirmation.",
+      "time": "32.55\u201337.975 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-rechecks",
+      "image": "frames/07-nurse-rechecks.png",
+      "sample_moment": "Nurse verifies the card after her acknowledgement; the next action is retrieving Dino's correct card."
+    },
+    {
+      "id": "08-matching-card",
+      "speaker": "Silent",
+      "text": "No dialogue. Give Dino time to check the corrected details.",
+      "title": "Confirm before relief",
+      "speaker_action": "Correct card: Dino Alder \u2014 12 June 2016. Dino checks, then gives one small nod.",
+      "listener_action": "Nurse holds the corrected card steady and waits for him.",
+      "time": "38.4\u201342.3 s",
+      "generated": true,
+      "image": "frames/08-matching-card.png"
+    },
+    {
+      "id": "09-dino-relief",
+      "speaker": "Dino",
+      "text": "I'm glad I asked.",
+      "title": "Relief follows the check",
+      "speaker_action": "Shoulders ease; a small genuine smile accompanies the line.",
+      "listener_action": "Nurse gives a warm, quiet acknowledgement.",
+      "time": "42.55\u201344.625 s",
+      "generated": true,
+      "source_dialogue_key": "dino-relief",
+      "image": "frames/09-dino-relief.png"
+    },
+    {
+      "id": "10-fox-waiting",
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too.",
+      "title": "The other patient joins in",
+      "speaker_action": "Fox stays seated and raises one hand slightly as he introduces himself.",
+      "listener_action": "Dino and the nurse turn their attention toward the fox together.",
+      "time": "45.25\u201348.875 s",
+      "generated": true,
+      "source_dialogue_key": "fox-waiting",
+      "image": "frames/10-fox-waiting.png"
+    }
+  ]
+}

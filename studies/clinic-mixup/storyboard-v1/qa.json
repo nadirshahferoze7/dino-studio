@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "status": "direction candidates; director approval pending",
+  "frames": 10,
+  "spoken_dialogues": 8,
+  "silent_checks": 2,
+  "pdf_pages": 10,
+  "dialogue_exactly_matches_existing_spec": true,
+  "pdf_text_bounds": "passed on all pages",
+  "pdf_pages_rendered_and_inspected": "all 10 via rendered overview; page 07 also inspected at full size",
+  "visual_checks": [
+    "same character identities and room throughout",
+    "Dino band kept on left wrist",
+    "fox remains seated",
+    "listener mouths closed",
+    "wrong card Dino Ash / 21 June 2016; correct band/card Dino Alder / 12 June 2016",
+    "nurse retains corrected teal card into final fox exchange"
+  ],
+  "continuity_corrections": [
+    "frame 09 card design restored to dark teal",
+    "frame 10 missing card restored to nurse hands"
+  ],
+  "limitations": [
+    "stills communicate direction, not timing or motion quality",
+    "new stills are not canonical character masters",
+    "director review required before film production"
+  ],
+  "selected_frame_sha256": {
+    "01-dino-arrival.png": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1",
+    "02-nurse-greeting.png": "1eb426466a7322a6724d7de0ab624a5a372264c774557684dec2ebe5f616779c",
+    "03-dino-identifies.png": "78c27f7e2a182129d67dfa97b96077aa8a64943ed177faaeb64a4907a95bc075",
+    "04-nurse-card.png": "2e3e4125e374f31676f1ca43d25e09658426ff9f737a619a875de006be9c1fbe",
+    "05-quiet-comparison.png": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5",
+    "06-dino-question.png": "29034f1c98bd914646b6dc5d61293ddbd9c59e045d067153ed3eb69b1bac340c",
+    "07-nurse-rechecks.png": "4426772c1890e58788863e60c7d2e90602f1702e18d002db487ac3d4bfdfa277",
+    "08-matching-card.png": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991",
+    "09-dino-relief.png": "38eb8e462e6b6c9522a8846e421951d138377cbf684509ccf9c45bbf98ab7491",
+    "10-fox-waiting.png": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29"
+  },
+  "pdf_sha256": "adbdd733451ecb4a41faf835d80a49b220bf91b65f97530749a2518e6cefdade"
+}

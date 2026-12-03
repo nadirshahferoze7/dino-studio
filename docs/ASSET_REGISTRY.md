@@ -108,3 +108,8 @@ Recovered original clinic art/audio/timing from TestingClinicSimulationv0.1 (1ce
 ## 2026-12-03 — clinic v3/v4 conversation production
 
 Final v3/v4 source, prerecorded movies, timing/performance manifests, evidence and meaningful rejected attempts are under studies/clinic-mixup/acting-v3-conversation and acting-v4-body. Accepted closed-mouth source remains acting-v2-test/listening-source.png; canonical hero/turnaround and voice configuration are unchanged. Exact delivered exports and original input packages are inventoried in docs/clinic-handoff-manifest.json. Byte-identical files already in Git are referenced by existing path rather than copied again. See docs/ACTING_LESSONS_2026-12-03.md for approval scope and reproduction. A manifest alone is not proof of remote storage; verify the commit tree.
+
+
+## Dialogue storyboard v1
+
+Ten selected full-scene PNG candidates, two superseded prop-continuity variants, exact dialogue/action JSON, prompts, PDF and PDF builder are in studies/clinic-mixup/storyboard-v1. Hashes and visual/layout checks are recorded in qa.json. Existing approved artwork and recordings are unchanged. Director review is pending before animation.

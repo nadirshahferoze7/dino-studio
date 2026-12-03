@@ -1,7 +1,7 @@
 # Project state — updated 2026-12-03
 
 ## Current checkpoint — 3 December 2026
-Accepted clinic body baseline: `studies/clinic-mixup/acting-v4-body/`, with the accepted listening face and recorded Voice B. Read `docs/ACTING_LESSONS_2026-12-03.md` and the final dated entries before earlier history. The 55-second film still needs an acting rebuild.
+Accepted clinic body baseline: `studies/clinic-mixup/acting-v4-body/`, with the accepted listening face and recorded Voice B. Read `docs/ACTING_LESSONS_2026-12-03.md` and the final dated entries before earlier history. The 55-second film still needs an acting rebuild. Before that, the director requests review of the ten-frame dialogue storyboard in `studies/clinic-mixup/storyboard-v1/`.
 
 
 ## Locked voice — milestone complete (2026-11-28)
@@ -299,3 +299,11 @@ The connected GitHub app saved a first source/media checkpoint at 157ccfda02e3de
 Completed the director-authorized upload to production/clinic-film-v1. Remote payload commit b47e1950697c0d8409a997b1f30f9ef3260fa195: all 194 inventoried source/media/evidence/recovery files matched remote Git blob SHA and byte count. A fresh export of that fetched commit passed the manifest/reference verifier and restored all 27 original artifacts (76,282,437 bytes), each with matching SHA-256 and size. See docs/CLINIC_BACKUP_2026-12-03.md and docs/CLINIC_BACKUP_PROGRESS.json. This supersedes earlier pending/blocked transfer notes. v4 remains the accepted short-exchange body baseline; full-film acting rebuild remains next. No main merge, Pages deployment or new Actions.
 
 Final inventory closure: every shared export dependency is now explicitly inventoried, bringing the checked scope to 203 files including this backup receipt. Recovery from the fetched GitHub commit with those shared files restored all 27 original artifacts successfully.
+
+
+## 2026-12-03 — dialogue storyboard requested before film
+Director requests a sample image for each dialogue to confirm direction and basic actions. Pause the full-film rebuild. Create eight dialogue frames plus the two essential silent checks, with speaker/listener intentions and prop continuity. Preserve recorded dialogue and v4 accepted baseline; new stills are candidates pending director review.
+
+
+## 2026-12-03 — ten-frame dialogue storyboard ready for director review
+Created studies/clinic-mixup/storyboard-v1: eight exact recorded dialogue lines plus two silent checking moments, with selected full-colour PNGs, speaker/listener action notes, timing/continuity JSON, prompt provenance, a ten-page PDF and deterministic PDF assembly source. Corrected frame 09's card style and restored the missing corrected card in frame 10; initial variants are preserved. All ten PDF pages rendered/inspected and dialogue/bounds checks passed. These are direction candidates, not a new approved master or a film. The full-film rebuild is paused for storyboard review, as the director requested. Accepted v4 motion, existing artwork and voice remain unchanged.
