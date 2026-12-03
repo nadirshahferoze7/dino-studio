@@ -116,3 +116,7 @@ Ten selected full-scene PNG candidates, two superseded prop-continuity variants,
 
 ## Clinic film-v2 review source
 studies/clinic-mixup/film-v2 retains the55-second MP4,22 connected mattes, clean room plate, matching muzzle atlas/acknowledgement patch, editable renderer/timing/captions, runtime versions, QA evidence and meaningful rejected tests. Exact accepted storyboard frames and original audio/timings are reused by existing path. All four delivered outputs, including the original source ZIP, are recovered from hash-checked recipes in archives/clinic-exports/artifacts.json; archive-only text entries are in archives/clinic-film-v2-export. Director authorized this Git backup; new film creative approval remains pending. Canonical reference images/voice unchanged.
+
+
+## Corrected clinic v3 — remote backup verified
+Lip-contour skin matching, cavity-only speech, native fingertip matte repairs and all source/evidence are under studies/clinic-mixup/film-v3. Original master bytes are retained in archives/clinic-film-v3-media checked parts; a separate720p Preview MP4 is directly viewable. Exact original movie/player/SRT/source-ZIP recovery is recorded with all35 clinic deliveries. Fresh Git-only reconstruction passed at 9cf508259a602deeebf0e3cea948725ccd983cd7. Director creative approval remains pending.

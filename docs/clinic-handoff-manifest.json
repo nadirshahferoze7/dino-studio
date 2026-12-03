@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scope": "clinic source/media/evidence through corrected v3, verified master media parts, direct preview, and exact35-delivery recovery; remote completion pending",
+  "scope": "verified clinic v3 source/evidence, exact master parts and preview, all35 delivered artifacts and final backup receipt metadata",
   "files": [
     {
       "path": ".nojekyll",
@@ -16,27 +16,27 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 55149,
-      "sha256": "f9393e1a3ab9289ba065ab685d295be86b0f0f5b2b9f87332d7df7a58f424ae7",
-      "git_blob_sha1": "4f2ca330b3634459c52a3be18ca063fc06bcfa6a"
+      "size_bytes": 55480,
+      "sha256": "e7abc3eb4c975a9b0bab8501bfae772ca78f43e34c51718d4b0e8357fe25f263",
+      "git_blob_sha1": "97b4691c9c7cf19aa06e33be35919e8e08671e77"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 75515,
-      "sha256": "d05e924a7d858248a2c5b67e69a420358803024d5c1cf03603b0f9ac0c0f96fc",
-      "git_blob_sha1": "c693b41402d4f23e0cf7e947a89c011fa583b117"
+      "size_bytes": 76292,
+      "sha256": "b01dfb26b4e8089b83337ba7d48ceb154e4b400c14abccaa48a7ee0b4f34c5a4",
+      "git_blob_sha1": "88049bfa7bb68c2441cb902af14cc93a56cd8b29"
     },
     {
       "path": "README.md",
-      "size_bytes": 11438,
-      "sha256": "36f097a5abdfd65f1a43f432569ccf924e57d09a2be3c559fcd193b0bb2acfb5",
-      "git_blob_sha1": "a95cdfe2712abf77a622ffd1a4f4cfcae06b0da3"
+      "size_bytes": 11992,
+      "sha256": "a27b02fb8eac4f9f096b6fb3fa49208cba91532fb70138b08d0424c4edb18dee",
+      "git_blob_sha1": "07a560ab760d6db3a0f20ac15b69234be4d261ab"
     },
     {
       "path": "START_HERE.md",
-      "size_bytes": 6515,
-      "sha256": "b39a6e1c8558392c11aba3aea4060cff8c2a0981de4c2f79cd6d32a4231a19dd",
-      "git_blob_sha1": "6023e9c027ff47e97aa3f5831a7092e5663c9cd1"
+      "size_bytes": 6962,
+      "sha256": "3f45b851c7a898f365368bb40e36655a76270ed9ea4b22f09aec33fbe6d7d804",
+      "git_blob_sha1": "452588053f50223a67e09428d848f1315d5a132b"
     },
     {
       "path": "archives/clinic-exports/README.md",
@@ -352,9 +352,9 @@
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
-      "size_bytes": 16381,
-      "sha256": "77169ac270b2cd6e243ffb313522288bd0b1889a1c9f36e6183155d1eb4b91ed",
-      "git_blob_sha1": "7de26258b46fa4c61098aa8b8f4f8e4348fc9b01"
+      "size_bytes": 16927,
+      "sha256": "67c2a76eca092aa04125edf7875f121e57953873ed6f5ab4eeaa3abecf519564",
+      "git_blob_sha1": "230bc488d6f57c5bf81d335a3c1089541cba03e8"
     },
     {
       "path": "docs/CHARACTER_BIBLE.md",
@@ -388,9 +388,15 @@
     },
     {
       "path": "docs/CLINIC_FILM_V3_BACKUP.md",
-      "size_bytes": 1475,
-      "sha256": "834efc983c9567b0cf442b351f51bd66c56f98baf6b126551014a6b4bed5f7b1",
-      "git_blob_sha1": "a255803d7d3758d4384764945aab9877181c4c56"
+      "size_bytes": 1865,
+      "sha256": "e8101afb880e7175dfa52e7495f4ad98da3ec508ebb0720f67101e1764e0aae3",
+      "git_blob_sha1": "6567dde9b8689a3e9077542917fa4d756cf1b4bc"
+    },
+    {
+      "path": "docs/CLINIC_FILM_V3_REMOTE_VERIFICATION.json",
+      "size_bytes": 1047,
+      "sha256": "d4c9ebe665e451bcd881e336bc6ea383e9dde1a23907ae162231ae21d60dfe97",
+      "git_blob_sha1": "baa52e9878c471e0c49a8edf61cba70c0ef24adf"
     },
     {
       "path": "docs/VOICE_BIBLE.md",

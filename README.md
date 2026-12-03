@@ -91,3 +91,8 @@ Accepted: [v4 connected body movement](studies/clinic-mixup/acting-v4-body/), ac
 ## Latest clinic review — 2026-12-03
 
 [Film-v2](studies/clinic-mixup/film-v2/) is the completed55-second storyboard-directed review, with original voice/captions and connected body acting. [Backup receipt](docs/CLINIC_FILM_V2_BACKUP.md) records actual Git verification; film creative approval remains pending. All31 original deliveries are restored exactly with tools/restore_clinic_exports.py.
+
+
+## Latest clinic scene — corrected v3
+
+[Watch the smaller GitHub preview](studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4) · [Source and correction notes](studies/clinic-mixup/film-v3/) · [Verified backup receipt](docs/CLINIC_FILM_V3_BACKUP.md). The original full-quality master, player and source ZIP are restored byte-exactly with `python3 tools/restore_clinic_exports.py --output recovered`. Master data is retained in verified parts; all35 deliveries passed fresh Git-only recovery. Final scene creative approval remains pending.

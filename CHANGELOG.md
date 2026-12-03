@@ -310,3 +310,5 @@ Clinic film-v2 backup verified complete at 6b1176a56d05474a5fa8dbf1f65b9d9135e6f
 - Preserved v2 and the rejected contour-deforming closure. Face/hand regression checks and enlarged comparisons added; full render/verification pending.
 
 Clinic v3 final correction: narrow lip-contour colour matching, cavity-only speech and complete original finger/nail mattes. Final55-second encode/voice checks pass; portable-source restoration reproduces exact sample RGB. All35 deliveries have byte-exact recovery recipes. New scene awaits director approval.
+
+2026-12-04: Clinic v3 backup verified complete at 9cf508259a602deeebf0e3cea948725ccd983cd7.103 changed paths/443 scoped paths match remote Git; a fresh fetched-commit export restores all35 exact deliveries. Original master preserved in15 checked parts; separate720p preview available. New scene creative approval remains pending.

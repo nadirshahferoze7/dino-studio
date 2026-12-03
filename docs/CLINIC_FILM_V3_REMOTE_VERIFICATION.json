@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-04",
+  "status": "backup verified complete",
+  "repository": "https://github.com/nadirshahferoze7/dino-studio",
+  "branch": "production/clinic-film-v2",
+  "payload_commit": "9cf508259a602deeebf0e3cea948725ccd983cd7",
+  "changed_paths_verified": 103,
+  "handoff_paths_verified": 443,
+  "verification": "Remote Git SHA-1 and sizes match; fresh fetched-commit export passes SHA-256 manifest and unchanged canonical-reference checks",
+  "exact_deliveries_restored": 35,
+  "master_parts": 15,
+  "master_sha256": "3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764",
+  "source_zip_sha256": "5ee6c2f493bd5ff8ecf4de6d3233a109715082a751951f5e1f81b381527572f4",
+  "preview": "studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4",
+  "preview_description": "Separate1280x720 viewing copy; original master retained byte-exactly in verified parts",
+  "creative_approval": "pending director review",
+  "normal_speed_playback": "not performed in production host",
+  "main_merge": false,
+  "pages_publication": false
+}
