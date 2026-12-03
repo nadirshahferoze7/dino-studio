@@ -1,8 +1,17 @@
 {
   "date": "2026-12-03",
+  "repository": "nadirshahferoze7/dino-studio",
   "branch": "production/clinic-film-v1",
-  "status": "assembled final payload; remote verification pending",
+  "status": "complete",
+  "verified_payload_commit": "b47e1950697c0d8409a997b1f30f9ef3260fa195",
+  "remote_payload_files_verified": 194,
+  "remote_hash_or_size_mismatches": 0,
+  "fresh_git_export_verification": "passed",
+  "restored_artifacts": 27,
+  "restored_original_bytes": 76282437,
+  "restored_sha256_and_size_checks": "all passed",
+  "approved_visual_references": "unchanged hashes verified",
   "remaining_payloads": [],
-  "export_artifacts": 27,
-  "original_export_bytes": 76282437
+  "final_inventory_files": 203,
+  "shared_export_dependency_check": "all included in inventory and recovered from fetched Git commit"
 }

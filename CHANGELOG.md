@@ -280,3 +280,9 @@ Director accepted v4 body motion (“ok good work”), keeping the accepted list
 
 ## 2026-12-03 — clinic sources, lessons and exact export recovery
 The connected GitHub app saved a first source/media checkpoint at 157ccfda02e3dec94bde8cc4e3a26da48e0e5f5e on production/clinic-film-v1 after terminal Git lacked write credentials. Added documented, deduplicated recovery for all 27 available delivered/input artifacts (76,282,437 bytes); all restored files match their original SHA-256 and byte count. Added tools/restore_clinic_exports.py, tools/verify_clinic_handoff.py, archives/clinic-exports and docs/clinic-handoff-manifest.json. Final evidence/data transfer and remote-tree verification must complete before calling this backup complete. No default-branch merge, Pages publication or new Actions workflow.
+
+
+## 2026-12-03 — Git backup and independent recovery verified
+Completed the director-authorized upload to production/clinic-film-v1. Remote payload commit b47e1950697c0d8409a997b1f30f9ef3260fa195: all 194 inventoried source/media/evidence/recovery files matched remote Git blob SHA and byte count. A fresh export of that fetched commit passed the manifest/reference verifier and restored all 27 original artifacts (76,282,437 bytes), each with matching SHA-256 and size. See docs/CLINIC_BACKUP_2026-12-03.md and docs/CLINIC_BACKUP_PROGRESS.json. This supersedes earlier pending/blocked transfer notes. v4 remains the accepted short-exchange body baseline; full-film acting rebuild remains next. No main merge, Pages deployment or new Actions.
+
+Final inventory closure: every shared export dependency is now explicitly inventoried, bringing the checked scope to 203 files including this backup receipt. Recovery from the fetched GitHub commit with those shared files restored all 27 original artifacts successfully.

@@ -1,7 +1,13 @@
 {
   "date": "2026-12-03",
-  "scope": "clinic source/media/evidence, learned production direction and exact export recovery",
+  "scope": "clinic source/media/evidence, learned direction, exact export recovery and every shared export dependency",
   "files": [
+    {
+      "path": ".nojekyll",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
     {
       "path": "AGENTS.md",
       "size_bytes": 5414,
@@ -10,15 +16,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 50841,
-      "sha256": "2cd038fb6794138f852d788b411dbe295b736cc6dee6c9c8eecac03ef66109f3",
-      "git_blob_sha1": "88bf8802248c254ad6924f6b0065ce784938b6e7"
+      "size_bytes": 51859,
+      "sha256": "df39e12d82e85102ce91eb4b48b0faa237c136e82b77968ad1d91f8f5efccf4f",
+      "git_blob_sha1": "ed02755693469c61e9a51d719b162f2a737ac56c"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 67498,
-      "sha256": "0b91d5027492a43844c3e9ad221fed21c49ff129af0d2d432102bfe147f5a37c",
-      "git_blob_sha1": "8caf8e38649824f106be939282ce39d3ed5b0e75"
+      "size_bytes": 68516,
+      "sha256": "9ab05c95e47b5ec1f883db57a53c137606d80635e0a2caf19469a61495802180",
+      "git_blob_sha1": "b8e889132b9fcd7fd8e718b79d7dfba9397beaf0"
     },
     {
       "path": "README.md",
@@ -141,6 +147,30 @@
       "git_blob_sha1": "fb9953cc502599fa64f4a543e2d7fea4e8a9f6e8"
     },
     {
+      "path": "characters/DINO-001/approved/hero.png",
+      "size_bytes": 2265452,
+      "sha256": "82920f602cbd72bf83887c1b4b2140b880f800df05c8caa8df651f96de175a1a",
+      "git_blob_sha1": "1c164540f4be1663f60e905460e76e9ba359f100"
+    },
+    {
+      "path": "characters/DINO-001/approved/turnaround.png",
+      "size_bytes": 1527126,
+      "sha256": "009085f36955d6c52e7dffaad714ce01c7a9d87265d38a53803cfd5014ab3a12",
+      "git_blob_sha1": "426df2d5a1e9f88c810ce1e526f22fe0ad3c7631"
+    },
+    {
+      "path": "characters/DINO-001/identity.json",
+      "size_bytes": 2900,
+      "sha256": "a8ecdbbe1036c7b1b1df17724ddf9574254e50808c478c6fe4ee6fb0b85f3e00",
+      "git_blob_sha1": "46c2970399b15b04b809f8ebde2d7c594d6b7100"
+    },
+    {
+      "path": "characters/DINO-001/voice.json",
+      "size_bytes": 1459,
+      "sha256": "29067f26a6a1e99aa51223afaec75a185e5ea1a547cdf32f5798fa669e4673b5",
+      "git_blob_sha1": "24abd328c018b40cb0d45ec853163ad1fefb8cad"
+    },
+    {
       "path": "docs/ACTING_LESSONS_2026-12-03.md",
       "size_bytes": 8347,
       "sha256": "ce1b232955b44f131ff743cecd67f00d84a7934329a140e3cea41269b1567734",
@@ -151,6 +181,30 @@
       "size_bytes": 15321,
       "sha256": "05fa12102801c4a890080679665c106d2341aa2d0228ec4c66fb3e95cfebbb9c",
       "git_blob_sha1": "0c9d7640f525f8015f30173512b4b834cac357ca"
+    },
+    {
+      "path": "docs/CHARACTER_BIBLE.md",
+      "size_bytes": 1583,
+      "sha256": "3d4ac3277a6d886f703419d1395f82666550e37c9bda7d28f23748b273704305",
+      "git_blob_sha1": "24c979a7283586138301873f76419a018c0df891"
+    },
+    {
+      "path": "docs/CLINIC_BACKUP_2026-12-03.md",
+      "size_bytes": 2251,
+      "sha256": "5eae2317ff595aaa0f1bdc99f53432ec92a79b25e99c7f995780fc7cff87bb54",
+      "git_blob_sha1": "bc4f2bf2302b569b4a8e6fd95fdcad6f37a94098"
+    },
+    {
+      "path": "docs/VOICE_BIBLE.md",
+      "size_bytes": 7316,
+      "sha256": "3edc5d72c08ddd3d805ecfdc93a914b7a793ebf4a1de5a4c8992747a5e86500f",
+      "git_blob_sha1": "30dfa57e73f2a6f67bfc66d8b2742588f2822390"
+    },
+    {
+      "path": "docs/VOICE_PIPELINE.md",
+      "size_bytes": 2363,
+      "sha256": "4097eaf8928b0bd5f8ee355f1e4aa97350339aadbae71b78b76ad86ccdcbc580",
+      "git_blob_sha1": "1c417ac7a1e39439be07d7b29db3061c70520de9"
     },
     {
       "path": "studies/clinic-mixup/README.md",
