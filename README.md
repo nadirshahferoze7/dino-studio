@@ -86,3 +86,8 @@ Owner explicitly requires continuation even if OpenAI ceases operating. See STAR
 ## Current clinic acting baseline — 3 December 2026
 
 Accepted: [v4 connected body movement](studies/clinic-mixup/acting-v4-body/), accepted listening face and existing recorded Voice B. [Acting lessons and restart instructions](docs/ACTING_LESSONS_2026-12-03.md). The earlier 55-second clinic film still needs rebuilding; older dated statuses are historical.
+
+
+## Latest clinic review — 2026-12-03
+
+[Film-v2](studies/clinic-mixup/film-v2/) is the completed55-second storyboard-directed review, with original voice/captions and connected body acting. [Backup receipt](docs/CLINIC_FILM_V2_BACKUP.md) records actual Git verification; film creative approval remains pending. All31 original deliveries are restored exactly with tools/restore_clinic_exports.py.

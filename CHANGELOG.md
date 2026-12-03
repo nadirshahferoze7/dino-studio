@@ -299,3 +299,5 @@ Created studies/clinic-mixup/storyboard-v1: eight exact recorded dialogue lines 
 - Completed the storyboard-directed55-second limited 2.5D review: original voices/captions, connected weight/breathing/head/arm response, stable quiet identity checks, softer source-pixel mouths and nurse acknowledgement close-up.
 - Preserved rejected seam/painted-lid studies, generated production layers/patches, runtime/source and verification evidence. Final artistic approval remains pending.
 - User explicitly confirmed backup to nadirshahferoze7/dino-studio. Recovered the delivered source after scratch maintenance, verified146 original files, added byte-exact recovery for four new deliveries, and tested all31 export restorations. Remote asset transfer/verification pending at this checkpoint.
+
+Clinic film-v2 backup transfer:90 binary blobs SHA-verified; exact four-delivery reconstruction reuses stored artwork/movie bytes. Frozen shared documentation protects original ZIP recovery. Final tree and fresh Git-only verification follow.

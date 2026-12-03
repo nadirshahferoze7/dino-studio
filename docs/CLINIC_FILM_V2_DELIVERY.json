@@ -1,0 +1,30 @@
+{
+  "status": "director review; final creative approval pending",
+  "files": [
+    {
+      "name": "Dino_Clinic_Scene_v2.mp4",
+      "size_bytes": 7653170,
+      "sha256": "3c9edc2880a0dbb89e10fd67a5e96c5dc771686faaf763bd21c463d1f79f8c03"
+    },
+    {
+      "name": "Dino_Clinic_Scene_v2.srt",
+      "size_bytes": 887,
+      "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49"
+    },
+    {
+      "name": "Dino_Clinic_Scene_v2.html",
+      "size_bytes": 10206185,
+      "sha256": "01dc606ad644f99afc6fd9d8fb3bde99dcea6d28af95f136fe173a98b2a5ab02"
+    },
+    {
+      "name": "Dino_Clinic_Scene_v2_Source.zip",
+      "size_bytes": 71296494,
+      "sha256": "2976cc8163b9e0647efeabe7b66ee6bc0060eaa95c5580254fb928663286c3a1"
+    }
+  ],
+  "exact_recovery": "python3 tools/restore_clinic_exports.py --output recovered",
+  "recovery_runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "zlib": "1.3.2"
+  }
+}
