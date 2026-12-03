@@ -1,0 +1,85 @@
+{
+  "outputs": {
+    "studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3.mp4": {
+      "size_bytes": 7653785,
+      "sha256": "3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764",
+      "parts": [
+        {
+          "path": "archives/clinic-film-v3-media/master-001.part",
+          "size_bytes": 524288,
+          "sha256": "1f24dc4821d6b764e225f80f0fdd704e8f278a69810d88fc11dc55a6d7bec01f"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-002.part",
+          "size_bytes": 524288,
+          "sha256": "9428e05cbe53c5bd263d20e157ded2095422a32b4ecef198ec3a19abdb93d57d"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-003.part",
+          "size_bytes": 524288,
+          "sha256": "502cc79037606ed60d493986b20d77b08f5125f70a552e702357350823889269"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-004.part",
+          "size_bytes": 524288,
+          "sha256": "a4a1a99d4c9f8705944c7d6e006b2db25710735aa85068bbbda02c87d94920dd"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-005.part",
+          "size_bytes": 524288,
+          "sha256": "dc423159e6596f9f026e5764e26cb09eb390610bbbce7e6cbe3a6416d05144e1"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-006.part",
+          "size_bytes": 524288,
+          "sha256": "97b117f79ab636f86c996aa502c2cc705de9bcb48a702dd0c7cc2186cd84abd8"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-007.part",
+          "size_bytes": 524288,
+          "sha256": "8b98fbaa39add54ec3d857b97d57bffc11ec6cbc6c66fe3e4e67b908fa9f935e"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-008.part",
+          "size_bytes": 524288,
+          "sha256": "f06e073ffc3caa5ac909a7f7266e988e3dd84a854cb78ab8199e942898d3fdcb"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-009.part",
+          "size_bytes": 524288,
+          "sha256": "9ec9f244156b07d788f43f7dd0f0437d1aba5e7d776d29334492fbc0752b07cb"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-010.part",
+          "size_bytes": 524288,
+          "sha256": "6bc15a84b1cbc76d689c17a205d2bfe1d2172b4e4d8f65ffe7da65e067459ed7"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-011.part",
+          "size_bytes": 524288,
+          "sha256": "cf4bba0cc9028162fa41803ba6c1bcd6c813d16d7c8ef9e254081eee34c1d9fb"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-012.part",
+          "size_bytes": 524288,
+          "sha256": "d82a66e2104c598133da98fe347cd7dcc050bb970c180c6eeae6b32e3eaf1b78"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-013.part",
+          "size_bytes": 524288,
+          "sha256": "3b9cf8b0f7838cc5767baa07ec226b8a91f6cc8cefda893eb84ea61341f21139"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-014.part",
+          "size_bytes": 524288,
+          "sha256": "f74a7cc6f9fa692f104e9d9048ef37a5314bcb50b0053bd1d82fb188977926a4"
+        },
+        {
+          "path": "archives/clinic-film-v3-media/master-015.part",
+          "size_bytes": 313753,
+          "sha256": "06cd2e6b1b7bf2dea90939e7d4c13db05127a920fc90f5bad09ac5544a887498"
+        }
+      ]
+    }
+  }
+}

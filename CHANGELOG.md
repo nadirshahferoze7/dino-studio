@@ -308,3 +308,5 @@ Clinic film-v2 backup verified complete at 6b1176a56d05474a5fa8dbf1f65b9d9135e6f
 - Skin-matched rounded gradient solve before animation; only native mouth-cavity pixels vary during speech. Nose, silhouette and surrounding exterior remain native.
 - Full-resolution fingertip matte repairs for Dino poses01,03,09; original RGB and complete tips retained.
 - Preserved v2 and the rejected contour-deforming closure. Face/hand regression checks and enlarged comparisons added; full render/verification pending.
+
+Clinic v3 final correction: narrow lip-contour colour matching, cavity-only speech and complete original finger/nail mattes. Final55-second encode/voice checks pass; portable-source restoration reproduces exact sample RGB. All35 deliveries have byte-exact recovery recipes. New scene awaits director approval.

@@ -1,0 +1,13 @@
+{
+  "status": "smaller GitHub viewing copy; master retained losslessly in media parts",
+  "size_bytes": 2669873,
+  "sha256": "2e814572816ed9f144d059edbd8785ccb964f09c229a342d1e98f11bcbfb5da5",
+  "duration": 55.0,
+  "frames": 1320,
+  "size": [
+    1280,
+    720
+  ],
+  "full_decode": "passed",
+  "aac_identical_to_master": true
+}

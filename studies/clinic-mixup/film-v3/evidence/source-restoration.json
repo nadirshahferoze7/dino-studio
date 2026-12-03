@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "source_zip_sha256": "5ee6c2f493bd5ff8ecf4de6d3233a109715082a751951f5e1f81b381527572f4",
+  "crc": "passed",
+  "reproduced_rgb_frames": {
+    "13.8": "a1eb8ae19bacc14651f6db093a681b7fafd8a718b44690d4194136846bdced66",
+    "33.3": "362d382f6c988b7dd232818657f9929592def8d767f0d82b4dbbae22e221e046"
+  }
+}

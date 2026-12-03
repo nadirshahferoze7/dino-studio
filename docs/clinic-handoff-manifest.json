@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scope": "verified clinic source/media/evidence, accepted storyboard direction, film-v2 review and exact31-delivery recovery, plus final backup receipt metadata",
+  "scope": "clinic source/media/evidence through corrected v3, verified master media parts, direct preview, and exact35-delivery recovery; remote completion pending",
   "files": [
     {
       "path": ".nojekyll",
@@ -10,21 +10,21 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 6579,
-      "sha256": "55311e74e4778950c778f4704cfefeba9f4680b9d262fcd12bd4129dd2340fc0",
-      "git_blob_sha1": "d97412e5023e292c0dbb049923cb75d7b99df49b"
+      "size_bytes": 7184,
+      "sha256": "ae64b2bd0ee156301c44016f9c5ad4b41ba94e38912fb6abfdc0eea13141fac5",
+      "git_blob_sha1": "59d843b9b180806234bc5019e127488e56f4f34a"
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 54346,
-      "sha256": "8e3e48204318f790ec125d9b9479fd86ebbdf04d1dc862111b00c3a0f2cc956b",
-      "git_blob_sha1": "0e1fa1bc0f194c16283bbbeea2c407ffa0724321"
+      "size_bytes": 55149,
+      "sha256": "f9393e1a3ab9289ba065ab685d295be86b0f0f5b2b9f87332d7df7a58f424ae7",
+      "git_blob_sha1": "4f2ca330b3634459c52a3be18ca063fc06bcfa6a"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 72718,
-      "sha256": "dfa62a6b9fdb3e3a9d62bcb03d6a5b22b05aa680c9e3900d9a6ee75d99d15177",
-      "git_blob_sha1": "ac43bdda36ead309b142b4e62b0dd49ab44d3571"
+      "size_bytes": 75515,
+      "sha256": "d05e924a7d858248a2c5b67e69a420358803024d5c1cf03603b0f9ac0c0f96fc",
+      "git_blob_sha1": "c693b41402d4f23e0cf7e947a89c011fa583b117"
     },
     {
       "path": "README.md",
@@ -34,9 +34,9 @@
     },
     {
       "path": "START_HERE.md",
-      "size_bytes": 6131,
-      "sha256": "68cd69c0e00c288777e47a2bc86fef197dd3af78b6f8e865019facf29a56c332",
-      "git_blob_sha1": "d84fe8e6c9d4483057b5108e3fcdd0fa37d301e7"
+      "size_bytes": 6515,
+      "sha256": "b39a6e1c8558392c11aba3aea4060cff8c2a0981de4c2f79cd6d32a4231a19dd",
+      "git_blob_sha1": "6023e9c027ff47e97aa3f5831a7092e5663c9cd1"
     },
     {
       "path": "archives/clinic-exports/README.md",
@@ -46,9 +46,9 @@
     },
     {
       "path": "archives/clinic-exports/artifacts.json",
-      "size_bytes": 244206,
-      "sha256": "dbe18539d0718d64df512fd3991e0c5ae1bbd632d1c0341263fa2422d4bcf854",
-      "git_blob_sha1": "c55fdc6ce248c38a8bd9b812b1446f2bfa1d48d5"
+      "size_bytes": 302185,
+      "sha256": "7c8dfff5433f377911a1a32419b82930b1c5deff4ec38fabae4db15e373d39f7",
+      "git_blob_sha1": "e8754c2ad6f2feb81deb537a7e7e0d0e22b9df2f"
     },
     {
       "path": "archives/clinic-exports/data/1c40590744c6a72d94f79987848e56c34dfab0aa8a8bd40acdfdfcf867659eb9.md",
@@ -183,6 +183,144 @@
       "git_blob_sha1": "30dfa57e73f2a6f67bfc66d8b2742588f2822390"
     },
     {
+      "path": "archives/clinic-film-v3-export/README.md",
+      "size_bytes": 335,
+      "sha256": "1c14123099a606d75a95a0bb93ccb07fea1317941b0d0e679ab0ca1ce6116dad",
+      "git_blob_sha1": "ba1d97272b68fe77d022eef3fed99b1b043cbdd9"
+    },
+    {
+      "path": "archives/clinic-film-v3-export/archive-SOURCE_INVENTORY.json",
+      "size_bytes": 23644,
+      "sha256": "4dabdc35ade90751ff13ff800776d00446db50d9054c1fa046843e505dc73eb2",
+      "git_blob_sha1": "20e229114c1449087fe5b469ef47e4aecec36e70"
+    },
+    {
+      "path": "archives/clinic-film-v3-export/archive-START_HERE.txt",
+      "size_bytes": 393,
+      "sha256": "4ea2fde25be75f9b3080a1e425b76e5f8f2c3faa0d3830b986293c24c98c48ab",
+      "git_blob_sha1": "bf48c5e0931633fedf783a6c9863a86a6d0d3164"
+    },
+    {
+      "path": "archives/clinic-film-v3-export/frozen-text/README.md",
+      "size_bytes": 2672,
+      "sha256": "7fdb98d4f308dcac708f7eb3a0edf93520fc45fcf071fc6e1511f6751d6e2153",
+      "git_blob_sha1": "e980e68494e01df946669eebcca008006001227c"
+    },
+    {
+      "path": "archives/clinic-film-v3-export/frozen-text/gitignore.txt",
+      "size_bytes": 30,
+      "sha256": "61a67bca6155cd886d9d3d2dac182dcc95804160f2eadd870b2ee6716a0d4beb",
+      "git_blob_sha1": "ff99185090dceebcf43a3bd5f8a9628e46017203"
+    },
+    {
+      "path": "archives/clinic-film-v3-export/frozen-text/review.html",
+      "size_bytes": 730,
+      "sha256": "1331a3a7ac9280f30bc19192bb633394b25475e457615aafe4dd00e2e63e4da6",
+      "git_blob_sha1": "9fb71c38984acb9fe161021b341088d5bb8afcd4"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/README.md",
+      "size_bytes": 475,
+      "sha256": "9b6d54637c248ac836fc3c2f768d4d115c89c4211a86c412adf8402668df7076",
+      "git_blob_sha1": "05aa2dc14eba87e69457e6c1e3f277ab23dbad73"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/manifest.json",
+      "size_bytes": 3334,
+      "sha256": "e7c9829d0ce60b02883fa54582e77a9da81bdfce1c86d16fba5f8f366dfcdecf",
+      "git_blob_sha1": "b68d093f997d797e3953fd524cba0f7307d0b887"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-001.part",
+      "size_bytes": 524288,
+      "sha256": "1f24dc4821d6b764e225f80f0fdd704e8f278a69810d88fc11dc55a6d7bec01f",
+      "git_blob_sha1": "80be3fd9b6dab49eb941dd1cf488c7c1cf03e14f"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-002.part",
+      "size_bytes": 524288,
+      "sha256": "9428e05cbe53c5bd263d20e157ded2095422a32b4ecef198ec3a19abdb93d57d",
+      "git_blob_sha1": "20dce3279873db595bb7ec8dca7e027eb6f07698"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-003.part",
+      "size_bytes": 524288,
+      "sha256": "502cc79037606ed60d493986b20d77b08f5125f70a552e702357350823889269",
+      "git_blob_sha1": "9a4d5fed14b5f3a1e52cac85399e1029fbce168c"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-004.part",
+      "size_bytes": 524288,
+      "sha256": "a4a1a99d4c9f8705944c7d6e006b2db25710735aa85068bbbda02c87d94920dd",
+      "git_blob_sha1": "a6f995e15b82716cecf233811a547f47c62b7648"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-005.part",
+      "size_bytes": 524288,
+      "sha256": "dc423159e6596f9f026e5764e26cb09eb390610bbbce7e6cbe3a6416d05144e1",
+      "git_blob_sha1": "039784e3f96d3d3acbdc4b044b3994bfd7db22c7"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-006.part",
+      "size_bytes": 524288,
+      "sha256": "97b117f79ab636f86c996aa502c2cc705de9bcb48a702dd0c7cc2186cd84abd8",
+      "git_blob_sha1": "63b4709cbb31af07aa4da0464f56a97dd0b97675"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-007.part",
+      "size_bytes": 524288,
+      "sha256": "8b98fbaa39add54ec3d857b97d57bffc11ec6cbc6c66fe3e4e67b908fa9f935e",
+      "git_blob_sha1": "41ef3abc0c9186dd16884d0c16d4916f894a0609"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-008.part",
+      "size_bytes": 524288,
+      "sha256": "f06e073ffc3caa5ac909a7f7266e988e3dd84a854cb78ab8199e942898d3fdcb",
+      "git_blob_sha1": "a1c50bc54fd48b1dbd91643475d521ca13efd11f"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-009.part",
+      "size_bytes": 524288,
+      "sha256": "9ec9f244156b07d788f43f7dd0f0437d1aba5e7d776d29334492fbc0752b07cb",
+      "git_blob_sha1": "e4a984da46a59f7c762217724ca268e8032ffc07"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-010.part",
+      "size_bytes": 524288,
+      "sha256": "6bc15a84b1cbc76d689c17a205d2bfe1d2172b4e4d8f65ffe7da65e067459ed7",
+      "git_blob_sha1": "e8229d02647e5821c1c57830241a98697f5aa709"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-011.part",
+      "size_bytes": 524288,
+      "sha256": "cf4bba0cc9028162fa41803ba6c1bcd6c813d16d7c8ef9e254081eee34c1d9fb",
+      "git_blob_sha1": "2f3936f6a800ed44876b6217b3d0f715ee40301e"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-012.part",
+      "size_bytes": 524288,
+      "sha256": "d82a66e2104c598133da98fe347cd7dcc050bb970c180c6eeae6b32e3eaf1b78",
+      "git_blob_sha1": "ce911d233fedd47069a6f749644fab1110162b12"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-013.part",
+      "size_bytes": 524288,
+      "sha256": "3b9cf8b0f7838cc5767baa07ec226b8a91f6cc8cefda893eb84ea61341f21139",
+      "git_blob_sha1": "2f14700ed8fd281874e316145f663c43d4ec42a3"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-014.part",
+      "size_bytes": 524288,
+      "sha256": "f74a7cc6f9fa692f104e9d9048ef37a5314bcb50b0053bd1d82fb188977926a4",
+      "git_blob_sha1": "a545c92b150636c0d46fce9c628f64242fcd7f70"
+    },
+    {
+      "path": "archives/clinic-film-v3-media/master-015.part",
+      "size_bytes": 313753,
+      "sha256": "06cd2e6b1b7bf2dea90939e7d4c13db05127a920fc90f5bad09ac5544a887498",
+      "git_blob_sha1": "e24a245029d51c76b43c9b4ea977e29bea4d8d01"
+    },
+    {
       "path": "characters/DINO-001/approved/hero.png",
       "size_bytes": 2265452,
       "sha256": "82920f602cbd72bf83887c1b4b2140b880f800df05c8caa8df651f96de175a1a",
@@ -208,9 +346,9 @@
     },
     {
       "path": "docs/ACTING_LESSONS_2026-12-03.md",
-      "size_bytes": 11639,
-      "sha256": "84d9a830e19286815811eeacdc15f1bc7a69700243f53b7224132e367e199f89",
-      "git_blob_sha1": "ea8b509fd7d6a6a7445b0e2c0a84a1f2c4545539"
+      "size_bytes": 13193,
+      "sha256": "cd9b3508d9e52f8284c125ad51cac3e8c2b40e51e545805d8f634252d15e4749",
+      "git_blob_sha1": "0d65b91091fb6c0947e44c764e7735a696a4a477"
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
@@ -247,6 +385,12 @@
       "size_bytes": 706,
       "sha256": "f3307af23334d785c629cc683a0ac5340d65a3723fa1a940d3882cbca95fa2ff",
       "git_blob_sha1": "0463a0fa20254234bc2b2251a10a14f7a94c2443"
+    },
+    {
+      "path": "docs/CLINIC_FILM_V3_BACKUP.md",
+      "size_bytes": 1475,
+      "sha256": "834efc983c9567b0cf442b351f51bd66c56f98baf6b126551014a6b4bed5f7b1",
+      "git_blob_sha1": "a255803d7d3758d4384764945aab9877181c4c56"
     },
     {
       "path": "docs/VOICE_BIBLE.md",
@@ -1851,6 +1995,432 @@
       "git_blob_sha1": "9f77e9f1e233b8d49cfdef1ae73dbece2759fcf7"
     },
     {
+      "path": "studies/clinic-mixup/film-v3/.gitignore",
+      "size_bytes": 129,
+      "sha256": "b7f323594122f36479f9c881432ef88606f64e21eea65f8f7e4efba1e426eb0b",
+      "git_blob_sha1": "6e948cc4331efa1391cd2475bbf69ca587d666e9"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3.srt",
+      "size_bytes": 887,
+      "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49",
+      "git_blob_sha1": "6826d32a76681811977c797fe02c60839623ecd1"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4",
+      "size_bytes": 2669873,
+      "sha256": "2e814572816ed9f144d059edbd8785ccb964f09c229a342d1e98f11bcbfb5da5",
+      "git_blob_sha1": "bd31d41cad833100e3e8199ccded7ce40c9493de"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/QA.md",
+      "size_bytes": 1594,
+      "sha256": "4554773fffa9dadf75f459e9898ced2bfdf146229b183ccd1094db7121a6e11d",
+      "git_blob_sha1": "9afe773a4f1b85e3a21c1fefbf1dec9fd6c1740e"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/README.md",
+      "size_bytes": 3160,
+      "sha256": "c216bcd916cf135da9064fda9398ed715c77996584ded9a15a1498c0a107c1c9",
+      "git_blob_sha1": "63ec7ab835f5339671d25a69d7b4a781ee86b9cc"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/assets/layers.json",
+      "size_bytes": 5361,
+      "sha256": "f442569aba1b56a19bf214445ac0c7775e7ac2e6b2e4cce153e24e6479bbf9a8",
+      "git_blob_sha1": "dc5fbbd8552cd3d6f8ae810d22d12d9055dcd882"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/assets/layers/01-dino.png",
+      "size_bytes": 589653,
+      "sha256": "7cece946f65510c2b45cdf270f7be165c4fc7cea08784e2b0480e29463731ec7",
+      "git_blob_sha1": "67d4f289284bc68d0650374cf857706bc0923232"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/assets/layers/03-dino.png",
+      "size_bytes": 620113,
+      "sha256": "5b1637aa2d1b04c26730458ae5adf78978f34141b66a8f3915902aea2dbd0a4f",
+      "git_blob_sha1": "e579ebe60849d778a5fcb8473d08b24dcbb9ac20"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/assets/layers/09-dino.png",
+      "size_bytes": 639924,
+      "sha256": "0aaf0d28805965706f00a38ffd52530592b79b07eda5c8469c6394f4e444772c",
+      "git_blob_sha1": "a766febcb7ba5ecb25869627ec523592f8abeaaf"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/build.py",
+      "size_bytes": 13936,
+      "sha256": "8983aa8c864d82547ad3c4ee8093c85fd98e3a76eb71071e253954a34d04f4f6",
+      "git_blob_sha1": "42a3f47367f12b40434c203248aabb16239a48b3"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/dialogue.wav",
+      "size_bytes": 2640044,
+      "sha256": "f9421d3e11824142b918e381ceea56efb166094b353e48ce7a6dc6ef62e094a8",
+      "git_blob_sha1": "f69f5dbe8cfabda1b8d3f3b87b09cd5bf5d3ea72"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/before-after-faces.jpg",
+      "size_bytes": 360807,
+      "sha256": "5de04e8be8788ec8cdc1af58d410f22c5eac183c118bf41f561147c3f525862f",
+      "git_blob_sha1": "3aaa7435e3b1b0e0a87304c8bc2214ee7d655cf9"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-01.50.jpg",
+      "size_bytes": 262260,
+      "sha256": "32f377f824afbb22c9e422c74cf4bdf6fdf75b7c263951ed171629a806ee50d7",
+      "git_blob_sha1": "d5a99989b8e703e04edd8145fb72e76b5822c92c"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-04.15.jpg",
+      "size_bytes": 262414,
+      "sha256": "57545d7e1e92da6f59c4102105c8af430d7a38ffa44618430af28ed6b6dda8f1",
+      "git_blob_sha1": "1447d796063b6a7f144b7eb4d19cdfc7e9fe83ee"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-07.70.jpg",
+      "size_bytes": 264030,
+      "sha256": "2e12b8e6eb3ebaf2df276989a951b3965f20f3cb6e1c185e3d216dd88ae637b7",
+      "git_blob_sha1": "67ed172fa98413fa4ec6d4e270c6b022bf63ab14"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-11.60.jpg",
+      "size_bytes": 261370,
+      "sha256": "7c692e3b55ada3570132cac1af9a3e32743b2939a8aa86793fa783eee7320596",
+      "git_blob_sha1": "4e7e7ec147a518f172d76be179d32f541e83202d"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-14.00.jpg",
+      "size_bytes": 262284,
+      "sha256": "143e64226c87992cda5a28e7967a8645a659687a44ba92fb6d39266b75bf319b",
+      "git_blob_sha1": "e2199698b23d8f101c4e6e25a2de26bb1f04933d"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-16.70.jpg",
+      "size_bytes": 265566,
+      "sha256": "d40e55fb1dd8699e345976c70d0ac8618992ac25e454d3a5ff3d0ff6f5f8f036",
+      "git_blob_sha1": "ae063d3715503f7b734cfe2adfb231a8f6e98934"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-20.50.jpg",
+      "size_bytes": 273037,
+      "sha256": "cecdc81792c8e15bd638cd7cba1bdfa2d2bfb1d86dc40ec2065476d97dd6e9b5",
+      "git_blob_sha1": "48ccede3d7857fb8ce5d4e2027e753a491fd04b5"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-23.20.jpg",
+      "size_bytes": 272529,
+      "sha256": "5ec3b27a0bcefac481b0a4d43c54461f98fbf1d2d47f8dddf0fd8df88416e047",
+      "git_blob_sha1": "1c11b4bf2346c421f978a7ea4baec93f97fc1c75"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-28.80.jpg",
+      "size_bytes": 268680,
+      "sha256": "8c3cb86cf7e13be5c3e48dc28d4754f7f3b7d73834cfb7233321e78d32e5c5f6",
+      "git_blob_sha1": "e78c9a2436784f61a5c4024198dfc374553a70c1"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-31.00.jpg",
+      "size_bytes": 267340,
+      "sha256": "e9fcababdf113bd6b9104739f134206d510ac3812c91a666755a8cb5cb7b0fec",
+      "git_blob_sha1": "5381e34356b9692e859335b1c229610690c553e6"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-33.30.jpg",
+      "size_bytes": 164243,
+      "sha256": "a062af91607be11ab3b640da60b7f864fd47fba2b6bda26368cf28d5f8f6e376",
+      "git_blob_sha1": "9c6ef6a74debc47e41e582f5fdad76cbfe235eab"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-35.80.jpg",
+      "size_bytes": 264993,
+      "sha256": "8fea11f2f7570fdd92fb88917a9ea8da0363a58b2188a8df37d562ee0aebff59",
+      "git_blob_sha1": "11f3d9a2315f00df5bc44fa9793d563f3deb7c70"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-39.60.jpg",
+      "size_bytes": 261438,
+      "sha256": "182852a1e4e9938e3a2fe7f4280f2c3440eb7d47ba1328b736a776f46d6c67f4",
+      "git_blob_sha1": "58a1490ee2937ddeaad1ab67e56402a856cfe143"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-43.40.jpg",
+      "size_bytes": 263134,
+      "sha256": "c3c287e347ac719c90b8654132ac1834c488ba96bcbb1be357bf76f723d88e89",
+      "git_blob_sha1": "cc313f6f0adc0395070ce27045ec4326a3a3ca26"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-46.50.jpg",
+      "size_bytes": 257937,
+      "sha256": "7a422aeb628b4daeed3aac1a762f7fb4ff80d6110c75dd89dec85f3fc4e9b16b",
+      "git_blob_sha1": "9a09329f33e8328af0a4ba32002cfac533293e34"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-49.80.jpg",
+      "size_bytes": 259104,
+      "sha256": "75397af76a037b28e23e541390e97e77001f1e4865fed281ac83711b07a6f01f",
+      "git_blob_sha1": "75dce5108fe29a958e90a0bc4e47856620d96dcf"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-54.80.jpg",
+      "size_bytes": 257891,
+      "sha256": "c278debbbc21bbb365525e8d042678a1dbdd8c80adb6809abf8ec14195ef049b",
+      "git_blob_sha1": "804b695d7a4eceb2a1283fe44b343041513753a4"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/encoded-contact-sheet.jpg",
+      "size_bytes": 739247,
+      "sha256": "91700a68abcdbc3c707aa2b7d71259a7fc25caae8b59522eb67e434d445dbb66",
+      "git_blob_sha1": "adb3436e89de2ce78d7b3d078812ac5a725bba19"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/face-aperture-review.jpg",
+      "size_bytes": 541091,
+      "sha256": "a5caf14c95e0758f6343c728b8ed74b6a47616967dbd9722f291a848704168e5",
+      "git_blob_sha1": "66db93be4331b89f995376170e7b11ef6b83e1dd"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/face-hand-verification.json",
+      "size_bytes": 1946,
+      "sha256": "cadbe436650a9bddbc18c2adb771386869e9070543164fb5b80a41d47d78e7ea",
+      "git_blob_sha1": "de2beb97287c82d3f5a0a88e8a1c92170d2d7ff4"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/film-contact-sheet.jpg",
+      "size_bytes": 751446,
+      "sha256": "b9f2d9765672c0c5c97222b3dfa7d37b5a092efd1d59b8484e74338345edafcb",
+      "git_blob_sha1": "47c09579d4189a3cbb921b1a05ceb0cb73df99b1"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-01.50.jpg",
+      "size_bytes": 425674,
+      "sha256": "fc43cf56f165dc9fdb1e302cb613a174b5e3858149dcf88230cb5c32b3206c2c",
+      "git_blob_sha1": "6ccfb6bf8abce3306bf3e26042a2597d3b6459fe"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-04.15.jpg",
+      "size_bytes": 427159,
+      "sha256": "cc3a8abedd758bf69bc9f7265e4aeaa717582a275ff490a659b6da1021db68d1",
+      "git_blob_sha1": "b7af38df6bcd0509369cd8f12bb414312274a468"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-07.70.jpg",
+      "size_bytes": 428500,
+      "sha256": "ca3a25433b32432589fd04d10aa2cde487c0022faf8cfd98972fbf28f9daa9b4",
+      "git_blob_sha1": "f58e3bcd47c99212c98d80ce3e0b36d8d0966116"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-11.60.jpg",
+      "size_bytes": 425713,
+      "sha256": "012cdfa2cd1d9110a61219c0b7aa878899b2c3fdb289d43949475c88ae1ac1d0",
+      "git_blob_sha1": "8154963ffc4f4a3131bbeb078d68ba07d3bb3459"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-14.00.jpg",
+      "size_bytes": 427435,
+      "sha256": "d2852a77fa19615ea8e63a1547bde21e1ff37cecb0f48e241a1fba91621917d0",
+      "git_blob_sha1": "3b556d4317b01b545ea9f00b08a28aa3c1d5a98b"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-16.70.jpg",
+      "size_bytes": 430232,
+      "sha256": "fe1a471903ff9ddc286ee55d881e85d1fafed2f96b84b5c9faf3acb70cc3c60e",
+      "git_blob_sha1": "5722163330b8125a7ae1e22d11c31945f622b76c"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-20.50.jpg",
+      "size_bytes": 450762,
+      "sha256": "ead8f0bdde406dae55f593cbbc952cba161191ebe7e4d73951282414d78dbb8d",
+      "git_blob_sha1": "cc55ab6b3871cc2a95868e068ca86fc1697fe581"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-23.20.jpg",
+      "size_bytes": 450626,
+      "sha256": "7c56e01f53aab3534535ddfcd265d7221aaf46a4372f1ffe40b3bdb79a375dd9",
+      "git_blob_sha1": "e2544b1895a74ba9eed7f663c31415f964ced37b"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-28.80.jpg",
+      "size_bytes": 434014,
+      "sha256": "00c33d3bcfacb57fc3d33d5b2fa262808ab87fb7c2c99335ca4c21a8f89d853a",
+      "git_blob_sha1": "c09fbe579772a72ae386497173645cb097ba69da"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-31.00.jpg",
+      "size_bytes": 432019,
+      "sha256": "585d56257a819e2725da92c5d88318a253a3898e792daf31104e8d4e6dff077b",
+      "git_blob_sha1": "457cf190f53396bbca441c8b89dfbe26d6ef7ca3"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-33.30.jpg",
+      "size_bytes": 309302,
+      "sha256": "ba5657e50f8eef838c787f6d653a50fe759f10b19b2eca915ea246debbd6389b",
+      "git_blob_sha1": "2a3aab7884ca3637d60a9fcd9aee68ff9771ee38"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-35.80.jpg",
+      "size_bytes": 428938,
+      "sha256": "d66ea900124e388a8d10a5e3b13607938b50b7900619f876906e1ae09a57cf2c",
+      "git_blob_sha1": "3d1e08be786ae2176a7510b9a5196d42dea07175"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-39.60.jpg",
+      "size_bytes": 437736,
+      "sha256": "ad45951cae067a78e40f26ce586f909297957aad275ef98f9f41c2106f4539ee",
+      "git_blob_sha1": "875effd878a69ae4be4f3c2deb49270784e454a6"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-43.40.jpg",
+      "size_bytes": 430023,
+      "sha256": "16a2168c966c7ecfccd84828e8f10412774c810e7e7bb16ffbb59bfcc1277b4e",
+      "git_blob_sha1": "fffffbc4d53469edbcbc4079c5c006f218be5b32"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-46.50.jpg",
+      "size_bytes": 421961,
+      "sha256": "05a012ba29378a16efb1242f4e2141c9c656e30cfad5a93b163bc27f923cada8",
+      "git_blob_sha1": "e7a65c03f35888886f44c502c5766363f4cfb07c"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-49.80.jpg",
+      "size_bytes": 423635,
+      "sha256": "ee914a8c2acfbcd852048c83859efcfc14a9b6c24ab391ef708b8ceaa653b132",
+      "git_blob_sha1": "9927787f60ca8bcf270f68bd7875ec4a97ae53f2"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/frame-54.80.jpg",
+      "size_bytes": 420667,
+      "sha256": "f351d5726e8e8f833eb0a98669ba6e0d4b7f6158edbde66f3890a984f4fb1bb1",
+      "git_blob_sha1": "8aab3f258c7b14d31091eb95d81ebfe07014c9a5"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/hand-repair-review.jpg",
+      "size_bytes": 129838,
+      "sha256": "e2e52a011f54fc0a21a9f86fc9ea80f8c70078e9f982e070ad3df44f4f048379",
+      "git_blob_sha1": "678fd6db2bf3e4e00186ddb0242269e701b54065"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/hand-repair.json",
+      "size_bytes": 1080,
+      "sha256": "3b452f963c14dc77a1ccb265d555b3060c18bbc8b478df2dd044034939d6cb4f",
+      "git_blob_sha1": "f1636e6a038bb5a803cc97b005b97e01bc8c0494"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/hand-source-audit.jpg",
+      "size_bytes": 452956,
+      "sha256": "da8d3f4f4ed443a576e3c09bc237d5f1ea9b9e9a9e633a0a89ebccabd5c13ac6",
+      "git_blob_sha1": "1f83e36e1545730899eb61f4c42cef9f18a58664"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/moving-face-sequences.jpg",
+      "size_bytes": 709241,
+      "sha256": "ae72368195f5a2f26cf7e53d4730e36df3900596974cecc80cc1819fd2be5fbb",
+      "git_blob_sha1": "706cff39c85a81f17fa5ae49b54e2ddd47386f34"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/preview-verification.json",
+      "size_bytes": 329,
+      "sha256": "a42cf5fbfb4c3d3efe19ae89b95602f3eaf1744f51ee767a3f1947d5b019edbb",
+      "git_blob_sha1": "8379ead2bceb09eee15b10bd90a5a2477e1c0208"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/source-restoration.json",
+      "size_bytes": 328,
+      "sha256": "fc99702b60818286bad70530161fad2bc786fdbdf207da40f5ca7b08b3c9d9f8",
+      "git_blob_sha1": "7803488e512778ded1dfcf5435d189f7253afc58"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/verification.json",
+      "size_bytes": 1690,
+      "sha256": "d9e92a0c9f758bafc7e12c21352d9aaf219d17af483069960a93d251d65c5db6",
+      "git_blob_sha1": "d3719c494ba1b25503b74a5022410780f6530efc"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/export_source.py",
+      "size_bytes": 2038,
+      "sha256": "ef7fa154dee8606ec79d3d5b908cb837a795ed1a6330606f9015415188823540",
+      "git_blob_sha1": "84a67a32feebe137c7b7ed12e37bfccc71a6f8d3"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/face_controls.py",
+      "size_bytes": 10900,
+      "sha256": "210576adc3a2ce3531e5d03b411c9bdcf574f919c9c3bfc33fba523c6b98e60a",
+      "git_blob_sha1": "c285af81c73c0e138dd484471add2103afa334a2"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/feedback/clipped-raised-hand.webp",
+      "size_bytes": 89832,
+      "sha256": "d7c34d5a8833fdbfc8903f1be96f7107aaf86a4f163bc9b5c3375dc6dc4e070b",
+      "git_blob_sha1": "dc4c0796fff2003dbd9b259a1d290fb08e27e268"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/feedback/mouth-overlay-and-fingertips.png",
+      "size_bytes": 661602,
+      "sha256": "a2f32f04143ce575e6303485492501fd91d577e251ea3b58074017b14ed54c28",
+      "git_blob_sha1": "c56c07b295bdeacb7b756734369ee12093e6c98d"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/package.py",
+      "size_bytes": 4479,
+      "sha256": "0fcaf11ba9d392d28199b7e3db45a8ca0aa72308ee11704a26266f361d4e88c3",
+      "git_blob_sha1": "bebbaba5e87269e966d90a66b4b3fd8a64a01ec6"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/performance.json",
+      "size_bytes": 5756,
+      "sha256": "db71f289d47363a28f3d1748c8053385c6f742dbf69fc6229ba06fc53e5c1125",
+      "git_blob_sha1": "437df5c35aacbcfab160e739fd61326ee0eb83b5"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/rejected/README.md",
+      "size_bytes": 806,
+      "sha256": "f59b7b11df4983cd986b067c056a09f6f84619db7825cf6ff97c973df91ebb51",
+      "git_blob_sha1": "b67a827322930afbc39040de1b429c654fbfaf22"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/rejected/broad-nose-mask.py",
+      "size_bytes": 10214,
+      "sha256": "8bf66f808cd15b02e6e302864d220bc9e920f068e5b40fc17f0881f01b99034a",
+      "git_blob_sha1": "04126eaa4476342ff3e9916be26815d4043acf95"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/rejected/native-collapse-contour-failure.jpg",
+      "size_bytes": 176834,
+      "sha256": "87b4b2bc50d622a7f81105569e112995443bddc4dfd101364e51a92cb00569bf",
+      "git_blob_sha1": "e45f3725a7d55b9d5f5ade571726d75c72d1156c"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/rejected/native-collapse-mouths.jpg",
+      "size_bytes": 467386,
+      "sha256": "6ffe17dee18e8a7955c0511aa8aab4e3e7036ff90074f61f7584dc68c16aa6e2",
+      "git_blob_sha1": "6528d97a25adbc2c4750ad3b6cc73bf2a0a7188b"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/rejected/native-collapse.py",
+      "size_bytes": 6446,
+      "sha256": "72d50e52575b837caeb7aa6fb346737bf4423c053a7b7b4bb959ae59fe9717fe",
+      "git_blob_sha1": "f975968ad5c4f83bbdbc44e94c2fa3b203ff6693"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/repair_hands.py",
+      "size_bytes": 4023,
+      "sha256": "04a663101b23381b6f84dd835e3d9e88240ded86de2a5e6581acb0056d067dec",
+      "git_blob_sha1": "30e45d74d5baf949bb48624ce9a369821116b52c"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/review.html",
+      "size_bytes": 757,
+      "sha256": "5c3ef52cb88685ba32777c2a83ec42d4a00fe10247b48195bf8d93d22cde8452",
+      "git_blob_sha1": "3b66beea90a1184b18d341d5276ba360499f2906"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/verify_faces.py",
+      "size_bytes": 3065,
+      "sha256": "364d237b892f7281674d1f9820387028f40f79a9c1e9a12351f11d75c5130457",
+      "git_blob_sha1": "592d1b51b842fde2b71f886964b84008daac3594"
+    },
+    {
       "path": "studies/clinic-mixup/index.html",
       "size_bytes": 762833,
       "sha256": "d118cac996e17d9c125013e3fe96b69c27790bffd10f6441b94973fa024ec6d6",
@@ -2080,9 +2650,9 @@
     },
     {
       "path": "tools/restore_clinic_exports.py",
-      "size_bytes": 3382,
-      "sha256": "b5cd386f898706f447d8a5408a6a8594544c6a34c6a72aa2d86d0074cd2da3cb",
-      "git_blob_sha1": "57934ad7fa7d4992dc4cab5b550f6ebdb955af96"
+      "size_bytes": 4201,
+      "sha256": "57113ed53d8b088993cd13624261f51b6df3c68b5eed64c3a8badde2bc936fa1",
+      "git_blob_sha1": "de36a2bfe673fcae36ca090cf409e832ccac7261"
     },
     {
       "path": "tools/verify_clinic_handoff.py",

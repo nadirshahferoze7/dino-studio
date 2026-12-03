@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 test-*.mp4
+
+# Full-quality master is retained byte-exactly in verified media parts.
+/Dino_Clinic_Scene_v3.mp4

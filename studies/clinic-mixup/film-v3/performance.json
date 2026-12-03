@@ -1,0 +1,257 @@
+{
+  "status": "director review cut; final approval pending",
+  "duration": 55,
+  "fps": 24,
+  "size": [
+    1600,
+    900
+  ],
+  "method": "screened Poisson native-skin rest face; cavity-only speech; repaired full-resolution original fingertip mattes",
+  "audio_sha256": {
+    "dino-arrival": "56e208e557347033acb603cf3fa0442e21af43696625cc45f0874f6e1c6e680d",
+    "nurse-greeting": "0cd032c519277cf388d6f2eb124a22124b0aad3002a561eb6988e7a37d2f0c9a",
+    "dino-identifies": "29be911f03bec14afc7ddb39370260c6f3fe2b6e0d7015736580b98819925a07",
+    "nurse-card": "5eddc7b23d78dbaf1ba2e46464062297fd2e3d0b3c49b704be484aa76f6e5656",
+    "dino-question": "f71810eadc959ad13904acea427f0560fc7867f97fcfece339ac7266758453a5",
+    "nurse-rechecks": "a67e2f5e68482eb4a5ad6481aa32bb74aca3d1a900c83096e5c76ada79f82a43",
+    "dino-relief": "8305f7415f7140d82d54e9c7319abf03b13a7dbed220adc534b659c8fa5aef02",
+    "fox-waiting": "b41714e1e99f90756f679e59157dc1db1da7180faf4b7eea23247dcfd5c7182b"
+  },
+  "dialogue": [
+    {
+      "key": "dino-arrival",
+      "start": 3.15,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup.",
+      "audio": "../audio/dino-arrival.wav"
+    },
+    {
+      "key": "nurse-greeting",
+      "start": 6.2,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?",
+      "audio": "../audio/nurse-greeting.wav"
+    },
+    {
+      "key": "dino-identifies",
+      "start": 10.7,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder. My birthday is June twelfth.",
+      "audio": "../audio/dino-identifies.wav"
+    },
+    {
+      "key": "nurse-card",
+      "start": 15.85,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card.",
+      "audio": "../audio/nurse-card.wav"
+    },
+    {
+      "key": "dino-question",
+      "start": 27.2,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+      "audio": "../audio/dino-question.wav"
+    },
+    {
+      "key": "nurse-rechecks",
+      "start": 32.55,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours.",
+      "audio": "../audio/nurse-rechecks.wav"
+    },
+    {
+      "key": "dino-relief",
+      "start": 42.55,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked.",
+      "audio": "../audio/dino-relief.wav"
+    },
+    {
+      "key": "fox-waiting",
+      "start": 45.25,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too.",
+      "audio": "../audio/fox-waiting.wav"
+    }
+  ],
+  "captions": [
+    {
+      "start": 3.434,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup."
+    },
+    {
+      "start": 6.456,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?"
+    },
+    {
+      "start": 11.005,
+      "end": 12.827,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder."
+    },
+    {
+      "start": 12.827,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My birthday is June twelfth."
+    },
+    {
+      "start": 16.123,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card."
+    },
+    {
+      "start": 27.527,
+      "end": 29.995,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first."
+    },
+    {
+      "start": 29.995,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Mine says June twelfth."
+    },
+    {
+      "start": 32.818,
+      "end": 34.357,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up."
+    },
+    {
+      "start": 34.357,
+      "end": 36.697,
+      "speaker": "Nurse",
+      "text": "This card belongs to another patient."
+    },
+    {
+      "start": 36.697,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Let me get yours."
+    },
+    {
+      "start": 42.844,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked."
+    },
+    {
+      "start": 45.411,
+      "end": 46.649,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash."
+    },
+    {
+      "start": 46.649,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "I'm waiting for my checkup too."
+    }
+  ],
+  "syllable_centers": {
+    "dino-arrival": [
+      0.426,
+      0.67,
+      1.026,
+      1.362,
+      1.572
+    ],
+    "nurse-greeting": [
+      0.512,
+      0.792,
+      1.059,
+      1.601,
+      1.943,
+      2.309,
+      2.711,
+      3.135
+    ],
+    "dino-identifies": [
+      0.484,
+      0.769,
+      1.174,
+      1.588,
+      1.836,
+      2.219,
+      2.458,
+      2.823,
+      3.187,
+      3.599
+    ],
+    "nurse-card": [
+      0.467,
+      0.971,
+      1.45,
+      1.748
+    ],
+    "dino-question": [
+      0.483,
+      0.829,
+      1.122,
+      1.365,
+      1.62,
+      1.943,
+      2.218,
+      2.926,
+      3.213,
+      3.494,
+      3.908
+    ],
+    "nurse-rechecks": [
+      0.424,
+      0.779,
+      1.095,
+      1.34,
+      1.877,
+      2.159,
+      2.449,
+      3.178,
+      3.431,
+      3.63,
+      4.274,
+      4.664,
+      4.864
+    ],
+    "dino-relief": [
+      0.452,
+      0.757,
+      1.026,
+      1.278
+    ],
+    "fox-waiting": [
+      0.346,
+      0.549,
+      0.827,
+      1.076,
+      1.67,
+      2.1,
+      2.457,
+      3.031
+    ]
+  },
+  "quiet_comparison": [
+    19,
+    27
+  ],
+  "matching_hold": [
+    38.4,
+    42.3
+  ],
+  "eye_method": "bounded original iris/sclera warps; painted-lid prototype rejected",
+  "full_motion_review": "Pending actual player inspection; Chromium executable missing in production host"
+}

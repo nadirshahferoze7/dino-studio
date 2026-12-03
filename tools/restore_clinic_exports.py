@@ -21,7 +21,22 @@ def checked_path(root, rel):
 
 
 def source_bytes(rel):
-    data = checked_path(ROOT, rel).read_bytes()
+    path = checked_path(ROOT, rel)
+    media_manifest = ROOT / 'archives/clinic-film-v3-media/manifest.json'
+    outputs = json.loads(media_manifest.read_text())['outputs'] if media_manifest.is_file() else {}
+    record = outputs.get(rel)
+    if record is not None:
+        chunks = []
+        for part in record['parts']:
+            chunk = checked_path(ROOT, part['path']).read_bytes()
+            if len(chunk) != part['size_bytes'] or hashlib.sha256(chunk).hexdigest() != part['sha256']:
+                raise ValueError('Media part failed verification: ' + part['path'])
+            chunks.append(chunk)
+        data = b''.join(chunks)
+        if len(data) != record['size_bytes'] or hashlib.sha256(data).hexdigest() != record['sha256']:
+            raise ValueError('Reconstructed media failed verification: ' + rel)
+    else:
+        data = path.read_bytes()
     return zlib.decompress(data) if rel.endswith(".zlib") else data
 
 

@@ -1,0 +1,1 @@
+Exact v3 movie, player, SRT and original source ZIP are restored by tools/restore_clinic_exports.py. Recipes reuse versioned original artwork and movie bytes; archive-only text entries are retained here. Keep all bound versioned source files immutable; freeze original bytes before any future edit. All source dependencies are in Git.

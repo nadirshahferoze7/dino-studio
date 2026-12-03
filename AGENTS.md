@@ -37,3 +37,6 @@ The director requested a sample image for each dialogue to approve direction and
 
 ## 2026-12-03 — clinic film-v2 backup explicitly authorized
 Director accepted the storyboard direction and authorized a complete scene; film-v2 is a new 55-second review cut, not an approved master. See film-v2/README.md and QA.md. User explicitly answered yes to backing up all new scene source, artwork, video and notes to https://github.com/nadirshahferoze7/dino-studio on production/clinic-film-v2. This resolves the destination-confirmation blocker; no main merge, Pages deployment or new Actions is implied. Preserve original delivered archive bytes using exact export recovery recipes; historical blocked-status wording inside original artifacts is not current authorization status.
+
+## Clinic v3 — mouth and fingertip quality rule
+Director rejected visible v2 muzzle overlays and clipped fingers. Latest correction is studies/clinic-mixup/film-v3. Use a fixed native-skin, lip-contour-supported rest face and cavity-only speech; never fade a rectangular skin crop over a character. Check actual enlarged rest/half/open/end speech on every character and every Dino hand pose. Definite original nail foreground, native-resolution contours and padded cutout bounds are mandatory. Keep prior source/media and exact-export bindings immutable. Final creative approval of v3 remains pending.

@@ -25,3 +25,7 @@ An isolated OpenCV folder may be added through PYTHONPATH. No inference, credent
 ## Evidence and limits
 
 verify_faces.py checks9 mouth supports over19 apertures, exact exterior/nose pixels and unchanged alpha, plus original-RGB and fingertip-alpha landmarks on the three repaired poses. Enlarged source/matte and before/after film-frame comparisons and moving face strips accompany the actual encoded samples. A geometry-only closure was rejected because it exposed/distorted the muzzle contour; code and visual evidence retained under rejected. These checks support review; they do not assert creative acceptance. Normal-speed browser playback is untested because the available Chromium wrapper lacks its executable.
+
+## Video backup and direct review
+
+[Play the GitHub preview](Dino_Clinic_Scene_v3_Preview.mp4). It is a smaller1280x720 viewing copy. The full1600x900 master is stored byte-exactly in archives/clinic-film-v3-media parts. `python3 tools/restore_clinic_exports.py --output recovered` from repository root restores the original master, standalone player, captions and source ZIP; each SHA-256 is checked. The source ZIP retains the original README/player text and includes the full master.
