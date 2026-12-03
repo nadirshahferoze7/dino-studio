@@ -9,3 +9,10 @@ Source and outputs existed at /workspace/scratch/7ef8869b00b0/dino-studio/studie
 The execution environment was replaced during blob uploads. Remote branch remained at 68d411dab91089f815452f825b9447c2b0166e18 on inspection. Some uploaded Git blobs may exist, but no v3 content tree/commit was verified. This small text checkpoint is NOT a backup of the new media or source. Do not repeatedly upload uncertain objects. When the workspace is available, inspect conversation-upload.json, local Git status, remote HEAD/tree and existing blob IDs, reconcile hashes, then save only missing bytes. Finish source/media storage and verify before calling Git backup complete. No main-branch mutation, Actions or Pages deployment is authorized by this pending-transfer note.
 
 Mouth-envelope supporting checks: Dino peaks 25 -> 8, nurse 18 -> 7; feet/large foreground components stable across 96 samples per actor. These are structural/timing checks, not artistic quality scores. No new blink/brow rig or fully articulated anatomy is claimed.
+
+## Resumed 2026-12-03
+The previously pending source, final video, rejected test and review evidence have been recovered and included alongside this historical note. See RECOVERY_VERIFICATION.json for the checks rerun during recovery and payload-sha256.json for exact final bytes. The pending-transfer narrative above describes the earlier interrupted state. Creative approval remains pending.
+
+
+## 2026-12-03 — remote upload blocked
+Recovery content is committed locally at 0571dbf, but the push to production/clinic-film-v1 was rejected by automatic approval review: it could not verify explicit authorization to publish this unpublished source, video and evidence to the GitHub destination. Do not bypass or retry through another upload route without new authorization. The last verified remote branch HEAD is c72fc24ea2fe11ca0a0d39d00d310fa24aa8d0c7; remote backup of the v3 payload remains unconfirmed. The verified final MP4, standalone HTML and editable ZIP are being delivered directly to the owner.

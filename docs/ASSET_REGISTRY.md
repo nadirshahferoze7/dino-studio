@@ -103,3 +103,8 @@ Owner explicitly requires continuation even if OpenAI ceases operating. See STAR
 
 ## 2026-12-02 — clinic film v1
 Recovered original clinic art/audio/timing from TestingClinicSimulationv0.1 (1ce763a), and original acting-test source from the supplied archive (d11fdf7). Whole-character poses remain secondary candidates; approved hero/turnaround and locked Voice B unchanged. Added studies/clinic-mixup/film-v1 with 55s rendered review cut, CPU build/finish scripts, shared scene list, captions, illustrated story, preview player and QA evidence. Branch: production/clinic-film-v1; no master approval or Pages publication claimed.
+
+
+## 2026-12-03 — clinic v3/v4 conversation production
+
+Final v3/v4 source, prerecorded movies, timing/performance manifests, evidence and meaningful rejected attempts are under studies/clinic-mixup/acting-v3-conversation and acting-v4-body. Accepted closed-mouth source remains acting-v2-test/listening-source.png; canonical hero/turnaround and voice configuration are unchanged. Exact delivered exports and original input packages are inventoried in docs/clinic-handoff-manifest.json. Byte-identical files already in Git are referenced by existing path rather than copied again. See docs/ACTING_LESSONS_2026-12-03.md for approval scope and reproduction. A manifest alone is not proof of remote storage; verify the commit tree.

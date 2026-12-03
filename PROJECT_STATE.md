@@ -1,4 +1,8 @@
-# Project state — updated 2026-11-28
+# Project state — updated 2026-12-03
+
+## Current checkpoint — 3 December 2026
+Accepted clinic body baseline: `studies/clinic-mixup/acting-v4-body/`, with the accepted listening face and recorded Voice B. Read `docs/ACTING_LESSONS_2026-12-03.md` and the final dated entries before earlier history. The 55-second film still needs an acting rebuild.
+
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
@@ -261,3 +265,27 @@ Director reports missing/mismatched opening expressions and static expressions u
 
 ## 2026-12-02 — short listening/answering candidate
 Produced studies/clinic-mixup/acting-v2-test/Dino_Acting_Exchange_v2.mp4, 12 seconds. New closed-mouth listening artwork derived with built-in image edit from the clinic waiting pose; approved originals unchanged. Stable drawing, coarse two-mouth blend, active-speaker timing, bounded gaze and restrained acknowledgement. Original nurse greeting and locked Voice B identification WAVs reused. Full decode and managed Chrome normal-speed playback/replay passed. Direct smile-compression experiment distorted muzzle and was rejected/preserved. This is a limited test, not professional full facial acting, not a complete film revision or approved new master. Director review remains pending before the full cut is rebuilt.
+
+
+## 2026-12-02 — calmer mouth and conversation motion v3
+Director accepts the new listening face/exchange direction (“much much better”) but finds the mouth perceptually too fast despite synchronization. Director requests softer syllabic movement and conversational gaze/body acting, then says proceed. New 12-second study: studies/clinic-mixup/acting-v3-conversation. Nearby vowel cues grouped/smoothed, smaller opaque mouth aperture, eyes lead a thinking glance before response, attentive upper-body lean, local head acknowledgements, preparation breath and small hand emphasis. Original voice WAV and encoded AAC streams are byte-identical to v2. Dino mouth-envelope peaks reduced 25 to 8; nurse 18 to 7. Sampled feet and foreground-component checks pass; final full decode and managed Chrome normal-speed playback/replay pass. Translucent-mouth first v3 encode rejected/preserved. Final mouth/resting frames inspected. No new blink/brow system or full rig claimed; body gestures remain restrained 2D source-pixel warps. v2 accepted direction and all prior renders preserved. v3 is pending director motion review; complete film rebuild remains next after this bounded study.
+
+
+## 2026-12-03 — interrupted conversation v3 transfer resumed
+Recovered the existing final v3 bytes without regenerating artwork, voice or animation. Independently rechecked the complete MP4 decode, its recorded SHA-256, ZIP CRC, and byte-identical encoded AAC against v2. Extracted the delivered source ZIP into a fresh folder and rendered frames at 1.5, 4.3, 7.7 and 11 seconds successfully. Earlier normal-speed browser evidence is retained as historical QA; no new browser playback is claimed. Added final source, media, rejected experiment and evidence to the production branch checkpoint. Current review remains the 12-second v3 conversation; director creative approval and full-film rebuild remain pending. No main merge or Pages publication.
+
+
+## 2026-12-03 — remote upload blocked
+Recovery content is committed locally at 0571dbf, but the push to production/clinic-film-v1 was rejected by automatic approval review: it could not verify explicit authorization to publish this unpublished source, video and evidence to the GitHub destination. Do not bypass or retry through another upload route without new authorization. The last verified remote branch HEAD is c72fc24ea2fe11ca0a0d39d00d310fa24aa8d0c7; remote backup of the v3 payload remains unconfirmed. The verified final MP4, standalone HTML and editable ZIP are being delivered directly to the owner.
+
+
+## 2026-12-03 — connected body motion revision authorized
+Director finds rabbit rigid and Dino movement disconnected from his body. Reuse v3 accepted listening face, mouth and original voice. New acting-v4-body focuses on planted feet, pelvis/torso weight shifts, linked breathing/neck/shoulder response and restrained rabbit forearm follow-through. Dino hands remain attached to hips in the accepted drawing. Preserve v3; candidate is not creatively approved. Remote upload remains blocked pending explicit publication authorization; do not retry it.
+
+
+## 2026-12-03 — connected body v4 review candidate completed
+Rendered 12-second Dino_Conversation_v4.mp4 with pelvis-led motion, planted feet, linked torso/neck breathing and rabbit arm follow-through. v3 face/mouth logic and encoded AAC are unchanged. Final 288-frame video fully decoded. For each actor, 97 deformation samples remain nonfolding and 25 actual sprite samples preserve sole pixels and large foreground components. Final encoded contact sheet and enlarged rabbit shoulder/elbow/wrist samples inspected. Rejected first arm-compression render and board retained. Portable source ZIP CRC and fresh-source frame render at 5.9s pass. Fresh browser playback was blocked by browser policy; no new playback claim. Candidate requires director motion review. No GitHub upload was attempted; prior publication-approval blocker still applies.
+
+
+## 2026-12-03 — accepted body baseline and complete Git backup requested
+Director accepted v4 body motion (“ok good work”), keeping the accepted listening face and recorded Voice B. Approval is bounded to this short exchange; the full clinic film remains rejected/pending rebuild. Director explicitly requests Markdown documentation of all lessons and Git backup of the new source, media and evidence. See docs/ACTING_LESSONS_2026-12-03.md and studies/clinic-mixup/acting-v4-body/APPROVAL.md. This is fresh explicit authorization for the previously blocked upload to the existing dino-studio repository. Preserve the production branch; no main merge or Pages deployment is requested. Complete remote backup still requires successful push and file/tree verification.

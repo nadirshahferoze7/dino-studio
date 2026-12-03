@@ -81,3 +81,8 @@ Current controlled refinement: [v0.9.7 voice-depth comparison](https://nadirshah
 
 ## 2026-11-28 — independent studio handoff
 Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+
+
+## Current clinic acting baseline — 3 December 2026
+
+Accepted: [v4 connected body movement](studies/clinic-mixup/acting-v4-body/), accepted listening face and existing recorded Voice B. [Acting lessons and restart instructions](docs/ACTING_LESSONS_2026-12-03.md). The earlier 55-second clinic film still needs rebuilding; older dated statuses are historical.

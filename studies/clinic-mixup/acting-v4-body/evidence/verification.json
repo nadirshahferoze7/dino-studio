@@ -1,0 +1,30 @@
+{
+  "duration": 12.0,
+  "frames": 288,
+  "fps": "24/1",
+  "full_decode": "passed",
+  "encoded_aac_identical_to_v3": true,
+  "sha256": "f13e02b09d77c8849b333b32ad6d2cc000ed4a9b30833dc42ed28f2d8d59c573",
+  "browser_playback": "not tested: browser policy blocked preview access",
+  "creative_status": "pending director review",
+  "body_checks": {
+    "Dino": {
+      "deformation_samples": 97,
+      "minimum_jacobian": 0.9692341240275953,
+      "maximum_source_pixel_displacement": 4.1132961842868285,
+      "actual_image_samples": 25,
+      "feet_pixels_identical": true,
+      "large_alpha_components_stable": true
+    },
+    "Nurse": {
+      "deformation_samples": 97,
+      "minimum_jacobian": 0.7645508750707959,
+      "maximum_source_pixel_displacement": 4.560437303442659,
+      "actual_image_samples": 25,
+      "feet_pixels_identical": true,
+      "large_alpha_components_stable": true
+    }
+  },
+  "standalone_source_crc": "passed",
+  "fresh_source_frame_render_seconds": 5.9
+}

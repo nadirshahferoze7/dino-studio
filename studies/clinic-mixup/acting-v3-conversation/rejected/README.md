@@ -1,0 +1,1 @@
+First v3 encode rejected during normal-speed review: reduced-opacity mouth looked translucent. Exact preview MP4 preserved. Final source replaces opacity blending with a smaller opaque resampled aperture. The exact intermediate script was not separately checkpointed.
