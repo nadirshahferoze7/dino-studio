@@ -1,0 +1,1 @@
+Open studies/clinic-mixup/acting-v4-body/index.html for the saved video. Rebuild with that folder's build.py; see README.md for dependencies. package.py compares audio against the previous v3 movie from the repository, which is not required to rebuild v4. This is a 12-second body-motion review candidate.

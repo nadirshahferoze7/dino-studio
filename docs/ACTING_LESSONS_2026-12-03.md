@@ -66,3 +66,7 @@ python3 tools/verify_clinic_handoff.py
 Read the version README for dependencies and font path. Play the recorded movie without synthesis or model loading. Next production task: extend the accepted speaking/listening behaviour into the remaining clinic story beats, preserving the quiet wristband/card comparison before Dino speaks. Do not label the old full film corrected before rebuilding and reviewing it.
 
 The director explicitly requested Markdown documentation and Git backup of all this work on 3 December. That authorizes uploading these clinic production files to the existing dino-studio repository. Use the production branch; no main merge, Pages release or new Actions workflow is implied.
+
+## Exact backup of deliveries
+
+All 27 available clinic exports, original inputs and source boards can be restored using `python3 tools/restore_clinic_exports.py --output recovered-clinic-files`. The backup reuses existing identical bytes and preserves exact packaging metadata instead of duplicating artwork/audio across source ZIPs. All 27 original outputs were restored and SHA-256/size-verified during this session. See archives/clinic-exports/README.md and docs/clinic-handoff-manifest.json.

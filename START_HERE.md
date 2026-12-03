@@ -21,3 +21,8 @@ Reuse the original approved references and exact recorded voice; do not redo app
 
 ## Recovery and portability
 A full clone including Git history is recommended; static site can be served on any ordinary HTTP host. A GitHub ZIP contains current tracked files but not history. See portable production instructions for clone, verification, archive extraction and voice generation. Keep a separate offline or independently hosted backup if you also want protection from GitHub loss. This handoff does not itself create that external backup.
+
+
+## 2026-12-03 — accepted clinic acting and portable exports
+
+v4 body movement, the listening face and recorded Voice B are accepted for the short exchange. Read docs/ACTING_LESSONS_2026-12-03.md. Verify stored files with `python3 tools/verify_clinic_handoff.py`. Restore all 27 original export/input artifacts using `python3 tools/restore_clinic_exports.py --output recovered-clinic-files`; restoration uses Python standard library and checks exact SHA-256/size. The prior full-film acting rejection remains in effect until the rebuild is reviewed.
