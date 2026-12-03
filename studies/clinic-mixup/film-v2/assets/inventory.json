@@ -1,0 +1,151 @@
+{
+  "status": "production derivatives, not new canonical reference masters",
+  "source_storyboard": "../storyboard-v1/frames",
+  "files": [
+    {
+      "path": "assets/clinic-clean-plate.png",
+      "bytes": 1918498,
+      "sha256": "e029948d2b923b6a0570cc48805be22e63a2919e73bac1acc374b8918f679b9a"
+    },
+    {
+      "path": "assets/layers/01-dino.png",
+      "bytes": 534151,
+      "sha256": "e39c3b43bd38c202046e5fe4177a87cff0331de406244cc7cbbcc5b3a51f431a"
+    },
+    {
+      "path": "assets/layers/01-fox.png",
+      "bytes": 187635,
+      "sha256": "191d1e389fa95f565faef62adf1722e28b1480006697dbab8491ba57462a024f"
+    },
+    {
+      "path": "assets/layers/01-nurse.png",
+      "bytes": 316260,
+      "sha256": "072371920cf35df8da3fc62627d68c97f9d834b7628765c2e24e9f7e484d7bce"
+    },
+    {
+      "path": "assets/layers/02-dino.png",
+      "bytes": 577548,
+      "sha256": "d2aac5e0e0192e92634ec884deee707e0a393b07b816ea047708c9e2c17bfd53"
+    },
+    {
+      "path": "assets/layers/02-nurse.png",
+      "bytes": 467348,
+      "sha256": "09405ef5de4b0c11312a51c03e98a13d0dfa3704fc8e730e39a2d66c974a758c"
+    },
+    {
+      "path": "assets/layers/03-dino.png",
+      "bytes": 580751,
+      "sha256": "4f3159a85ea1c99044fab29afdc24be2144c57a5450230040fc95484001594ce"
+    },
+    {
+      "path": "assets/layers/03-nurse.png",
+      "bytes": 340457,
+      "sha256": "f33380c3678497d3198bd1dfe92754085cff9d7b74af7a15b0860f711d187810"
+    },
+    {
+      "path": "assets/layers/04-dino.png",
+      "bytes": 459125,
+      "sha256": "583f5bc65976e5530c3bc7b594e735557ea96b97fe92f4713ece7a5c13d9bde8"
+    },
+    {
+      "path": "assets/layers/04-nurse.png",
+      "bytes": 440225,
+      "sha256": "e4643dd3305ed2930625f9a29ca71a4aa7526496d384705f0eca929b7478abb5"
+    },
+    {
+      "path": "assets/layers/05-dino.png",
+      "bytes": 1022120,
+      "sha256": "5ce0137a2949a975fbb27f9c48656102e08369283daa607752a87975134e2f97"
+    },
+    {
+      "path": "assets/layers/05-nurse.png",
+      "bytes": 1081325,
+      "sha256": "a43a85e47f0550d1d47176d5beee683993fd521346dc9dd4280b35fc6a3ec7ec"
+    },
+    {
+      "path": "assets/layers/06-dino.png",
+      "bytes": 591636,
+      "sha256": "87d0a6b41df9c27ac71be456f0ad180000285590c9da17753eb29682fb7465c5"
+    },
+    {
+      "path": "assets/layers/06-nurse.png",
+      "bytes": 414280,
+      "sha256": "49ec792ee4e8b314c2b5ccb0bbfd34590ce967b95457e5ca76a37f3a349c62d0"
+    },
+    {
+      "path": "assets/layers/07-dino.png",
+      "bytes": 585015,
+      "sha256": "0c8543241e55c585f039340075d7efe06aca0814454728be255e5eb671221c01"
+    },
+    {
+      "path": "assets/layers/07-nurse.png",
+      "bytes": 402737,
+      "sha256": "c34306a6b3e3d654da31704add12b5be2204a2599b1612400c4c2a9b480b0e4d"
+    },
+    {
+      "path": "assets/layers/08-dino.png",
+      "bytes": 989067,
+      "sha256": "fd4ea5f05a0e3ae5dbd23b65036a2d4fd71b974f184c18c0bdcd54410097915a"
+    },
+    {
+      "path": "assets/layers/08-nurse.png",
+      "bytes": 1032370,
+      "sha256": "58d5ea59bc6fa96bb71e4eaa5882022cfa1864c8a6275a98735f6c8628b6c68c"
+    },
+    {
+      "path": "assets/layers/09-dino.png",
+      "bytes": 598578,
+      "sha256": "3c9bec7bc509a0ab4b7f3b0299015cd29c2482ab727605e4eee9e4305f4c820f"
+    },
+    {
+      "path": "assets/layers/09-nurse.png",
+      "bytes": 335512,
+      "sha256": "40d0f6d96e92a50bb4b90f26aab49930260d6ae8d09c984d0f5d41a26485efd2"
+    },
+    {
+      "path": "assets/layers/10-dino.png",
+      "bytes": 565898,
+      "sha256": "d82547659bf3d6cb13c319e7e9d0625eb389e63e2ace612fd763c9a6bcc13578"
+    },
+    {
+      "path": "assets/layers/10-fox.png",
+      "bytes": 200659,
+      "sha256": "a63f44283ce73be285115c69ad8fd2425f307d2c86a3aba85e40ab394a799ccf"
+    },
+    {
+      "path": "assets/layers/10-nurse.png",
+      "bytes": 335761,
+      "sha256": "c7ceb397184a5fb4bfe3cdc4bffb25d53e390289f43f230a4ef14c1f81bf7899"
+    },
+    {
+      "path": "assets/layers.json",
+      "bytes": 5079,
+      "sha256": "bea37d0fa72391c00881038a0272d5c19625712a4cda18b20054f0507b95f202"
+    },
+    {
+      "path": "assets/muzzle-atlas-closed.png",
+      "bytes": 1601028,
+      "sha256": "2bfb7afe9e039eabe27870bd75f3986d99ebe17b554521f36087a5aa00e5dca7"
+    },
+    {
+      "path": "assets/muzzle-atlas-map.json",
+      "bytes": 1476,
+      "sha256": "b414bced224256ec875fe03e5de02dbde838379541ac36157fde2ad07f2d2fcc"
+    },
+    {
+      "path": "assets/muzzle-atlas-open.png",
+      "bytes": 918854,
+      "sha256": "654ba0795b2cabaaa3d7c1aee5dc85109cdf6b613aa18bea4922d29c2740e91a"
+    },
+    {
+      "path": "assets/nurse-ack-open.png",
+      "bytes": 1601286,
+      "sha256": "ff3216bce0d12d45672339b687d91fd4cf78fdb0cf500f1d05742c1bb3d6cd0d"
+    },
+    {
+      "path": "assets/nurse-ack-rest-reference.png",
+      "bytes": 295680,
+      "sha256": "22a07781f08198f3738c7b565605b6fe3c338e629d62babf18a07e2e3797c9d5"
+    }
+  ]
+}

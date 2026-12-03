@@ -1,0 +1,42 @@
+{
+  "status": "director review cut; final creative acceptance pending",
+  "duration": 55,
+  "frames": 1320,
+  "size": [
+    1600,
+    900
+  ],
+  "fps": 24,
+  "full_decode": "passed",
+  "encoded_aac_matches_reference_mix": true,
+  "voice_mix": "all eight original recordings retain exact PCM at -1dB; no rate/pitch/speed modification",
+  "source_voice_sha256": {
+    "dino-arrival": "56e208e557347033acb603cf3fa0442e21af43696625cc45f0874f6e1c6e680d",
+    "nurse-greeting": "0cd032c519277cf388d6f2eb124a22124b0aad3002a561eb6988e7a37d2f0c9a",
+    "dino-identifies": "29be911f03bec14afc7ddb39370260c6f3fe2b6e0d7015736580b98819925a07",
+    "nurse-card": "5eddc7b23d78dbaf1ba2e46464062297fd2e3d0b3c49b704be484aa76f6e5656",
+    "dino-question": "f71810eadc959ad13904acea427f0560fc7867f97fcfece339ac7266758453a5",
+    "nurse-rechecks": "a67e2f5e68482eb4a5ad6481aa32bb74aca3d1a900c83096e5c76ada79f82a43",
+    "dino-relief": "8305f7415f7140d82d54e9c7319abf03b13a7dbed220adc534b659c8fa5aef02",
+    "fox-waiting": "b41714e1e99f90756f679e59157dc1db1da7180faf4b7eea23247dcfd5c7182b"
+  },
+  "quiet_comparison_seconds": [
+    19,
+    27
+  ],
+  "corrected_card_hold_seconds": [
+    38.4,
+    42.3
+  ],
+  "silent_tail_seconds": [
+    49.2,
+    55
+  ],
+  "unoccupied_pcm_samples_all_zero": true,
+  "peak_pcm": 29205,
+  "geometry_samples": 306,
+  "minimum_jacobian": 0.9308276176452637,
+  "movie_sha256": "3c9edc2880a0dbb89e10fd67a5e96c5dc771686faaf763bd21c463d1f79f8c03",
+  "browser_playback": "Not performed: Chromium binary missing; frame sequences and final encoded samples inspected instead.",
+  "limitations": "Limited 2.5D source-image animation with intentional cuts between key poses. Full reconstructed eyelid blinks omitted after visual QA. Final direction approval belongs to director."
+}

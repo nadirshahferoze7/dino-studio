@@ -113,3 +113,6 @@ Final v3/v4 source, prerecorded movies, timing/performance manifests, evidence a
 ## Dialogue storyboard v1
 
 Ten selected full-scene PNG candidates, two superseded prop-continuity variants, exact dialogue/action JSON, prompts, PDF and PDF builder are in studies/clinic-mixup/storyboard-v1. Hashes and visual/layout checks are recorded in qa.json. Existing approved artwork and recordings are unchanged. Director review is pending before animation.
+
+## Clinic film-v2 review source
+studies/clinic-mixup/film-v2 retains the55-second MP4,22 connected mattes, clean room plate, matching muzzle atlas/acknowledgement patch, editable renderer/timing/captions, runtime versions, QA evidence and meaningful rejected tests. Exact accepted storyboard frames and original audio/timings are reused by existing path. All four delivered outputs, including the original source ZIP, are recovered from hash-checked recipes in archives/clinic-exports/artifacts.json; archive-only text entries are in archives/clinic-film-v2-export. Director authorized this Git backup; new film creative approval remains pending. Canonical reference images/voice unchanged.

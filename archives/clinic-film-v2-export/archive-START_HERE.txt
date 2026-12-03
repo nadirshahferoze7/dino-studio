@@ -1,0 +1,6 @@
+DINO clinic scene v2 - 55-second animated director review.
+Open studies/clinic-mixup/film-v2/review.html to watch the included MP4.
+Read that folder's README.md, QA.md and DEPENDENCIES.txt.
+Rebuild with python3 studies/clinic-mixup/film-v2/build.py after installing the listed free runtime dependencies.
+All selected storyboard PNGs, original WAVs, timing, captions, production layers and editable code are included.
+Git backup of the new film is pending destination authorization, as documented in QA.md.

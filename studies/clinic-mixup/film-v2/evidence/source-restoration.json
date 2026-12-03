@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "zip_crc": "passed",
+  "inventory_files": 145,
+  "comparison": "exact RGB SHA-256 match",
+  "frames": {
+    "33.3": "508d17f2f721a1a80a770662889dddedb24444de8f4c75464ed6b80340ae264a",
+    "46.1": "64e3c20d0de8604d598b23f983326249ea3dd86655b9aa63aa71c3ba6565b89d"
+  }
+}

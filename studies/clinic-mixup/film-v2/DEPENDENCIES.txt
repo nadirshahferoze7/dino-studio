@@ -1,0 +1,13 @@
+Tested production runtime:
+Python 3.12.16
+Pillow 13.0.0
+NumPy 2.3.5
+SciPy 1.17.0
+opencv-python-headless==4.11.0.86
+FFmpeg 7.1.5 with libx264 and AAC encoder
+DejaVu Sans regular and bold at /usr/share/fonts/truetype/dejavu/
+
+Use the original WAVs, timings and selected storyboard frames already supplied.
+No TTS model, remote inference, cloud credential, GPU or browser is needed to render.
+A browser or video player is needed to watch the MP4 or portable HTML normally.
+Other compatible versions may work, but are not claimed as tested.

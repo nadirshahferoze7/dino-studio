@@ -74,3 +74,20 @@ All 27 available clinic exports, original inputs and source boards can be restor
 ## Storyboard gate added by the director
 
 Before a full film, show a sample image for each dialogue, including the listener and the important silent beats. Put the exact existing dialogue and short action notes alongside the image. Check card design/ownership, wristband side and the order of discovery, acknowledgement and relief across the whole sequence. Static approval sets direction; it does not prove animation quality. The first ten-frame storyboard lives at studies/clinic-mixup/storyboard-v1. Its new poses and expressions await director review.
+
+## Storyboard-to-scene production
+
+- Treat each approved card as an acting intention and composition. Animate its connected source drawing over a stable room; use a cut for a major pose or prop change. Moving the entire room with the character reads as camera drift rather than acting.
+- Check a complete scene at final viewing size. Subpixel weight/breath motion can vanish at wide framing; the visible head response should inherit pelvis/torso/neck movement while feet remain planted. Keep label-reading close-ups much quieter.
+- Close the mouth in silence. A neutral muzzle borrowed from another pose can leave pale seams, double lips and tongue remnants. A matching mouth-only edit of the exact source crop gives a better resting face. Preserve noses and the surrounding silhouette explicitly.
+- Smooth nearby phoneme cues into syllables; warp the opaque source opening geometrically. Do not switch every token to a different pose or pulse a translucent mouth over a closed lip.
+- Fit the lip as a continuous curve. Per-column dark-pixel minima can jump to a nostril/philtrum and make sharp spikes. Protect noses and inspect full aperture/rest/speech strips, particularly on a fox's dark muzzle.
+- A matte can look plausible at thumbnail scale but punch holes through card text, badge or a dark eye. Inspect the final composited foreground at native size; preserve those interior regions as definite foreground.
+- Listener reactions need a clear sequence: attention, comprehension, acknowledgement, then action. A short nurse close-up on “Thanks for speaking up” lets the reassurance precede the downward recheck.
+- Readable identity comparisons are story beats. Preserve the full-name/date mismatch, eight seconds of quiet comparison, a separate corrected match hold, and the corrected card through the final exchange.
+- A complete technical decode, body topology checks and frame-sequence inspection provide evidence, but do not equal normal-speed player inspection or director approval. Report exactly which checks were possible.
+
+The accepted storyboard is production direction for film v2. A voiced, user-advanced panel experience remains a future **narrated interactive comic**. Film v2 is a new director review cut, not automatically an accepted master.
+
+### Eye reconstruction gate
+The first partial-lid overlay passed static thumbnails but made a horizontal bar across Dino's eye at blink apex. Inspect consecutive enlarged frames, including the maximum closure, before full encoding. For this limited 2.5D cut retain the accepted source contours and bounded gaze rather than claiming a full blink rig. The rejected first encode and sequential evidence remain available; the final cut omits that painted-lid overlay.

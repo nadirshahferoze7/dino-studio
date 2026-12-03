@@ -1,0 +1,732 @@
+[
+  {
+    "path": "docs/ACTING_LESSONS_2026-12-03.md",
+    "bytes": 11639,
+    "sha256": "84d9a830e19286815811eeacdc15f1bc7a69700243f53b7224132e367e199f89"
+  },
+  {
+    "path": "docs/CHARACTER_BIBLE.md",
+    "bytes": 1583,
+    "sha256": "3d4ac3277a6d886f703419d1395f82666550e37c9bda7d28f23748b273704305"
+  },
+  {
+    "path": "docs/VOICE_BIBLE.md",
+    "bytes": 7316,
+    "sha256": "3edc5d72c08ddd3d805ecfdc93a914b7a793ebf4a1de5a4c8992747a5e86500f"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/dino-arrival.wav",
+    "bytes": 104444,
+    "sha256": "56e208e557347033acb603cf3fa0442e21af43696625cc45f0874f6e1c6e680d"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/dino-identifies.wav",
+    "bytes": 210044,
+    "sha256": "29be911f03bec14afc7ddb39370260c6f3fe2b6e0d7015736580b98819925a07"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/dino-question.wav",
+    "bytes": 226844,
+    "sha256": "f71810eadc959ad13904acea427f0560fc7867f97fcfece339ac7266758453a5"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/dino-relief.wav",
+    "bytes": 99644,
+    "sha256": "8305f7415f7140d82d54e9c7319abf03b13a7dbed220adc534b659c8fa5aef02"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/fox-waiting.wav",
+    "bytes": 174044,
+    "sha256": "b41714e1e99f90756f679e59157dc1db1da7180faf4b7eea23247dcfd5c7182b"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/nurse-card.wav",
+    "bytes": 112844,
+    "sha256": "5eddc7b23d78dbaf1ba2e46464062297fd2e3d0b3c49b704be484aa76f6e5656"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/nurse-greeting.wav",
+    "bytes": 171644,
+    "sha256": "0cd032c519277cf388d6f2eb124a22124b0aad3002a561eb6988e7a37d2f0c9a"
+  },
+  {
+    "path": "studies/clinic-mixup/audio/nurse-rechecks.wav",
+    "bytes": 260444,
+    "sha256": "a67e2f5e68482eb4a5ad6481aa32bb74aca3d1a900c83096e5c76ada79f82a43"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v1/scene-list.json",
+    "bytes": 6501,
+    "sha256": "06896e7005e2ba37795c659a98a36119d793c86c8461795798256b4b6d0799f6"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/.gitignore",
+    "bytes": 30,
+    "sha256": "61a67bca6155cd886d9d3d2dac182dcc95804160f2eadd870b2ee6716a0d4beb"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/DEPENDENCIES.txt",
+    "bytes": 537,
+    "sha256": "492a91d2a735282c96474452e1032c45f922af8b2e43c7737ea46f3b5f1af37b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.mp4",
+    "bytes": 7653170,
+    "sha256": "3c9edc2880a0dbb89e10fd67a5e96c5dc771686faaf763bd21c463d1f79f8c03"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.srt",
+    "bytes": 887,
+    "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/PRODUCTION_PLAN.md",
+    "bytes": 1655,
+    "sha256": "1e49662ea981ba8da539b888a23d8d7a033e8efdce358dde7b08387f066c8c1c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/QA.md",
+    "bytes": 3659,
+    "sha256": "f78d10f4a5c1a6473548cd54c3c0002233cb1e0980d866b3f4e05d8637667e36"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/README.md",
+    "bytes": 3212,
+    "sha256": "b8116ae852bc3f302046c5f3ce445b24e1107396541b08d5f0aab9b46219e608"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/clinic-clean-plate.png",
+    "bytes": 1918498,
+    "sha256": "e029948d2b923b6a0570cc48805be22e63a2919e73bac1acc374b8918f679b9a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/inventory.json",
+    "bytes": 4871,
+    "sha256": "8d2ccf60e194a379d20af486f35ad15c152c07c84e886c6d44297ce65939fc99"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/01-dino.png",
+    "bytes": 534151,
+    "sha256": "e39c3b43bd38c202046e5fe4177a87cff0331de406244cc7cbbcc5b3a51f431a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/01-fox.png",
+    "bytes": 187635,
+    "sha256": "191d1e389fa95f565faef62adf1722e28b1480006697dbab8491ba57462a024f"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/01-nurse.png",
+    "bytes": 316260,
+    "sha256": "072371920cf35df8da3fc62627d68c97f9d834b7628765c2e24e9f7e484d7bce"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/02-dino.png",
+    "bytes": 577548,
+    "sha256": "d2aac5e0e0192e92634ec884deee707e0a393b07b816ea047708c9e2c17bfd53"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/02-nurse.png",
+    "bytes": 467348,
+    "sha256": "09405ef5de4b0c11312a51c03e98a13d0dfa3704fc8e730e39a2d66c974a758c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/03-dino.png",
+    "bytes": 580751,
+    "sha256": "4f3159a85ea1c99044fab29afdc24be2144c57a5450230040fc95484001594ce"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/03-nurse.png",
+    "bytes": 340457,
+    "sha256": "f33380c3678497d3198bd1dfe92754085cff9d7b74af7a15b0860f711d187810"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/04-dino.png",
+    "bytes": 459125,
+    "sha256": "583f5bc65976e5530c3bc7b594e735557ea96b97fe92f4713ece7a5c13d9bde8"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/04-nurse.png",
+    "bytes": 440225,
+    "sha256": "e4643dd3305ed2930625f9a29ca71a4aa7526496d384705f0eca929b7478abb5"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/05-dino.png",
+    "bytes": 1022120,
+    "sha256": "5ce0137a2949a975fbb27f9c48656102e08369283daa607752a87975134e2f97"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/05-nurse.png",
+    "bytes": 1081325,
+    "sha256": "a43a85e47f0550d1d47176d5beee683993fd521346dc9dd4280b35fc6a3ec7ec"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/06-dino.png",
+    "bytes": 591636,
+    "sha256": "87d0a6b41df9c27ac71be456f0ad180000285590c9da17753eb29682fb7465c5"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/06-nurse.png",
+    "bytes": 414280,
+    "sha256": "49ec792ee4e8b314c2b5ccb0bbfd34590ce967b95457e5ca76a37f3a349c62d0"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/07-dino.png",
+    "bytes": 585015,
+    "sha256": "0c8543241e55c585f039340075d7efe06aca0814454728be255e5eb671221c01"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/07-nurse.png",
+    "bytes": 402737,
+    "sha256": "c34306a6b3e3d654da31704add12b5be2204a2599b1612400c4c2a9b480b0e4d"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/08-dino.png",
+    "bytes": 989067,
+    "sha256": "fd4ea5f05a0e3ae5dbd23b65036a2d4fd71b974f184c18c0bdcd54410097915a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/08-nurse.png",
+    "bytes": 1032370,
+    "sha256": "58d5ea59bc6fa96bb71e4eaa5882022cfa1864c8a6275a98735f6c8628b6c68c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/09-dino.png",
+    "bytes": 598578,
+    "sha256": "3c9bec7bc509a0ab4b7f3b0299015cd29c2482ab727605e4eee9e4305f4c820f"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/09-nurse.png",
+    "bytes": 335512,
+    "sha256": "40d0f6d96e92a50bb4b90f26aab49930260d6ae8d09c984d0f5d41a26485efd2"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/10-dino.png",
+    "bytes": 565898,
+    "sha256": "d82547659bf3d6cb13c319e7e9d0625eb389e63e2ace612fd763c9a6bcc13578"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/10-fox.png",
+    "bytes": 200659,
+    "sha256": "a63f44283ce73be285115c69ad8fd2425f307d2c86a3aba85e40ab394a799ccf"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers/10-nurse.png",
+    "bytes": 335761,
+    "sha256": "c7ceb397184a5fb4bfe3cdc4bffb25d53e390289f43f230a4ef14c1f81bf7899"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/layers.json",
+    "bytes": 5079,
+    "sha256": "bea37d0fa72391c00881038a0272d5c19625712a4cda18b20054f0507b95f202"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-closed.png",
+    "bytes": 1601028,
+    "sha256": "2bfb7afe9e039eabe27870bd75f3986d99ebe17b554521f36087a5aa00e5dca7"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-map.json",
+    "bytes": 1476,
+    "sha256": "b414bced224256ec875fe03e5de02dbde838379541ac36157fde2ad07f2d2fcc"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-open.png",
+    "bytes": 918854,
+    "sha256": "654ba0795b2cabaaa3d7c1aee5dc85109cdf6b613aa18bea4922d29c2740e91a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/nurse-ack-open.png",
+    "bytes": 1601286,
+    "sha256": "ff3216bce0d12d45672339b687d91fd4cf78fdb0cf500f1d05742c1bb3d6cd0d"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/assets/nurse-ack-rest-reference.png",
+    "bytes": 295680,
+    "sha256": "22a07781f08198f3738c7b565605b6fe3c338e629d62babf18a07e2e3797c9d5"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/build.py",
+    "bytes": 13816,
+    "sha256": "3460baee6978f0d118715691a10c412f12df66ce7f6d80fe9381f6eb3a7ea35e"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/check_motion.py",
+    "bytes": 3280,
+    "sha256": "dfe38a5acdb40c5cdef882d6c096f94355f8d934e2f839d24267594810799116"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/dialogue.wav",
+    "bytes": 2640044,
+    "sha256": "f9421d3e11824142b918e381ceea56efb166094b353e48ce7a6dc6ef62e094a8"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/all-layer-review.jpg",
+    "bytes": 652311,
+    "sha256": "7026d83f95df4fb37523bb911a88e364e9782110b12af94aaf874af6eb9bb33a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/dino-face-grid.jpg",
+    "bytes": 359235,
+    "sha256": "37fa1610d26074d1589b991b2c4e29dd69f57b75c9e302d4d3d8ac1c953f890c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/dino-mouth-audit.jpg",
+    "bytes": 131717,
+    "sha256": "d7c160411c3784607221ad730e8e5e905af0675c0f0e79c7f0df5450a50f6d21"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-01.50.jpg",
+    "bytes": 262260,
+    "sha256": "32f377f824afbb22c9e422c74cf4bdf6fdf75b7c263951ed171629a806ee50d7"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-04.15.jpg",
+    "bytes": 262075,
+    "sha256": "9d6ebec917adc65df8f35358219fd203d4b36101c45fcc3f8b4483e2941a423a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-07.70.jpg",
+    "bytes": 263785,
+    "sha256": "28657c8a296c2e413ae691639615dbbaab1bad084448162f85ade24daeb67a05"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-11.60.jpg",
+    "bytes": 259677,
+    "sha256": "db28e6c52cd5b73deb61f6edc33cb4370ebdf275b57be436a29f66ae7f32b44e"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-14.00.jpg",
+    "bytes": 260822,
+    "sha256": "a16f25251d14d20f1421ca398bff4ff580108361b70c30669bb6f59596d4a964"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-16.70.jpg",
+    "bytes": 265527,
+    "sha256": "f557ed2b8e8d72529b30822a98fcd759289883539455aca798e8c782597dcb26"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-20.50.jpg",
+    "bytes": 273037,
+    "sha256": "cecdc81792c8e15bd638cd7cba1bdfa2d2bfb1d86dc40ec2065476d97dd6e9b5"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-23.20.jpg",
+    "bytes": 272529,
+    "sha256": "5ec3b27a0bcefac481b0a4d43c54461f98fbf1d2d47f8dddf0fd8df88416e047"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-28.80.jpg",
+    "bytes": 268507,
+    "sha256": "f0961e01793674e567d5aa5f0c9a64c3ceec0ff4b643c931b00b56c106918b0b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-31.00.jpg",
+    "bytes": 267235,
+    "sha256": "6e3b77ede2af785184ad51b2ec6f0a8c1490c4e23d4ab9c18a8a5df467cd7c9d"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-33.30.jpg",
+    "bytes": 164163,
+    "sha256": "116b1ab2fc63faee8dc48b42cc57337edb16e58b3176ec0eb62cc2749d2d819c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-35.80.jpg",
+    "bytes": 265039,
+    "sha256": "a0a2ae841390a9f0fddba567a4b7d53fc4fef662d1c58c02aff287545af52e76"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-39.60.jpg",
+    "bytes": 261358,
+    "sha256": "5caec2ccc2f6aacb7ab46ef17d7ff93fe36f8c9ce712721cd2fa8fe8a6cb77c4"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-43.40.jpg",
+    "bytes": 262745,
+    "sha256": "e7dd42485693486ef3284c4db7aa6ca8e3b390edb0d446e8b4c6b853c7a700da"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-46.50.jpg",
+    "bytes": 257761,
+    "sha256": "1f2c6f5cb525cc26513529575e71d198e67cbb09bec6cb03ae511a5ae0855bbb"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-49.80.jpg",
+    "bytes": 259111,
+    "sha256": "25843d6fd9e8fda79ccda2428224bde137f7ebe627e763bc7b7df9063df141f9"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-54.80.jpg",
+    "bytes": 257958,
+    "sha256": "931edcc06edad886a93de7fee60ab406964311ec068642e2ef44ae02c4c51e38"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/encoded-contact-sheet.jpg",
+    "bytes": 739036,
+    "sha256": "6e04d482fded53d189043dacf48671f767258256038bed0ae0b02363dd4b7139"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/face-aperture-review.jpg",
+    "bytes": 531493,
+    "sha256": "3915687e6649263490b6e2d84a106d3351e647f31e570cc3d7118707762e3a91"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/film-contact-sheet.jpg",
+    "bytes": 751210,
+    "sha256": "8e8307a97a521f223e1cbda46237078bb178525146075b9c85fc05a9297af02b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/fox-face-grid.jpg",
+    "bytes": 306084,
+    "sha256": "7a22015b9ac70ab299439db06ab8585ffdc3db09aed3f5f9b4cb63b846194e54"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/fox-mouth-audit.jpg",
+    "bytes": 40904,
+    "sha256": "6e4d97fa768fcf6da284a7f983380b721fc15ae7212037e726e6363daf617722"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/fox-speech-sequence.jpg",
+    "bytes": 132937,
+    "sha256": "11b5dbad4297564d3b15dad1b50a4390a89601e6c3e1ccd8f4029e1240121275"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-01.50.jpg",
+    "bytes": 425674,
+    "sha256": "fc43cf56f165dc9fdb1e302cb613a174b5e3858149dcf88230cb5c32b3206c2c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-04.15.jpg",
+    "bytes": 426826,
+    "sha256": "263d981c848f03ac92a2d4b9024eeddcb635695bb9b7ee16b7c067fabc2d1fd7"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-07.70.jpg",
+    "bytes": 428530,
+    "sha256": "05766cfdf85d35ee076be5b097b7053cc6ff0c8fbe5609bf517fbffa38215fc7"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-11.60.jpg",
+    "bytes": 423915,
+    "sha256": "7139a2e569fdacbee2103ff9136f83962047cdee4d1bc823315b15866e0f8435"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-14.00.jpg",
+    "bytes": 425706,
+    "sha256": "b52794507a5513179c9b37863e3e50649b0892c5537e0fd9fc9b72a6cd745042"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-16.70.jpg",
+    "bytes": 430164,
+    "sha256": "162e3c0de93a117346fd28f318dbca3bfca6d600acc5bd3477959903e0c78a22"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-20.50.jpg",
+    "bytes": 450762,
+    "sha256": "ead8f0bdde406dae55f593cbbc952cba161191ebe7e4d73951282414d78dbb8d"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-23.20.jpg",
+    "bytes": 450626,
+    "sha256": "7c56e01f53aab3534535ddfcd265d7221aaf46a4372f1ffe40b3bdb79a375dd9"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-28.80.jpg",
+    "bytes": 433967,
+    "sha256": "9e426940298ee91e5db159c96b0b34dfa74459b277dfaa82b88f90ca4315d841"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-31.00.jpg",
+    "bytes": 432001,
+    "sha256": "f1fae6bd0a1f79d58ea683cd6777f92ca7add3ef2181b9a9869851eb83a1129a"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-33.30.jpg",
+    "bytes": 309321,
+    "sha256": "cbe684d6ea347060f5e24df85f311af41e7ed389e5030efef9432e71dfaf8308"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-35.80.jpg",
+    "bytes": 428783,
+    "sha256": "2252040891a6c8b914ffa008f8de1f5104d41136ff315abffa4cb7861295a59c"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-39.60.jpg",
+    "bytes": 437736,
+    "sha256": "ad45951cae067a78e40f26ce586f909297957aad275ef98f9f41c2106f4539ee"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-43.40.jpg",
+    "bytes": 429471,
+    "sha256": "3a3a5341891813f02685f487a9c75f5dbb2e28493e80b988418b684afc67e93b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-46.50.jpg",
+    "bytes": 421902,
+    "sha256": "440a29db8f192d1b40cda58773f2a3f2f9bbb79c9fcde841b3e039697d3a6ad9"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-49.80.jpg",
+    "bytes": 423492,
+    "sha256": "ef8551a41524ad9a20f30f7142c60fd05db52490d3c912682557c4a82b5ed812"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/frame-54.80.jpg",
+    "bytes": 420672,
+    "sha256": "50c0b5590162c243a5e5bab4827ea5d095e90cd6b72dd87e0f33d5e319a414cc"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/geometry-verification.json",
+    "bytes": 8653,
+    "sha256": "ad51711a8a16b3f7b1db247284db564e2c107b39378f06039739e620ff02bf4b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-01.jpg",
+    "bytes": 167753,
+    "sha256": "ad34f261b8dfab8f9002281e64347d0ff96486e2d57867801eeeedcd962d3167"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-02.jpg",
+    "bytes": 167211,
+    "sha256": "ee4c7b68d837127af553fb3da5be298678cd606f77651f129ae86487fb3ddc05"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-03.jpg",
+    "bytes": 166821,
+    "sha256": "908695310f7f46e27f1294720e00427aa00feb4b84fdedc7828ffe7939bfe9fb"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-04.jpg",
+    "bytes": 168072,
+    "sha256": "ba0a6f43313c4523b8a786baa7a79dd3c71955e8169673449e5314dcb90e428f"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-05.jpg",
+    "bytes": 169991,
+    "sha256": "223086ed9ead0f60747bdb4f03a18147a9aa530e2363b71d425ddedb12c3aca5"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-06.jpg",
+    "bytes": 169049,
+    "sha256": "ac69f0264b80fb2a3e748c645a5d47d900b709c2bef3c00b50f454513a8b6649"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-07.jpg",
+    "bytes": 166881,
+    "sha256": "a67d3d0e4e30b139971f8f62fcfa1f6b57321b17ac0007746a87c931e7a41215"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-08.jpg",
+    "bytes": 168323,
+    "sha256": "7aa84dac90e2d09abb964484850cfc8814f4a78b0b542908987a48be2e1490ac"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-09.jpg",
+    "bytes": 168061,
+    "sha256": "e3d68485cb549b8ccb6edd348f2088acf1480635720ba54e501e908bbd3c8f44"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/layers-10.jpg",
+    "bytes": 166746,
+    "sha256": "775882e32477015bab235971c716315acbd7007a99fe9634ccae4806c3c544f1"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/nurse-4-lowerface.jpg",
+    "bytes": 25068,
+    "sha256": "c9c96cbbc3293fe175fc465bdabc205f12df5ef9476e41d5831bb39261ad542d"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/nurse-7-lowerface.jpg",
+    "bytes": 23027,
+    "sha256": "2c2532ae577fe9721269d10a7ed6612aae8d5ee3da73bcf7efd776608659b31f"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/nurse-face-grid.jpg",
+    "bytes": 328410,
+    "sha256": "d972d43ad5b022ff49744880bda5044354f878c50c42586710029997ab6db970"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/nurse-mouth-audit.jpg",
+    "bytes": 131209,
+    "sha256": "58f396ccb6955fcf01463dc4e5cc8fb938f9b55175e864ff1247990f2e518596"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/sequence-face-check.jpg",
+    "bytes": 297705,
+    "sha256": "8f9fd8c6607b6dcb330609c417bd6309a535128dfdee4eec995c2f840aa61108"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/source-restoration.json",
+    "bytes": 295,
+    "sha256": "a004183dbd26897addde44321305aa0e02cb3b57c92d9d12570d53f876bb1ba6"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/evidence/verification.json",
+    "bytes": 1781,
+    "sha256": "335e6ab65f1664e9b8ccc46d1cc40f3c9743eac7571e3fb0cf619c1d01f52f31"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/export_source.py",
+    "bytes": 2588,
+    "sha256": "9bdedde34406d852cc4ef9c6e66849112851ba21496363828faf898bc984a9a1"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/face_controls.py",
+    "bytes": 7749,
+    "sha256": "3ac7010b09537a249467ec264e9394e914ef52ae1d86cb0418481d5d7100e994"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/package.py",
+    "bytes": 4562,
+    "sha256": "f514ed102c0a1d14ecc816f48e54282616107384962ba29ad79ed9c0e404df35"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/performance.json",
+    "bytes": 5730,
+    "sha256": "e9fb4113b66b1b1f1f9915fcce1cb14cb00cc8d3176e98f61407eca2286be7d7"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/prepare_layers.py",
+    "bytes": 4938,
+    "sha256": "6a4b834431a3820caf3f0e6b821f3986de229111dd83c0b8111c05cdb5cc9fbc"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/README.md",
+    "bytes": 1187,
+    "sha256": "9d82337a50b5e42cf258e95edc1fa996635aa24128cdcca091c7b6b8b62c9638"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/cross-pose-face-controls.py",
+    "bytes": 6052,
+    "sha256": "b0dae0ec421cc0684ceb876a2bf0edc8a16d3dcdd3e328ef130233d835c41e5b"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/cross-pose-mouth-seams.jpg",
+    "bytes": 429264,
+    "sha256": "e9eed818f44ccbbb480a1359f8dd41e40b45da5df9e67d958f2e756f6f4b40ff"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/first-pass-source-build.py",
+    "bytes": 14091,
+    "sha256": "7754f48fb5cc745f14072933b58564eaeee586f57a9d30f0e31c7015727e899f"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/first-pass-subtle-body.mp4",
+    "bytes": 6725752,
+    "sha256": "13ab463eacf3061d08ee97862fd2cf6641eb2809f34e4563a95412008f414ca6"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/rejected/painted-lid-sequence.jpg",
+    "bytes": 297546,
+    "sha256": "db1375bc7fae3e27e39b959a352a8430e329e26c3062cac2a50452266aae3ebe"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/review.html",
+    "bytes": 730,
+    "sha256": "3dd30f94c1b5065b3743130e0d20498c66bd725e88875e0c40beb25df0fe95e3"
+  },
+  {
+    "path": "studies/clinic-mixup/film-v2/runtime-versions.json",
+    "bytes": 157,
+    "sha256": "2e09ba3f4913b6f73380b26e7ed2ecffde3f3004aee0c6c821dc423272aa3cd0"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/APPROVAL.md",
+    "bytes": 547,
+    "sha256": "2290f6743912520b42642ab328f043eb5995ddbc5353f66a42bb3566401991f1"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png",
+    "bytes": 2006274,
+    "sha256": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/02-nurse-greeting.png",
+    "bytes": 1938993,
+    "sha256": "1eb426466a7322a6724d7de0ab624a5a372264c774557684dec2ebe5f616779c"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/03-dino-identifies.png",
+    "bytes": 1935031,
+    "sha256": "78c27f7e2a182129d67dfa97b96077aa8a64943ed177faaeb64a4907a95bc075"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/04-nurse-card.png",
+    "bytes": 1962351,
+    "sha256": "2e3e4125e374f31676f1ca43d25e09658426ff9f737a619a875de006be9c1fbe"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png",
+    "bytes": 2160361,
+    "sha256": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/06-dino-question.png",
+    "bytes": 1979091,
+    "sha256": "29034f1c98bd914646b6dc5d61293ddbd9c59e045d067153ed3eb69b1bac340c"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/07-nurse-rechecks.png",
+    "bytes": 1986770,
+    "sha256": "4426772c1890e58788863e60c7d2e90602f1702e18d002db487ac3d4bfdfa277"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png",
+    "bytes": 2067302,
+    "sha256": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/09-dino-relief.png",
+    "bytes": 1997550,
+    "sha256": "38eb8e462e6b6c9522a8846e421951d138377cbf684509ccf9c45bbf98ab7491"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png",
+    "bytes": 1937582,
+    "sha256": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29"
+  },
+  {
+    "path": "studies/clinic-mixup/storyboard-v1/storyboard.json",
+    "bytes": 6087,
+    "sha256": "8f5243f6bf2f46a39c6502fa42a5e1dc591080e47751cb3f132ed8c56a51aed1"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/dino-arrival.json",
+    "bytes": 3533,
+    "sha256": "3a42b07b189c42c57b7d3a4415c4ad94b842fa6e44d4303ca86bf295d55b893e"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/dino-identifies.json",
+    "bytes": 7126,
+    "sha256": "b9efdf1bc46d4c9177ccb31478710bfc0f5639cbd4dc3f71549876a7b935b77c"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/dino-question.json",
+    "bytes": 8282,
+    "sha256": "9dc6ca794f0c2237af9b591dedef1a31b164e3e508908e48cde632189b37d30b"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/dino-relief.json",
+    "bytes": 2980,
+    "sha256": "a5ac38b4eb654af72ad173b1c44577e73d8d33f0670098a5e374fad9bbc68b90"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/fox-waiting.json",
+    "bytes": 5935,
+    "sha256": "9fc86005332d7a7b8aa032f66b8150e898f13e2519525c9396f60d5c300958ba"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/nurse-card.json",
+    "bytes": 4502,
+    "sha256": "af771ce497621c974231535648c0547c203dce6f0e56b81ccdf3da3c3f1f6177"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/nurse-greeting.json",
+    "bytes": 6572,
+    "sha256": "64c5e80c1432940fc39473df6a0629812d59542429db838396245051447d4fb3"
+  },
+  {
+    "path": "studies/clinic-mixup/timing/nurse-rechecks.json",
+    "bytes": 10571,
+    "sha256": "e863f3ed0a3c15ffd14a177fb20e0d22bbc7fdb2bfbc1010d634557ed42ce188"
+  }
+]

@@ -5540,6 +5540,1084 @@
       "sha256": "6d0972f7f69e8443e9cd7f2dc35624e3ea19d48ae66bdfec8cb6fc780ba742ac",
       "method": "copy",
       "source": "studies/clinic-mixup/clinic-voice-preview.mp3"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Scene_v2.mp4",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.mp4",
+      "size_bytes": 7653170,
+      "sha256": "3c9edc2880a0dbb89e10fd67a5e96c5dc771686faaf763bd21c463d1f79f8c03"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Scene_v2.srt",
+      "method": "copy",
+      "source": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.srt",
+      "size_bytes": 887,
+      "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Scene_v2.html",
+      "method": "segments",
+      "segments": [
+        {
+          "text": "<!doctype html><html lang=\"en\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Dino \u2014 Clinic scene v2</title><style>body{margin:0;background:#102e26;color:#fff4da;font:18px system-ui}main{max-width:1200px;margin:36px auto;padding:20px}h1{font-size:26px}video{width:100%;border-radius:16px;background:#000}p{color:#d1dfd1}a{color:#f4cf8a}</style><main><h1>Dino spots the clinic mix-up</h1><p>55-second animated scene \u00b7 director review v2</p><video controls playsinline preload=\"metadata\" src=\"data:video/mp4;base64,"
+        },
+        {
+          "base64_source": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.mp4"
+        },
+        {
+          "text": "\"></video><p>Watch the quiet comparison, Dino\u2019s speak-up, and the nurse\u2019s response. <a download=\"Dino_Clinic_Scene_v2.srt\" href=\"data:application/x-subrip;base64,MQowMDowMDowMyw0MzQgLS0+IDAwOjAwOjA1LDMyNQpEaW5vOiBJJ20gaGVyZSBmb3IgbXkgY2hlY2t1cC4KCjIKMDA6MDA6MDYsNDU2IC0tPiAwMDowMDowOSw3NzUKTnVyc2U6IEhlbGxvLCBEaW5vLiBDYW4geW91IHRlbGwgbWUgeW91ciBuYW1lIGFuZCBiaXJ0aGRheT8KCjMKMDA6MDA6MTEsMDA1IC0tPiAwMDowMDoxMiw4MjcKRGlubzogTXkgbmFtZSBpcyBEaW5vIEFsZGVyLgoKNAowMDowMDoxMiw4MjcgLS0+IDAwOjAwOjE1LDA3NQpEaW5vOiBNeSBiaXJ0aGRheSBpcyBKdW5lIHR3ZWxmdGguCgo1CjAwOjAwOjE2LDEyMyAtLT4gMDA6MDA6MTgsMjAwCk51cnNlOiBUaGFua3MuIExldCBtZSBjaGVjayB5b3VyIGNhcmQuCgo2CjAwOjAwOjI3LDUyNyAtLT4gMDA6MDA6MjksOTk1CkRpbm86IFdhaXQuIFRoYXQgY2FyZCBzYXlzIEp1bmUgdHdlbnR5LWZpcnN0LgoKNwowMDowMDoyOSw5OTUgLS0+IDAwOjAwOjMxLDkyNQpEaW5vOiBNaW5lIHNheXMgSnVuZSB0d2VsZnRoLgoKOAowMDowMDozMiw4MTggLS0+IDAwOjAwOjM0LDM1NwpOdXJzZTogVGhhbmtzIGZvciBzcGVha2luZyB1cC4KCjkKMDA6MDA6MzQsMzU3IC0tPiAwMDowMDozNiw2OTcKTnVyc2U6IFRoaXMgY2FyZCBiZWxvbmdzIHRvIGFub3RoZXIgcGF0aWVudC4KCjEwCjAwOjAwOjM2LDY5NyAtLT4gMDA6MDA6MzcsOTc1Ck51cnNlOiBMZXQgbWUgZ2V0IHlvdXJzLgoKMTEKMDA6MDA6NDIsODQ0IC0tPiAwMDowMDo0NCw2MjUKRGlubzogSSdtIGdsYWQgSSBhc2tlZC4KCjEyCjAwOjAwOjQ1LDQxMSAtLT4gMDA6MDA6NDYsNjQ5CkZveDogSGkuIEknbSBEaW5vIEFzaC4KCjEzCjAwOjAwOjQ2LDY0OSAtLT4gMDA6MDA6NDgsODc1CkZveDogSSdtIHdhaXRpbmcgZm9yIG15IGNoZWNrdXAgdG9vLgo=\">Editable captions</a></p></main></html>\n"
+        }
+      ],
+      "size_bytes": 10206185,
+      "sha256": "01dc606ad644f99afc6fd9d8fb3bde99dcea6d28af95f136fe173a98b2a5ab02"
+    },
+    {
+      "original_path": "deliverables/Dino_Clinic_Scene_v2_Source.zip",
+      "method": "zip_binary_segments",
+      "segments": [
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10OuklPghQAAHctAAAhAAAAZG9jcy9BQ1RJTkdfTEVTU09OU18yMDI2LTEyLTAzLm1k"
+        },
+        {
+          "deflate_source": "docs/ACTING_LESSONS_2026-12-03.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11+22jcjgMAAC8GAAAXAAAAZG9jcy9DSEFSQUNURVJfQklCTEUubWQ="
+        },
+        {
+          "deflate_source": "docs/CHARACTER_BIBLE.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11xyu4qLAwAAJQcAAATAAAAZG9jcy9WT0lDRV9CSUJMRS5tZA=="
+        },
+        {
+          "deflate_source": "docs/VOICE_BIBLE.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12IhUSEH/sAAPyXAQArAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1hcnJpdmFsLndhdg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-arrival.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13dxX1/BEgCAHw0AwAuAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1pZGVudGlmaWVzLndhdg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-identifies.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12x37nWXYICABx2AwAsAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1xdWVzdGlvbi53YXY="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-question.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10AndXO0OMAADyFAQAqAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1yZWxpZWYud2F2"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/dino-relief.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg1238SlVbuYBANynAgAqAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZm94LXdhaXRpbmcud2F2"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/fox-waiting.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13nNjPPpBwBAMy4AQApAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtY2FyZC53YXY="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-card.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13zCzimINEBAHyeAgAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtZ3JlZXRpbmcud2F2"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-greeting.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10jxWQrf+kCAFz5AwAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vbnVyc2UtcmVjaGVja3Mud2F2"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/audio/nurse-rechecks.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg110Ftu03QUAAGUZAAAsAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12MS9zY2VuZS1saXN0Lmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v1/scene-list.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12fSoJJHgAAAB4AAAAnAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi8uZ2l0aWdub3Jl"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/.gitignore",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12BCN+TdgEAABkCAAAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ERVBFTkRFTkNJRVMudHh0"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/DEPENDENCIES.txt",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11PittNsFJ0ADLHdAA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9EaW5vX0NsaW5pY19TY2VuZV92Mi5tcDQ="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.mp4",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13wvQgEogEAAHcDAAA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9EaW5vX0NsaW5pY19TY2VuZV92Mi5zcnQ="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/Dino_Clinic_Scene_v2.srt",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13VOcasggMAAHcGAAAvAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9QUk9EVUNUSU9OX1BMQU4ubWQ="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/PRODUCTION_PLAN.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg129stFRegcAAEsOAAAiAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9RQS5tZA=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/QA.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg134ZdqnnAYAAIwMAAAmAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9SRUFETUUubWQ="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/README.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13fG7B8HWEbACJGHQA6AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvY2xpbmljLWNsZWFuLXBsYXRlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/clinic-clean-plate.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12qLqL+cwYAAAcTAAAyAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvaW52ZW50b3J5Lmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/inventory.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13XjaF3LCcIAIcmCAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAxLWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/01-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg124miYFL90CAPPcAgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAxLWZveC5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/01-fox.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13X0P34yNMEAGTTBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAxLW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/01-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10e4LfewNAIAAzQCAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAyLWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/02-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11Nu5TRJSIHAJQhBwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAyLW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/02-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11QZrMAQ90IAI/cCAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAzLWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/03-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg138A25uUjIFAOkxBQA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAzLW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/03-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12VZqu8AQIHAHUBBwA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA0LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/04-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12SUhlhKLgGAKG3BgA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA0LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/04-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10Ib6WA45kPAKiYDwA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA1LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/05-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg120cMMHN4EQAO1/EAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA1LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/05-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10216F8zQcJABQHCQA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA2LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/06-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10b0MD2ylIGAEhSBgA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA2LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/06-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11WXVPY6+0IADftCAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA3LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/07-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10H7CNHriUGADElBgA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA3LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/07-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13KWYDgvBgPAIsXDwA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA4LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/08-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13HqlQx7cEPALLADwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA4LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/08-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10xddG86yIJADIiCQA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA5LWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/09-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg129BxnUAR8FAJgeBQA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA5LW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/09-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10bl0fLOaMIAIqiCAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzEwLWRpbm8ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/10-dino.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12ELc13FBADANMPAwA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzEwLWZveC5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/10-fox.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13T77Fj+h8FAJEfBQA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzEwLW51cnNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers/10-nurse.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10aBPmTaAIAANcTAAAvAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/layers.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg133R8gO5+cVAARuGAA7AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbXV6emxlLWF0bGFzLWNsb3NlZC5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-closed.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13u/T9zNgEAAMQFAAA5AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbXV6emxlLWF0bGFzLW1hcC5qc29u"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-map.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11Zhom9p/gNAEYFDgA5AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbXV6emxlLWF0bGFzLW9wZW4ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-open.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13+0RxJ6e0UAAZvGAA2AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbnVyc2UtYWNrLW9wZW4ucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/nurse-ack-open.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13L3FX1GoMEAACDBABAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbnVyc2UtYWNrLXJlc3QtcmVmZXJlbmNlLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/assets/nurse-ack-rest-reference.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13v/ctUOxkAAPg1AAAlAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9idWlsZC5weQ=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/build.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10gxLYu5QYAANAMAAAsAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9jaGVja19tb3Rpb24ucHk="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/check_motion.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10MxmSjaE4OAKxIKAApAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9kaWFsb2d1ZS53YXY="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/dialogue.wav",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13Q/YvzP7sJABf0CQA6AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9hbGwtbGF5ZXItcmV2aWV3LmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/all-layer-review.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10yQodXuVMFAEN7BQA4AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9kaW5vLWZhY2UtZ3JpZC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/dino-face-grid.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13CMenABsMBAIUCAgA6AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9kaW5vLW1vdXRoLWF1ZGl0LmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/dino-mouth-audit.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg107fcLcUP8DAHQABAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTAxLjUwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-01.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11j1kq4Kf8DALv/AwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTA0LjE1LmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-04.15.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10CUAkbmwQEAGkGBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTA3LjcwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-07.70.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12VQ0u04/UDAF32AwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTExLjYwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-11.60.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12qUJAjOPoDANb6AwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTE0LjAwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-14.00.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11CZ+d/XgwEADcNBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTE2LjcwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-16.70.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13jpYGzvCoEAI0qBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTIwLjUwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-20.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10tYDcGxygEAJEoBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTIzLjIwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-23.20.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12RmiBdrBcEANsYBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTI4LjgwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-28.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10hKs0tUhMEAOMTBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTMxLjAwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-31.00.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg105KZ/huX8CAEOBAgA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTMzLjMwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-33.30.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg106a8qtEgoEAE8LBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTM1LjgwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-35.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10JHjncMf0DAO78AwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTM5LjYwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-39.60.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10tKTopiwEEAFkCBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTQzLjQwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-43.40.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12RF+RKP+4DAOHuAwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTQ2LjUwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-46.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13ux14lBvQDACf0AwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTQ5LjgwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-49.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10bBH2aKO8DAKbvAwA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTU0LjgwLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-54.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10MrOgr2+0KANxGCwA/AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLWNvbnRhY3Qtc2hlZXQuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/encoded-contact-sheet.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12sqFxNYvoGACUcCAA+AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mYWNlLWFwZXJ0dXJlLXJldmlldy5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/face-aperture-review.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12NJ6ggzfMKAGp2CwA8AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9maWxtLWNvbnRhY3Qtc2hlZXQuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/film-contact-sheet.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12EoY2d+YMEAKSrBAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mb3gtZmFjZS1ncmlkLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/fox-face-grid.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12c7qZX6YgAAMifAAA5AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mb3gtbW91dGgtYXVkaXQuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/fox-mouth-audit.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13SvwzyNPUBAEkHAgA9AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mb3gtc3BlZWNoLXNlcXVlbmNlLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/fox-speech-sequence.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10pVXwl9nsGAMp+BgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0wMS41MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-01.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11IrkeIvoAGAEqDBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0wNC4xNS5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-04.15.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13C+BTQ/4MGAPKJBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0wNy43MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-07.70.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11Rto4vl3UGAOt3BgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0xMS42MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-11.60.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11O1PBDAXwGAOp+BgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0xNC4wMC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-14.00.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13M1HKKzYwGAFSQBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0xNi43MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-16.70.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10FcImCYeAGAMrgBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0yMC41MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-20.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13NtUPw4N8GAELgBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0yMy4yMC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-23.20.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11syxopBJsGAC+fBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0yOC44MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-28.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg120RtMbf5QGAIGXBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0zMS4wMC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-31.00.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12sUUK6orYEAEm4BAA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0zMy4zMC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-33.30.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg133ulEZGIcGAO+KBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0zNS44MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-35.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg139meCvTK0GAOitBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS0zOS42MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-39.60.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg128fAxruIoGAJ+NBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS00My40MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-43.40.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13Gz5yTom0GAA5wBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS00Ni41MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-46.50.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11IQ5gAdHQGAER2BgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS00OS44MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-49.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11BCy7GT2gGAEBrBgA1AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9mcmFtZS01NC44MC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/frame-54.80.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12Mky7fwgQAAM0hAABAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9nZW9tZXRyeS12ZXJpZmljYXRpb24uanNvbg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/geometry-verification.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10y1FVXO44CAEmPAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDEuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-01.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10Ulax/LowCACuNAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDIuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-02.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11erWivj4oCAKWLAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDMuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-03.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg116dJuViI8CAIiQAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDQuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-04.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13RbEMjkZcCAAeYAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDUuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-05.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11Kdy+1S5MCAFmUAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDYuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-06.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13ewfqNpYoCAOGLAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDcuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-07.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg121aqNCFJECAIORAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDguanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-08.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10jRSW3hI8CAH2QAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDkuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-09.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12QgHmwRooCAFqLAgAzAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMTAuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/layers-10.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10s+QWMRWAAAOxhAAA7AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9udXJzZS00LWxvd2VyZmFjZS5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/nurse-4-lowerface.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10lAhZCVVgAAPNZAAA7AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9udXJzZS03LWxvd2VyZmFjZS5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/nurse-7-lowerface.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12BNAmICs0EANoCBQA5AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9udXJzZS1mYWNlLWdyaWQuanBn"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/nurse-face-grid.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg118kPcKNbsBAIkAAgA7AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9udXJzZS1tb3V0aC1hdWRpdC5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/nurse-mouth-audit.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10WMUQd8D0EAOmKBAA9AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9zZXF1ZW5jZS1mYWNlLWNoZWNrLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/sequence-face-check.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12F5pCV1AAAACcBAAA9AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9zb3VyY2UtcmVzdG9yYXRpb24uanNvbg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/source-restoration.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg115DYL/GwQAAPUGAAA3AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS92ZXJpZmljYXRpb24uanNvbg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/evidence/verification.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg106ifY5OAUAABwKAAAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9leHBvcnRfc291cmNlLnB5"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/export_source.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11XjMV9Xw0AAEUeAAAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9mYWNlX2NvbnRyb2xzLnB5"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/face_controls.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13KGXtwvwgAANIRAAAnAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9wYWNrYWdlLnB5"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/package.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12PcYjEhQYAAGIWAAAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9wZXJmb3JtYW5jZS5qc29u"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/performance.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10zGh90IQkAAEoTAAAuAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9wcmVwYXJlX2xheWVycy5weQ=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/prepare_layers.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13IvhAEigIAAKMEAAAvAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9SRUFETUUubWQ="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/README.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10Q82dDCAsAAKQXAABBAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9jcm9zcy1wb3NlLWZhY2UtY29udHJvbHMucHk="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/cross-pose-face-controls.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12qkyvO+KgFANCMBgBAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9jcm9zcy1wb3NlLW1vdXRoLXNlYW1zLmpwZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/cross-pose-mouth-seams.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13+c8NbqRkAAAs3AABAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9maXJzdC1wYXNzLXNvdXJjZS1idWlsZC5weQ=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/first-pass-source-build.py",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10Vl6vagxxmAHigZgBAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9maXJzdC1wYXNzLXN1YnRsZS1ib2R5Lm1wNA=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/first-pass-subtle-body.mp4",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10iX1yfnz4EAEqKBAA+AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9wYWludGVkLWxpZC1zZXF1ZW5jZS5qcGc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/rejected/painted-lid-sequence.jpg",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11cZAaR3gEAANoCAAAoAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZXZpZXcuaHRtbA=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/review.html",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12LSxxOfAAAAJ0AAAAyAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ydW50aW1lLXZlcnNpb25zLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/film-v2/runtime-versions.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10vdDbJQQEAACMCAAAuAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9BUFBST1ZBTC5tZA=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/APPROVAL.md",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10tcWsyYCYdAAKdHgA9AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDEtZGluby1hcnJpdmFsLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10D7oapFf8bADGWHQA/AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDItbnVyc2UtZ3JlZXRpbmcucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/02-nurse-greeting.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11nw656kOwbALeGHQBAAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDMtZGluby1pZGVudGlmaWVzLnBuZw=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/03-dino-identifies.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg125QVNbd2ccAG/xHQA7AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDQtbnVyc2UtY2FyZC5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/04-nurse-card.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg1221ATNtOMfAOn2IABBAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDUtcXVpZXQtY29tcGFyaXNvbi5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13JqrGkMrgcANMyHgA+AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDYtZGluby1xdWVzdGlvbi5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/06-dino-question.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12dhS/4rtgcANJQHgA/AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDctbnVyc2UtcmVjaGVja3MucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/07-nurse-rechecks.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg115NBCXslAeAGaLHwA+AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDgtbWF0Y2hpbmctY2FyZC5wbmc="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10splZtaw4dAO56HgA8AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDktZGluby1yZWxpZWYucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/09-dino-relief.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg12rHWve8fwbAK6QHQA8AAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMTAtZm94LXdhaXRpbmcucG5n"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10S9zK5rwcAAMcXAAAyAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9zdG9yeWJvYXJkLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/storyboard-v1/storyboard.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13w2OXoBAQAAM0NAAAtAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tYXJyaXZhbC5qc29u"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-arrival.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11TuS9t8AUAANYbAAAwAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8taWRlbnRpZmllcy5qc29u"
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-identifies.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg11PkN/6YwYAAFogAAAuAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcXVlc3Rpb24uanNvbg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-question.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13f1xA+rwMAAKQLAAAsAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcmVsaWVmLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/dino-relief.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13ovHkTRgUAAC8XAAAsAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2ZveC13YWl0aW5nLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/fox-waiting.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10YpJpcfwQAAJYRAAArAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLWNhcmQuanNvbg=="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-card.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13hdnSWigUAAKwZAAAvAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLWdyZWV0aW5nLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-greeting.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg13c+i/NmgcAAEspAAAvAAAAc3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLXJlY2hlY2tzLmpzb24="
+        },
+        {
+          "deflate_source": "studies/clinic-mixup/timing/nurse-rechecks.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10fHfkFSQEAAPoBAAAOAAAAU1RBUlRfSEVSRS50eHQ="
+        },
+        {
+          "deflate_source": "archives/clinic-film-v2-export/archive-START_HERE.txt",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsDBBQAAAAIAAAAg10Xz1/jsh8AAA5mAAAVAAAAU09VUkNFX0lOVkVOVE9SWS5qc29u"
+        },
+        {
+          "deflate_source": "archives/clinic-film-v2-export/archive-SOURCE_INVENTORY.json",
+          "level": 6
+        },
+        {
+          "bytes_base64": "UEsBAhQDFAAAAAgAAACDXQ66SU+CFAAAdy0AACEAAAAAAAAAAAAAAKSBAAAAAGRvY3MvQUNUSU5HX0xFU1NPTlNfMjAyNi0xMi0wMy5tZFBLAQIUAxQAAAAIAAAAg11+22jcjgMAAC8GAAAXAAAAAAAAAAAAAACkgcEUAABkb2NzL0NIQVJBQ1RFUl9CSUJMRS5tZFBLAQIUAxQAAAAIAAAAg11xyu4qLAwAAJQcAAATAAAAAAAAAAAAAACkgYQYAABkb2NzL1ZPSUNFX0JJQkxFLm1kUEsBAhQDFAAAAAgAAACDXYiFRIQf+wAA/JcBACsAAAAAAAAAAAAAAKSB4SQAAHN0dWRpZXMvY2xpbmljLW1peHVwL2F1ZGlvL2Rpbm8tYXJyaXZhbC53YXZQSwECFAMUAAAACAAAAINd3cV9fwRIAgB8NAMALgAAAAAAAAAAAAAApIFJIAEAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZGluby1pZGVudGlmaWVzLndhdlBLAQIUAxQAAAAIAAAAg12x37nWXYICABx2AwAsAAAAAAAAAAAAAACkgZloAwBzdHVkaWVzL2NsaW5pYy1taXh1cC9hdWRpby9kaW5vLXF1ZXN0aW9uLndhdlBLAQIUAxQAAAAIAAAAg10AndXO0OMAADyFAQAqAAAAAAAAAAAAAACkgUDrBQBzdHVkaWVzL2NsaW5pYy1taXh1cC9hdWRpby9kaW5vLXJlbGllZi53YXZQSwECFAMUAAAACAAAAINdt/EpVW7mAQDcpwIAKgAAAAAAAAAAAAAApIFYzwYAc3R1ZGllcy9jbGluaWMtbWl4dXAvYXVkaW8vZm94LXdhaXRpbmcud2F2UEsBAhQDFAAAAAgAAACDXec2M8+kHAEAzLgBACkAAAAAAAAAAAAAAKSBDrYIAHN0dWRpZXMvY2xpbmljLW1peHVwL2F1ZGlvL251cnNlLWNhcmQud2F2UEsBAhQDFAAAAAgAAACDXfMLOKYg0QEAfJ4CAC0AAAAAAAAAAAAAAKSB+dIJAHN0dWRpZXMvY2xpbmljLW1peHVwL2F1ZGlvL251cnNlLWdyZWV0aW5nLndhdlBLAQIUAxQAAAAIAAAAg10jxWQrf+kCAFz5AwAtAAAAAAAAAAAAAACkgWSkCwBzdHVkaWVzL2NsaW5pYy1taXh1cC9hdWRpby9udXJzZS1yZWNoZWNrcy53YXZQSwECFAMUAAAACAAAAINddBbbtN0FAABlGQAALAAAAAAAAAAAAAAApIEujg4Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12MS9zY2VuZS1saXN0Lmpzb25QSwECFAMUAAAACAAAAINdn0qCSR4AAAAeAAAAJwAAAAAAAAAAAAAApIFVlA4Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi8uZ2l0aWdub3JlUEsBAhQDFAAAAAgAAACDXYEI35N2AQAAGQIAAC0AAAAAAAAAAAAAAKSBuJQOAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvREVQRU5ERU5DSUVTLnR4dFBLAQIUAxQAAAAIAAAAg11PittNsFJ0ADLHdAA1AAAAAAAAAAAAAACkgXmWDgBzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL0Rpbm9fQ2xpbmljX1NjZW5lX3YyLm1wNFBLAQIUAxQAAAAIAAAAg13wvQgEogEAAHcDAAA1AAAAAAAAAAAAAACkgXzpggBzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL0Rpbm9fQ2xpbmljX1NjZW5lX3YyLnNydFBLAQIUAxQAAAAIAAAAg13VOcasggMAAHcGAAAvAAAAAAAAAAAAAACkgXHrggBzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL1BST0RVQ1RJT05fUExBTi5tZFBLAQIUAxQAAAAIAAAAg129stFRegcAAEsOAAAiAAAAAAAAAAAAAACkgUDvggBzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL1FBLm1kUEsBAhQDFAAAAAgAAACDXfhl2qecBgAAjAwAACYAAAAAAAAAAAAAAKSB+vaCAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvUkVBRE1FLm1kUEsBAhQDFAAAAAgAAACDXd8bsHwdYRsAIkYdADoAAAAAAAAAAAAAAKSB2v2CAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2NsaW5pYy1jbGVhbi1wbGF0ZS5wbmdQSwECFAMUAAAACAAAAINdqi6i/nMGAAAHEwAAMgAAAAAAAAAAAAAApIFPX54Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvaW52ZW50b3J5Lmpzb25QSwECFAMUAAAACAAAAINd142hdywnCACHJggANgAAAAAAAAAAAAAApIESZp4Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAxLWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXbiaJgUv3QIA89wCADUAAAAAAAAAAAAAAKSBko2mAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wMS1mb3gucG5nUEsBAhQDFAAAAAgAAACDXdfQ/fjI0wQAZNMEADcAAAAAAAAAAAAAAKSBFGupAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wMS1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdHuC33sDQCAAM0AgANgAAAAAAAAAAAAAApIExP64Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAyLWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXU27lNElIgcAlCEHADcAAAAAAAAAAAAAAKSBRRC3AHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wMi1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdUGazAEPdCACP3AgANgAAAAAAAAAAAAAApIG/Mr4Ac3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzAzLWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXfwDbm5SMgUA6TEFADcAAAAAAAAAAAAAAKSBVhDHAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wMy1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdlWarvAECBwB1AQcANgAAAAAAAAAAAAAApIH9QswAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA0LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXZJSGWEouAYAobcGADcAAAAAAAAAAAAAAKSBUkXTAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wNC1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdCG+lgOOZDwComA8ANgAAAAAAAAAAAAAApIHP/dkAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA1LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXbRwwwc3gRAA7X8QADcAAAAAAAAAAAAAAKSBBpjpAHN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wNS1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdNtehfM0HCQAUBwkANgAAAAAAAAAAAAAApIGSGfoAc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA2LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXRvQwPbKUgYASFIGADcAAAAAAAAAAAAAAKSBsyEDAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wNi1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdVl1T2OvtCAA37QgANgAAAAAAAAAAAAAApIHSdAkBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA3LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXQfsI0euJQYAMSUGADcAAAAAAAAAAAAAAKSBEWMSAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wNy1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdylmA4LwYDwCLFw8ANgAAAAAAAAAAAAAApIEUiRgBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA4LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXceqVDHtwQ8AssAPADcAAAAAAAAAAAAAAKSBJKInAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wOC1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdMXXRvOsiCQAyIgkANgAAAAAAAAAAAAAApIFmZDcBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzA5LWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXb0HGdQBHwUAmB4FADcAAAAAAAAAAAAAAKSBpYdAAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8wOS1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdG5dHyzmjCACKoggANgAAAAAAAAAAAAAApIH7pkUBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLzEwLWRpbm8ucG5nUEsBAhQDFAAAAAgAAACDXYQtzXcUEAMA0w8DADUAAAAAAAAAAAAAAKSBiEpOAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8xMC1mb3gucG5nUEsBAhQDFAAAAAgAAACDXdPvsWP6HwUAkR8FADcAAAAAAAAAAAAAAKSB71pRAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL2xheWVycy8xMC1udXJzZS5wbmdQSwECFAMUAAAACAAAAINdGgT5k2gCAADXEwAALwAAAAAAAAAAAAAApIE+e1YBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbGF5ZXJzLmpzb25QSwECFAMUAAAACAAAAINd90fIDufnFQAEbhgAOwAAAAAAAAAAAAAApIHzfVYBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbXV6emxlLWF0bGFzLWNsb3NlZC5wbmdQSwECFAMUAAAACAAAAINd7v0/czYBAADEBQAAOQAAAAAAAAAAAAAApIEzZmwBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbXV6emxlLWF0bGFzLW1hcC5qc29uUEsBAhQDFAAAAAgAAACDXVmGib2n+A0ARgUOADkAAAAAAAAAAAAAAKSBwGdsAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvYXNzZXRzL211enpsZS1hdGxhcy1vcGVuLnBuZ1BLAQIUAxQAAAAIAAAAg13+0RxJ6e0UAAZvGAA2AAAAAAAAAAAAAACkgb5gegFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2Fzc2V0cy9udXJzZS1hY2stb3Blbi5wbmdQSwECFAMUAAAACAAAAINdy9xV9RqDBAAAgwQAQAAAAAAAAAAAAAAApIH7To8Bc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9hc3NldHMvbnVyc2UtYWNrLXJlc3QtcmVmZXJlbmNlLnBuZ1BLAQIUAxQAAAAIAAAAg13v/ctUOxkAAPg1AAAlAAAAAAAAAAAAAACkgXPSkwFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2J1aWxkLnB5UEsBAhQDFAAAAAgAAACDXSDEti7lBgAA0AwAACwAAAAAAAAAAAAAAKSB8euTAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvY2hlY2tfbW90aW9uLnB5UEsBAhQDFAAAAAgAAACDXQzGZKNoTg4ArEgoACkAAAAAAAAAAAAAAKSBIPOTAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZGlhbG9ndWUud2F2UEsBAhQDFAAAAAgAAACDXdD9i/M/uwkAF/QJADoAAAAAAAAAAAAAAKSBz0GiAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvYWxsLWxheWVyLXJldmlldy5qcGdQSwECFAMUAAAACAAAAINdMkKHV7lTBQBDewUAOAAAAAAAAAAAAAAApIFm/asBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9kaW5vLWZhY2UtZ3JpZC5qcGdQSwECFAMUAAAACAAAAINdwjHpwAbDAQCFAgIAOgAAAAAAAAAAAAAApIF1UbEBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9kaW5vLW1vdXRoLWF1ZGl0LmpwZ1BLAQIUAxQAAAAIAAAAg107fcLcUP8DAHQABAA3AAAAAAAAAAAAAACkgdMUswFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtMDEuNTAuanBnUEsBAhQDFAAAAAgAAACDXWPWSrgp/wMAu/8DADcAAAAAAAAAAAAAAKSBeBS3AXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC0wNC4xNS5qcGdQSwECFAMUAAAACAAAAINdAlAJG5sEBABpBgQANwAAAAAAAAAAAAAApIH2E7sBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTA3LjcwLmpwZ1BLAQIUAxQAAAAIAAAAg12VQ0u04/UDAF32AwA3AAAAAAAAAAAAAACkgeYYvwFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtMTEuNjAuanBnUEsBAhQDFAAAAAgAAACDXapQkCM4+gMA1voDADcAAAAAAAAAAAAAAKSBHg/DAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC0xNC4wMC5qcGdQSwECFAMUAAAACAAAAINdQmfnf14MBAA3DQQANwAAAAAAAAAAAAAApIGrCccBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTE2LjcwLmpwZ1BLAQIUAxQAAAAIAAAAg13jpYGzvCoEAI0qBAA3AAAAAAAAAAAAAACkgV4WywFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtMjAuNTAuanBnUEsBAhQDFAAAAAgAAACDXS1gNwbHKAQAkSgEADcAAAAAAAAAAAAAAKSBb0HPAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC0yMy4yMC5qcGdQSwECFAMUAAAACAAAAINdkZogXawXBADbGAQANwAAAAAAAAAAAAAApIGLatMBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTI4LjgwLmpwZ1BLAQIUAxQAAAAIAAAAg10hKs0tUhMEAOMTBAA3AAAAAAAAAAAAAACkgYyC1wFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtMzEuMDAuanBnUEsBAhQDFAAAAAgAAACDXTkpn+G5fwIAQ4ECADcAAAAAAAAAAAAAAKSBM5bbAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC0zMy4zMC5qcGdQSwECFAMUAAAACAAAAINdOmvKrRIKBABPCwQANwAAAAAAAAAAAAAApIFBFt4Bc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTM1LjgwLmpwZ1BLAQIUAxQAAAAIAAAAg10JHjncMf0DAO78AwA3AAAAAAAAAAAAAACkgagg4gFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtMzkuNjAuanBnUEsBAhQDFAAAAAgAAACDXS0pOimLAQQAWQIEADcAAAAAAAAAAAAAAKSBLh7mAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC00My40MC5qcGdQSwECFAMUAAAACAAAAINdkRfkSj/uAwDh7gMANwAAAAAAAAAAAAAApIEOIOoBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLTQ2LjUwLmpwZ1BLAQIUAxQAAAAIAAAAg13ux14lBvQDACf0AwA3AAAAAAAAAAAAAACkgaIO7gFzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2VuY29kZWQtNDkuODAuanBnUEsBAhQDFAAAAAgAAACDXRsEfZoo7wMApu8DADcAAAAAAAAAAAAAAKSB/QLyAXN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZW5jb2RlZC01NC44MC5qcGdQSwECFAMUAAAACAAAAINdDKzoK9vtCgDcRgsAPwAAAAAAAAAAAAAApIF68vUBc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9lbmNvZGVkLWNvbnRhY3Qtc2hlZXQuanBnUEsBAhQDFAAAAAgAAACDXayoXE1i+gYAJRwIAD4AAAAAAAAAAAAAAKSBsuAAAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZmFjZS1hcGVydHVyZS1yZXZpZXcuanBnUEsBAhQDFAAAAAgAAACDXY0nqCDN8woAanYLADwAAAAAAAAAAAAAAKSBcNsHAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZmlsbS1jb250YWN0LXNoZWV0LmpwZ1BLAQIUAxQAAAAIAAAAg12EoY2d+YMEAKSrBAA3AAAAAAAAAAAAAACkgZfPEgJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2ZveC1mYWNlLWdyaWQuanBnUEsBAhQDFAAAAAgAAACDXZzuplfpiAAAyJ8AADkAAAAAAAAAAAAAAKSB5VMXAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZm94LW1vdXRoLWF1ZGl0LmpwZ1BLAQIUAxQAAAAIAAAAg13SvwzyNPUBAEkHAgA9AAAAAAAAAAAAAACkgSXdFwJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2ZveC1zcGVlY2gtc2VxdWVuY2UuanBnUEsBAhQDFAAAAAgAAACDXSlVfCX2ewYAyn4GADUAAAAAAAAAAAAAAKSBtNIZAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMDEuNTAuanBnUEsBAhQDFAAAAAgAAACDXUiuR4i+gAYASoMGADUAAAAAAAAAAAAAAKSB/U4gAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMDQuMTUuanBnUEsBAhQDFAAAAAgAAACDXcL4FND/gwYA8okGADUAAAAAAAAAAAAAAKSBDtAmAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMDcuNzAuanBnUEsBAhQDFAAAAAgAAACDXVG2ji+XdQYA63cGADUAAAAAAAAAAAAAAKSBYFQtAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMTEuNjAuanBnUEsBAhQDFAAAAAgAAACDXU7U8EMBfAYA6n4GADUAAAAAAAAAAAAAAKSBSsozAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMTQuMDAuanBnUEsBAhQDFAAAAAgAAACDXczUcorNjAYAVJAGADUAAAAAAAAAAAAAAKSBnkY6AnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMTYuNzAuanBnUEsBAhQDFAAAAAgAAACDXQVwiYJh4AYAyuAGADUAAAAAAAAAAAAAAKSBvtNAAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMjAuNTAuanBnUEsBAhQDFAAAAAgAAACDXc21Q/Dg3wYAQuAGADUAAAAAAAAAAAAAAKSBcrRHAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMjMuMjAuanBnUEsBAhQDFAAAAAgAAACDXWzLGikEmwYAL58GADUAAAAAAAAAAAAAAKSBpZROAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMjguODAuanBnUEsBAhQDFAAAAAgAAACDXbRG0xt/lAYAgZcGADUAAAAAAAAAAAAAAKSB/C9VAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMzEuMDAuanBnUEsBAhQDFAAAAAgAAACDXaxRQrqitgQASbgEADUAAAAAAAAAAAAAAKSBzsRbAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMzMuMzAuanBnUEsBAhQDFAAAAAgAAACDXfe6URkYhwYA74oGADUAAAAAAAAAAAAAAKSBw3tgAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMzUuODAuanBnUEsBAhQDFAAAAAgAAACDXf2Z4K9MrQYA6K0GADUAAAAAAAAAAAAAAKSBLgNnAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtMzkuNjAuanBnUEsBAhQDFAAAAAgAAACDXbx8DGu4igYAn40GADUAAAAAAAAAAAAAAKSBzbBtAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtNDMuNDAuanBnUEsBAhQDFAAAAAgAAACDXcbPnJOibQYADnAGADUAAAAAAAAAAAAAAKSB2Dt0AnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtNDYuNTAuanBnUEsBAhQDFAAAAAgAAACDXUhDmAB0dAYARHYGADUAAAAAAAAAAAAAAKSBzal6AnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtNDkuODAuanBnUEsBAhQDFAAAAAgAAACDXUELLsZPaAYAQGsGADUAAAAAAAAAAAAAAKSBlB6BAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZnJhbWUtNTQuODAuanBnUEsBAhQDFAAAAAgAAACDXYyTLt/CBAAAzSEAAEAAAAAAAAAAAAAAAKSBNoeHAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvZ2VvbWV0cnktdmVyaWZpY2F0aW9uLmpzb25QSwECFAMUAAAACAAAAINdMtRVVzuOAgBJjwIAMwAAAAAAAAAAAAAApIFWjIcCc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDEuanBnUEsBAhQDFAAAAAgAAACDXRSVrH8ujAIAK40CADMAAAAAAAAAAAAAAKSB4hqKAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbGF5ZXJzLTAyLmpwZ1BLAQIUAxQAAAAIAAAAg11erWivj4oCAKWLAgAzAAAAAAAAAAAAAACkgWGnjAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2xheWVycy0wMy5qcGdQSwECFAMUAAAACAAAAINdenSblYiPAgCIkAIAMwAAAAAAAAAAAAAApIFBMo8Cc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDQuanBnUEsBAhQDFAAAAAgAAACDXdFsQyORlwIAB5gCADMAAAAAAAAAAAAAAKSBGsKRAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbGF5ZXJzLTA1LmpwZ1BLAQIUAxQAAAAIAAAAg11Kdy+1S5MCAFmUAgAzAAAAAAAAAAAAAACkgfxZlAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2xheWVycy0wNi5qcGdQSwECFAMUAAAACAAAAINd3sH6jaWKAgDhiwIAMwAAAAAAAAAAAAAApIGY7ZYCc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMDcuanBnUEsBAhQDFAAAAAgAAACDXbVqo0IUkQIAg5ECADMAAAAAAAAAAAAAAKSBjniZAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbGF5ZXJzLTA4LmpwZ1BLAQIUAxQAAAAIAAAAg10jRSW3hI8CAH2QAgAzAAAAAAAAAAAAAACkgfMJnAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL2xheWVycy0wOS5qcGdQSwECFAMUAAAACAAAAINdkIB5sEaKAgBaiwIAMwAAAAAAAAAAAAAApIHImZ4Cc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS9sYXllcnMtMTAuanBnUEsBAhQDFAAAAAgAAACDXSz5BYxFYAAA7GEAADsAAAAAAAAAAAAAAKSBXyShAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbnVyc2UtNC1sb3dlcmZhY2UuanBnUEsBAhQDFAAAAAgAAACDXSUCFkJVWAAA81kAADsAAAAAAAAAAAAAAKSB/YShAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbnVyc2UtNy1sb3dlcmZhY2UuanBnUEsBAhQDFAAAAAgAAACDXYE0CYgKzQQA2gIFADkAAAAAAAAAAAAAAKSBq92hAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2UvbnVyc2UtZmFjZS1ncmlkLmpwZ1BLAQIUAxQAAAAIAAAAg118kPcKNbsBAIkAAgA7AAAAAAAAAAAAAACkgQyrpgJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL251cnNlLW1vdXRoLWF1ZGl0LmpwZ1BLAQIUAxQAAAAIAAAAg10WMUQd8D0EAOmKBAA9AAAAAAAAAAAAAACkgZpmqAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V2aWRlbmNlL3NlcXVlbmNlLWZhY2UtY2hlY2suanBnUEsBAhQDFAAAAAgAAACDXYXmkJXUAAAAJwEAAD0AAAAAAAAAAAAAAKSB5aSsAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvZXZpZGVuY2Uvc291cmNlLXJlc3RvcmF0aW9uLmpzb25QSwECFAMUAAAACAAAAINdeQ2C/xsEAAD1BgAANwAAAAAAAAAAAAAApIEUpqwCc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9ldmlkZW5jZS92ZXJpZmljYXRpb24uanNvblBLAQIUAxQAAAAIAAAAg106ifY5OAUAABwKAAAtAAAAAAAAAAAAAACkgYSqrAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL2V4cG9ydF9zb3VyY2UucHlQSwECFAMUAAAACAAAAINdV4zFfV8NAABFHgAALQAAAAAAAAAAAAAApIEHsKwCc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9mYWNlX2NvbnRyb2xzLnB5UEsBAhQDFAAAAAgAAACDXcoZe3C/CAAA0hEAACcAAAAAAAAAAAAAAKSBsb2sAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvcGFja2FnZS5weVBLAQIUAxQAAAAIAAAAg12PcYjEhQYAAGIWAAAtAAAAAAAAAAAAAACkgbXGrAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3BlcmZvcm1hbmNlLmpzb25QSwECFAMUAAAACAAAAINdMxofdCEJAABKEwAALgAAAAAAAAAAAAAApIGFzawCc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9wcmVwYXJlX2xheWVycy5weVBLAQIUAxQAAAAIAAAAg13IvhAEigIAAKMEAAAvAAAAAAAAAAAAAACkgfLWrAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3JlamVjdGVkL1JFQURNRS5tZFBLAQIUAxQAAAAIAAAAg10Q82dDCAsAAKQXAABBAAAAAAAAAAAAAACkgcnZrAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3JlamVjdGVkL2Nyb3NzLXBvc2UtZmFjZS1jb250cm9scy5weVBLAQIUAxQAAAAIAAAAg12qkyvO+KgFANCMBgBAAAAAAAAAAAAAAACkgTDlrAJzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3JlamVjdGVkL2Nyb3NzLXBvc2UtbW91dGgtc2VhbXMuanBnUEsBAhQDFAAAAAgAAACDXf5zw1upGQAACzcAAEAAAAAAAAAAAAAAAKSBho6yAnN0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvcmVqZWN0ZWQvZmlyc3QtcGFzcy1zb3VyY2UtYnVpbGQucHlQSwECFAMUAAAACAAAAINdFZer2oMcZgB4oGYAQAAAAAAAAAAAAAAApIGNqLICc3R1ZGllcy9jbGluaWMtbWl4dXAvZmlsbS12Mi9yZWplY3RlZC9maXJzdC1wYXNzLXN1YnRsZS1ib2R5Lm1wNFBLAQIUAxQAAAAIAAAAg10iX1yfnz4EAEqKBAA+AAAAAAAAAAAAAACkgW7FGANzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3JlamVjdGVkL3BhaW50ZWQtbGlkLXNlcXVlbmNlLmpwZ1BLAQIUAxQAAAAIAAAAg11cZAaR3gEAANoCAAAoAAAAAAAAAAAAAACkgWkEHQNzdHVkaWVzL2NsaW5pYy1taXh1cC9maWxtLXYyL3Jldmlldy5odG1sUEsBAhQDFAAAAAgAAACDXYtLHE58AAAAnQAAADIAAAAAAAAAAAAAAKSBjQYdA3N0dWRpZXMvY2xpbmljLW1peHVwL2ZpbG0tdjIvcnVudGltZS12ZXJzaW9ucy5qc29uUEsBAhQDFAAAAAgAAACDXS90NslBAQAAIwIAAC4AAAAAAAAAAAAAAKSBWQcdA3N0dWRpZXMvY2xpbmljLW1peHVwL3N0b3J5Ym9hcmQtdjEvQVBQUk9WQUwubWRQSwECFAMUAAAACAAAAINdLXFrMmAmHQACnR4APQAAAAAAAAAAAAAApIHmCB0Dc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDEtZGluby1hcnJpdmFsLnBuZ1BLAQIUAxQAAAAIAAAAg10D7oapFf8bADGWHQA/AAAAAAAAAAAAAACkgaEvOgNzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL2ZyYW1lcy8wMi1udXJzZS1ncmVldGluZy5wbmdQSwECFAMUAAAACAAAAINdZ8OuepDsGwC3hh0AQAAAAAAAAAAAAAAApIETL1YDc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDMtZGluby1pZGVudGlmaWVzLnBuZ1BLAQIUAxQAAAAIAAAAg125QVNbd2ccAG/xHQA7AAAAAAAAAAAAAACkgQEccgNzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL2ZyYW1lcy8wNC1udXJzZS1jYXJkLnBuZ1BLAQIUAxQAAAAIAAAAg1221ATNtOMfAOn2IABBAAAAAAAAAAAAAACkgdGDjgNzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL2ZyYW1lcy8wNS1xdWlldC1jb21wYXJpc29uLnBuZ1BLAQIUAxQAAAAIAAAAg13JqrGkMrgcANMyHgA+AAAAAAAAAAAAAACkgeRnrgNzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL2ZyYW1lcy8wNi1kaW5vLXF1ZXN0aW9uLnBuZ1BLAQIUAxQAAAAIAAAAg12dhS/4rtgcANJQHgA/AAAAAAAAAAAAAACkgXIgywNzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL2ZyYW1lcy8wNy1udXJzZS1yZWNoZWNrcy5wbmdQSwECFAMUAAAACAAAAINdeTQQl7JQHgBmix8APgAAAAAAAAAAAAAApIF9+ecDc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDgtbWF0Y2hpbmctY2FyZC5wbmdQSwECFAMUAAAACAAAAINdLKZWbWsOHQDueh4APAAAAAAAAAAAAAAApIGLSgYEc3R1ZGllcy9jbGluaWMtbWl4dXAvc3Rvcnlib2FyZC12MS9mcmFtZXMvMDktZGluby1yZWxpZWYucG5nUEsBAhQDFAAAAAgAAACDXasda97x/BsArpAdADwAAAAAAAAAAAAAAKSBUFkjBHN0dWRpZXMvY2xpbmljLW1peHVwL3N0b3J5Ym9hcmQtdjEvZnJhbWVzLzEwLWZveC13YWl0aW5nLnBuZ1BLAQIUAxQAAAAIAAAAg10S9zK5rwcAAMcXAAAyAAAAAAAAAAAAAACkgZtWPwRzdHVkaWVzL2NsaW5pYy1taXh1cC9zdG9yeWJvYXJkLXYxL3N0b3J5Ym9hcmQuanNvblBLAQIUAxQAAAAIAAAAg13w2OXoBAQAAM0NAAAtAAAAAAAAAAAAAACkgZpePwRzdHVkaWVzL2NsaW5pYy1taXh1cC90aW1pbmcvZGluby1hcnJpdmFsLmpzb25QSwECFAMUAAAACAAAAINdU7kvbfAFAADWGwAAMAAAAAAAAAAAAAAApIHpYj8Ec3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8taWRlbnRpZmllcy5qc29uUEsBAhQDFAAAAAgAAACDXU+Q3/pjBgAAWiAAAC4AAAAAAAAAAAAAAKSBJ2k/BHN0dWRpZXMvY2xpbmljLW1peHVwL3RpbWluZy9kaW5vLXF1ZXN0aW9uLmpzb25QSwECFAMUAAAACAAAAINd39cQPq8DAACkCwAALAAAAAAAAAAAAAAApIHWbz8Ec3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2Rpbm8tcmVsaWVmLmpzb25QSwECFAMUAAAACAAAAINd6Lx5E0YFAAAvFwAALAAAAAAAAAAAAAAApIHPcz8Ec3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL2ZveC13YWl0aW5nLmpzb25QSwECFAMUAAAACAAAAINdGKSaXH8EAACWEQAAKwAAAAAAAAAAAAAApIFfeT8Ec3R1ZGllcy9jbGluaWMtbWl4dXAvdGltaW5nL251cnNlLWNhcmQuanNvblBLAQIUAxQAAAAIAAAAg13hdnSWigUAAKwZAAAvAAAAAAAAAAAAAACkgSd+PwRzdHVkaWVzL2NsaW5pYy1taXh1cC90aW1pbmcvbnVyc2UtZ3JlZXRpbmcuanNvblBLAQIUAxQAAAAIAAAAg13c+i/NmgcAAEspAAAvAAAAAAAAAAAAAACkgf6DPwRzdHVkaWVzL2NsaW5pYy1taXh1cC90aW1pbmcvbnVyc2UtcmVjaGVja3MuanNvblBLAQIUAxQAAAAIAAAAg10fHfkFSQEAAPoBAAAOAAAAAAAAAAAAAACkgeWLPwRTVEFSVF9IRVJFLnR4dFBLAQIUAxQAAAAIAAAAg10Xz1/jsh8AAA5mAAAVAAAAAAAAAAAAAACkgVqNPwRTT1VSQ0VfSU5WRU5UT1JZLmpzb25QSwUGAAAAAJQAlACZOAAAP60/BAAA"
+        }
+      ],
+      "size_bytes": 71296494,
+      "sha256": "2976cc8163b9e0647efeabe7b66ee6bc0060eaa95c5580254fb928663286c3a1"
     }
   ]
 }

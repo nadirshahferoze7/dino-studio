@@ -1,0 +1,347 @@
+{
+  "geometry": {
+    "establish-Dino": {
+      "minimum_jacobian": 0.9821102023124695,
+      "max_source_displacement_px": 4.669534683227539,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "establish-Nurse": {
+      "minimum_jacobian": 0.9956653118133545,
+      "max_source_displacement_px": 4.373712062835693,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "establish-Fox": {
+      "minimum_jacobian": 0.9965550899505615,
+      "max_source_displacement_px": 0.6660518050193787,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "arrival-Dino": {
+      "minimum_jacobian": 0.9837159514427185,
+      "max_source_displacement_px": 4.2949066162109375,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "arrival-Nurse": {
+      "minimum_jacobian": 0.9970449805259705,
+      "max_source_displacement_px": 4.373075485229492,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "arrival-Fox": {
+      "minimum_jacobian": 0.9948407411575317,
+      "max_source_displacement_px": 0.9979996681213379,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "greeting-Dino": {
+      "minimum_jacobian": 0.9413090944290161,
+      "max_source_displacement_px": 5.744986057281494,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "greeting-Nurse": {
+      "minimum_jacobian": 0.9864754676818848,
+      "max_source_displacement_px": 4.641467094421387,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "greeting-Fox": {
+      "minimum_jacobian": 0.9945613145828247,
+      "max_source_displacement_px": 1.0521399974822998,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "identity-Dino": {
+      "minimum_jacobian": 0.990308403968811,
+      "max_source_displacement_px": 3.5037710666656494,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "identity-Nurse": {
+      "minimum_jacobian": 0.9921578168869019,
+      "max_source_displacement_px": 3.695114850997925,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "identity-Fox": {
+      "minimum_jacobian": 0.9962078928947449,
+      "max_source_displacement_px": 0.7197760343551636,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "card-Dino": {
+      "minimum_jacobian": 0.9887771010398865,
+      "max_source_displacement_px": 2.965977668762207,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "card-Nurse": {
+      "minimum_jacobian": 0.9789658188819885,
+      "max_source_displacement_px": 3.8384385108947754,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "card-Fox": {
+      "minimum_jacobian": 0.9954661130905151,
+      "max_source_displacement_px": 0.7011743187904358,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "compare-Dino": {
+      "minimum_jacobian": 0.9992082715034485,
+      "max_source_displacement_px": 0.5331107974052429,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "compare-Nurse": {
+      "minimum_jacobian": 0.9995825886726379,
+      "max_source_displacement_px": 0.30726346373558044,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "compare-Fox": {
+      "minimum_jacobian": 0.996174156665802,
+      "max_source_displacement_px": 0.5915940999984741,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "speak-up-Dino": {
+      "minimum_jacobian": 0.9518967866897583,
+      "max_source_displacement_px": 7.780889987945557,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "speak-up-Nurse": {
+      "minimum_jacobian": 0.9910882115364075,
+      "max_source_displacement_px": 4.973495960235596,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "speak-up-Fox": {
+      "minimum_jacobian": 0.9973345398902893,
+      "max_source_displacement_px": 0.45949578285217285,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "acknowledge-Nurse": {
+      "minimum_jacobian": 0.9493277668952942,
+      "max_source_displacement_px": 6.493075847625732,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "recheck-Dino": {
+      "minimum_jacobian": 0.9886878132820129,
+      "max_source_displacement_px": 4.085609436035156,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "recheck-Nurse": {
+      "minimum_jacobian": 0.9945363998413086,
+      "max_source_displacement_px": 3.2193684577941895,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        2,
+        2,
+        2
+      ]
+    },
+    "recheck-Fox": {
+      "minimum_jacobian": 0.9931954741477966,
+      "max_source_displacement_px": 1.0527721643447876,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "match-Dino": {
+      "minimum_jacobian": 0.9308276176452637,
+      "max_source_displacement_px": 5.059255123138428,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "match-Nurse": {
+      "minimum_jacobian": 0.9995670914649963,
+      "max_source_displacement_px": 0.318620890378952,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "match-Fox": {
+      "minimum_jacobian": 0.9933704733848572,
+      "max_source_displacement_px": 1.0256632566452026,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "relief-Dino": {
+      "minimum_jacobian": 0.9940221905708313,
+      "max_source_displacement_px": 2.3332624435424805,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "relief-Nurse": {
+      "minimum_jacobian": 0.9977446794509888,
+      "max_source_displacement_px": 1.851385474205017,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "relief-Fox": {
+      "minimum_jacobian": 0.9959962964057922,
+      "max_source_displacement_px": 0.6191264986991882,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ending-Dino": {
+      "minimum_jacobian": 0.9839062690734863,
+      "max_source_displacement_px": 4.062006950378418,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        2,
+        2,
+        2
+      ]
+    },
+    "ending-Nurse": {
+      "minimum_jacobian": 0.9930598735809326,
+      "max_source_displacement_px": 3.66556715965271,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    },
+    "ending-Fox": {
+      "minimum_jacobian": 0.9909113049507141,
+      "max_source_displacement_px": 2.701183557510376,
+      "soles_preserved_within_1_level": true,
+      "large_alpha_components": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "status": "render geometry checks; creative review pending",
+  "samples": 306,
+  "silent_hold_mouths": "passed"
+}
