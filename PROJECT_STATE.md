@@ -315,3 +315,7 @@ The user explicitly confirmed the destination https://github.com/nadirshahferoze
 
 
 All90 new binary blobs uploaded with matching expected Git SHA-1, plus37 source/metadata text files. Final tree publication, refreshed handoff inventory and fresh Git-only restoration checks remain pending at this checkpoint. Shared mutable documentation from the original source ZIP is frozen under archives/clinic-film-v2-export/frozen-docs so later current-note edits cannot break exact archive recovery.
+
+
+## 2026-12-03 — film-v2 Git backup verified complete
+Payload 6b1176a56d05474a5fa8dbf1f65b9d9135e6f91d on production/clinic-film-v2 contains all134 changed source/media/evidence/recovery paths, with matching remote Git blob SHA and sizes. All347 inventoried clinic files match the remote tree. Fresh export from the fetched commit passed tools/verify_clinic_handoff.py, unchanged approved-reference checks, and exact recovery of all31 old/new delivery artifacts with expected SHA-256/size. The new scene, editable source, generated artwork, captions, original voice mix, lessons and rejected tests are durable in Git. See docs/CLINIC_FILM_V2_BACKUP.md and REMOTE_VERIFICATION receipt. All authorization/transfer blockers are resolved. Film creative approval is still pending; next action is director review. No main merge or Pages publication.

@@ -301,3 +301,5 @@ Created studies/clinic-mixup/storyboard-v1: eight exact recorded dialogue lines 
 - User explicitly confirmed backup to nadirshahferoze7/dino-studio. Recovered the delivered source after scratch maintenance, verified146 original files, added byte-exact recovery for four new deliveries, and tested all31 export restorations. Remote asset transfer/verification pending at this checkpoint.
 
 Clinic film-v2 backup transfer:90 binary blobs SHA-verified; exact four-delivery reconstruction reuses stored artwork/movie bytes. Frozen shared documentation protects original ZIP recovery. Final tree and fresh Git-only verification follow.
+
+Clinic film-v2 backup verified complete at 6b1176a56d05474a5fa8dbf1f65b9d9135e6f91d:134 changed paths and347 scoped file identities match GitHub; a fresh fetched-commit export passes canonical-reference/manifest verification and restores all31 byte-exact deliveries. Final director scene review remains pending.

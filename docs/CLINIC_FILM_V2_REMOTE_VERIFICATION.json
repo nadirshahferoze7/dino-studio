@@ -1,0 +1,15 @@
+{
+  "status": "verified complete clinic film-v2 backup",
+  "repository": "https://github.com/nadirshahferoze7/dino-studio",
+  "branch": "production/clinic-film-v2",
+  "payload_commit": "6b1176a56d05474a5fa8dbf1f65b9d9135e6f91d",
+  "changed_files_verified": 134,
+  "handoff_files_verified": 347,
+  "comparison": "remote Git blob SHA-1 and size match; fresh fetched-commit export passed SHA-256 manifest and unchanged canonical references",
+  "fresh_git_export": true,
+  "exact_deliveries_restored": 31,
+  "delivery_checks": "all restored outputs match expected SHA-256 and size",
+  "final_film_creative_approval": "pending; yes authorized backup only",
+  "main_merge": false,
+  "pages_publication": false
+}

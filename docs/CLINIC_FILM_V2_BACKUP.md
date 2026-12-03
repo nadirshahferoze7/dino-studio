@@ -6,4 +6,4 @@ Recovered exact delivered source ZIP after temporary-workspace maintenance:71,29
 
 The scene is a55-second review cut; this backup authorization is not creative acceptance. Original media QA is retained, including the explicitly unperformed normal-speed playback. No rerender or voice change is required for backup.
 
-Transfer status: source decision checkpoint prepared; binary upload and remote tree verification pending. Continue only missing blobs from the upload inventory. Never label this checkpoint a complete backup.
+Transfer status: **complete and verified**. Payload commit 6b1176a56d05474a5fa8dbf1f65b9d9135e6f91d stores all134 changed files, each matching remote Git blob SHA-1 and byte count. The347-file clinic handoff scope also matches. A fresh export of the fetched Git commit passed the SHA-256/size manifest, preserved canonical reference hashes, and restored all31 exact delivered artifacts successfully. See CLINIC_FILM_V2_REMOTE_VERIFICATION.json. This supersedes the earlier pending/blocker notes. Final receipt metadata is committed after the verified payload.
