@@ -1,7 +1,7 @@
-# Project state — updated 2026-12-03
+# Project state — updated 2026-12-04
 
-## Current checkpoint — 3 December 2026
-Accepted clinic body baseline: `studies/clinic-mixup/acting-v4-body/`, with the accepted listening face and recorded Voice B. Read `docs/ACTING_LESSONS_2026-12-03.md` and the final dated entries before earlier history. The 55-second film still needs an acting rebuild. Before that, the director requests review of the ten-frame dialogue storyboard in `studies/clinic-mixup/storyboard-v1/`.
+## Current checkpoint — 4 December 2026
+Director accepted the corrected55-second clinic film-v3 (“this is amazing”) and requested a patient, machine-reproducible record of how it was made. Current acceptance: docs/clinic-production/APPROVAL.md. Current complete direction/implementation/recovery manual: docs/clinic-production/README.md; reusable agent procedure, restart prompt and machine contract are adjacent. Original master SHA-256:3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764. All35 original delivery files have verified exact Git-only recovery. Preserve original scene bytes and earlier evidence. Normal-speed v3 browser playback remains unperformed in the production host. No further scene polishing or new film is requested; the active task is to save and verify this documentation. Older pending/rebuild notes below are chronological history.
 
 
 ## Locked voice — milestone complete (2026-11-28)

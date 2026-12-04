@@ -1,0 +1,6 @@
+# Recorded clinic production package versions, not a complete offline runtime.
+# Python 3.12.16; FFmpeg/ffprobe 7.1.5; DejaVu Sans regular/bold supplied separately.
+Pillow==13.0.0
+numpy==2.3.5
+scipy==1.17.0
+opencv-python-headless==4.11.0.86

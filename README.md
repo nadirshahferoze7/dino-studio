@@ -1,5 +1,9 @@
 # DINO Studio
 
+## Latest accepted clinic scene — 4 December 2026
+
+The director accepted the corrected55-second film-v3. [Watch the GitHub preview](studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4) · [Reproducible production manual](docs/clinic-production/README.md) · [Acceptance record](docs/clinic-production/APPROVAL.md) · [Restart prompt](docs/clinic-production/RESTART_PROMPT.md). The manual covers directing, eLearning intention, exact source, mouths, connected motion, repaired hands, failures, runtime, recovery and machine checks. Older dated statuses below are history; PROJECT_STATE's top checkpoint is current.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 
@@ -95,4 +99,4 @@ Accepted: [v4 connected body movement](studies/clinic-mixup/acting-v4-body/), ac
 
 ## Latest clinic scene — corrected v3
 
-[Watch the smaller GitHub preview](studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4) · [Source and correction notes](studies/clinic-mixup/film-v3/) · [Verified backup receipt](docs/CLINIC_FILM_V3_BACKUP.md). The original full-quality master, player and source ZIP are restored byte-exactly with `python3 tools/restore_clinic_exports.py --output recovered`. Master data is retained in verified parts; all35 deliveries passed fresh Git-only recovery. Final scene creative approval remains pending.
+[Watch the smaller GitHub preview](studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4) · [Source and correction notes](studies/clinic-mixup/film-v3/) · [Verified backup receipt](docs/CLINIC_FILM_V3_BACKUP.md). The original full-quality master, player and source ZIP are restored byte-exactly with `python3 tools/restore_clinic_exports.py --output recovered`. Master data is retained in verified parts; all35 deliveries passed fresh Git-only recovery. Director accepted this corrected scene on4December2026; see the production manual above.

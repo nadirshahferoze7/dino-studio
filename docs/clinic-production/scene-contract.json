@@ -1,0 +1,1341 @@
+{
+  "schema_version": 1,
+  "scene_id": "clinic-mixup-film-v3",
+  "title": "Dino Spots the Clinic Mix-Up",
+  "recorded_date": "2026-12-04",
+  "approval": {
+    "status": "accepted delivered scene",
+    "record": "docs/clinic-production/APPROVAL.md",
+    "director_quote": "this is amazing",
+    "scope": "Corrected clinic v3 scene; canonical references unchanged; no blanket rig or future-scene approval"
+  },
+  "repository": {
+    "url": "https://github.com/nadirshahferoze7/dino-studio",
+    "branch": "production/clinic-film-v2",
+    "pre_manual_checkpoint": "b29f4fd57df8c68cf6bee95ac4fa8819e2ea2ee6",
+    "payload_checkpoint": "9cf508259a602deeebf0e3cea948725ccd983cd7"
+  },
+  "output": {
+    "duration_seconds": 55,
+    "fps": 24,
+    "frame_count": 1320,
+    "size_pixels": [
+      1600,
+      900
+    ],
+    "native_canvas_pixels": [
+      1672,
+      941
+    ],
+    "video_encoder": "libx264",
+    "preset": "fast",
+    "crf": 18,
+    "pixel_format": "yuv420p",
+    "audio_encoder": "aac",
+    "audio_bitrate": "160k",
+    "faststart": true
+  },
+  "coordinates": {
+    "native_origin": "top-left",
+    "x_axis": "right",
+    "y_axis": "down",
+    "box_format": "x0,y0,x1,y1; right and bottom excluded",
+    "layer_to_native": "[x+origin[0],y+origin[1]]",
+    "control_angles": "degrees; converted to radians for deformation",
+    "timing_json_units": "milliseconds",
+    "scene_time_units": "seconds"
+  },
+  "dialogue": [
+    {
+      "key": "dino-arrival",
+      "start": 3.15,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup.",
+      "audio": "../audio/dino-arrival.wav"
+    },
+    {
+      "key": "nurse-greeting",
+      "start": 6.2,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?",
+      "audio": "../audio/nurse-greeting.wav"
+    },
+    {
+      "key": "dino-identifies",
+      "start": 10.7,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder. My birthday is June twelfth.",
+      "audio": "../audio/dino-identifies.wav"
+    },
+    {
+      "key": "nurse-card",
+      "start": 15.85,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card.",
+      "audio": "../audio/nurse-card.wav"
+    },
+    {
+      "key": "dino-question",
+      "start": 27.2,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+      "audio": "../audio/dino-question.wav"
+    },
+    {
+      "key": "nurse-rechecks",
+      "start": 32.55,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours.",
+      "audio": "../audio/nurse-rechecks.wav"
+    },
+    {
+      "key": "dino-relief",
+      "start": 42.55,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked.",
+      "audio": "../audio/dino-relief.wav"
+    },
+    {
+      "key": "fox-waiting",
+      "start": 45.25,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too.",
+      "audio": "../audio/fox-waiting.wav"
+    }
+  ],
+  "captions": [
+    {
+      "start": 3.434,
+      "end": 5.325,
+      "speaker": "Dino",
+      "text": "I'm here for my checkup."
+    },
+    {
+      "start": 6.456,
+      "end": 9.775,
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?"
+    },
+    {
+      "start": 11.005,
+      "end": 12.827,
+      "speaker": "Dino",
+      "text": "My name is Dino Alder."
+    },
+    {
+      "start": 12.827,
+      "end": 15.075,
+      "speaker": "Dino",
+      "text": "My birthday is June twelfth."
+    },
+    {
+      "start": 16.123,
+      "end": 18.2,
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card."
+    },
+    {
+      "start": 27.527,
+      "end": 29.995,
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first."
+    },
+    {
+      "start": 29.995,
+      "end": 31.925,
+      "speaker": "Dino",
+      "text": "Mine says June twelfth."
+    },
+    {
+      "start": 32.818,
+      "end": 34.357,
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up."
+    },
+    {
+      "start": 34.357,
+      "end": 36.697,
+      "speaker": "Nurse",
+      "text": "This card belongs to another patient."
+    },
+    {
+      "start": 36.697,
+      "end": 37.975,
+      "speaker": "Nurse",
+      "text": "Let me get yours."
+    },
+    {
+      "start": 42.844,
+      "end": 44.625,
+      "speaker": "Dino",
+      "text": "I'm glad I asked."
+    },
+    {
+      "start": 45.411,
+      "end": 46.649,
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash."
+    },
+    {
+      "start": 46.649,
+      "end": 48.875,
+      "speaker": "Fox",
+      "text": "I'm waiting for my checkup too."
+    }
+  ],
+  "storyboard": [
+    {
+      "id": "01-dino-arrival",
+      "speaker": "Dino",
+      "text": "I'm here for my checkup.",
+      "title": "Dino explains his visit",
+      "speaker_action": "Small speaking mouth; relaxed shoulders; one modest open hand.",
+      "listener_action": "Nurse meets his eyes and listens. Fox remains seated in the background.",
+      "time": "3.15–5.325 s",
+      "generated": true,
+      "source_dialogue_key": "dino-arrival",
+      "image": "frames/01-dino-arrival.png"
+    },
+    {
+      "id": "02-nurse-greeting",
+      "speaker": "Nurse",
+      "text": "Hello, Dino. Can you tell me your name and birthday?",
+      "title": "Nurse asks; Dino attends",
+      "speaker_action": "Warm questioning brow; one open palm toward Dino.",
+      "listener_action": "Dino watches with his accepted closed-mouth listening face, hands resting.",
+      "time": "6.2–9.775 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-greeting",
+      "image": "frames/02-nurse-greeting.png"
+    },
+    {
+      "id": "03-dino-identifies",
+      "speaker": "Dino",
+      "text": "My name is Dino Alder. My birthday is June twelfth.",
+      "title": "Dino gives two details",
+      "speaker_action": "Calm eye contact; raises the wrist nearest the nurse slightly on the birthday phrase.",
+      "listener_action": "Nurse follows the wrist gesture and acknowledges after his answer.",
+      "time": "10.7–15.075 s",
+      "generated": true,
+      "source_dialogue_key": "dino-identifies",
+      "image": "frames/03-dino-identifies.png"
+    },
+    {
+      "id": "04-nurse-card",
+      "speaker": "Nurse",
+      "text": "Thanks. Let me check your card.",
+      "title": "The card comes into view",
+      "speaker_action": "Nurse looks down and presents the card between them.",
+      "listener_action": "Dino follows the card with his eyes, then begins to read it.",
+      "time": "15.85–18.2 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-card",
+      "image": "frames/04-nurse-card.png"
+    },
+    {
+      "id": "05-quiet-comparison",
+      "speaker": "Silent",
+      "text": "No dialogue. Hold the comparison for eight seconds.",
+      "title": "Notice before speaking",
+      "speaker_action": "Dino looks from the wrong card to his wristband; mouth closed; a small brow change.",
+      "listener_action": "Nurse waits patiently. Concern begins only after Dino notices the difference.",
+      "time": "19–27 s",
+      "generated": true,
+      "image": "frames/05-quiet-comparison.png"
+    },
+    {
+      "id": "06-dino-question",
+      "speaker": "Dino",
+      "text": "Wait. That card says June twenty-first. Mine says June twelfth.",
+      "title": "Dino politely speaks up",
+      "speaker_action": "Mild questioning brow; indicates the card, then his band. Small mouth opening.",
+      "listener_action": "Nurse stops and gives Dino full attention; no premature apology.",
+      "time": "27.2–31.925 s",
+      "generated": true,
+      "source_dialogue_key": "dino-question",
+      "image": "frames/06-dino-question.png"
+    },
+    {
+      "id": "07-nurse-rechecks",
+      "speaker": "Nurse",
+      "text": "Thanks for speaking up. This card belongs to another patient. Let me get yours.",
+      "title": "Acknowledge, verify, correct",
+      "speaker_action": "Look at Dino for thanks; look down to verify the card, then retrieve his own.",
+      "listener_action": "Dino follows the check, remaining mildly uncertain until confirmation.",
+      "time": "32.55–37.975 s",
+      "generated": true,
+      "source_dialogue_key": "nurse-rechecks",
+      "image": "frames/07-nurse-rechecks.png",
+      "sample_moment": "Nurse verifies the card after her acknowledgement; the next action is retrieving Dino's correct card."
+    },
+    {
+      "id": "08-matching-card",
+      "speaker": "Silent",
+      "text": "No dialogue. Give Dino time to check the corrected details.",
+      "title": "Confirm before relief",
+      "speaker_action": "Correct card: Dino Alder — 12 June 2016. Dino checks, then gives one small nod.",
+      "listener_action": "Nurse holds the corrected card steady and waits for him.",
+      "time": "38.4–42.3 s",
+      "generated": true,
+      "image": "frames/08-matching-card.png"
+    },
+    {
+      "id": "09-dino-relief",
+      "speaker": "Dino",
+      "text": "I'm glad I asked.",
+      "title": "Relief follows the check",
+      "speaker_action": "Shoulders ease; a small genuine smile accompanies the line.",
+      "listener_action": "Nurse gives a warm, quiet acknowledgement.",
+      "time": "42.55–44.625 s",
+      "generated": true,
+      "source_dialogue_key": "dino-relief",
+      "image": "frames/09-dino-relief.png"
+    },
+    {
+      "id": "10-fox-waiting",
+      "speaker": "Fox",
+      "text": "Hi. I'm Dino Ash. I'm waiting for my checkup too.",
+      "title": "The other patient joins in",
+      "speaker_action": "Fox stays seated and raises one hand slightly as he introduces himself.",
+      "listener_action": "Dino and the nurse turn their attention toward the fox together.",
+      "time": "45.25–48.875 s",
+      "generated": true,
+      "source_dialogue_key": "fox-waiting",
+      "image": "frames/10-fox-waiting.png"
+    }
+  ],
+  "continuity": {
+    "Dino": "screen-left; jade/green smooth skin, cream muzzle/belly, amber eyes, red scarf, correct satchel side; no crests/scales/hair",
+    "Nurse": "screen-right; same cream rabbit in teal scrubs",
+    "Fox": "same seated patient in navy cardigan and brown trousers; never stands during this exchange",
+    "wristband": "Dino wrist nearest nurse (his left); retain that side throughout",
+    "wrong_card": "Dino Ash — 21 June 2016",
+    "correct_card_and_band": "Dino Alder — 12 June 2016"
+  },
+  "silent_intervals_seconds": [
+    [
+      19,
+      27
+    ],
+    [
+      38.4,
+      42.3
+    ],
+    [
+      49.2,
+      55
+    ]
+  ],
+  "shots": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "dino_pose": 2,
+      "nurse_pose": 1,
+      "fox_pose": 1,
+      "label": "establish"
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 6.05,
+      "dino_pose": 1,
+      "nurse_pose": 1,
+      "fox_pose": 1,
+      "label": "arrival"
+    },
+    {
+      "start_seconds": 6.05,
+      "end_seconds": 10.5,
+      "dino_pose": 2,
+      "nurse_pose": 2,
+      "fox_pose": 1,
+      "label": "greeting"
+    },
+    {
+      "start_seconds": 10.5,
+      "end_seconds": 15.6,
+      "dino_pose": 3,
+      "nurse_pose": 3,
+      "fox_pose": 1,
+      "label": "identity"
+    },
+    {
+      "start_seconds": 15.6,
+      "end_seconds": 19,
+      "dino_pose": 4,
+      "nurse_pose": 4,
+      "fox_pose": 1,
+      "label": "card"
+    },
+    {
+      "start_seconds": 19,
+      "end_seconds": 27,
+      "dino_pose": 5,
+      "nurse_pose": 5,
+      "fox_pose": 1,
+      "label": "compare"
+    },
+    {
+      "start_seconds": 27,
+      "end_seconds": 32.3,
+      "dino_pose": 6,
+      "nurse_pose": 6,
+      "fox_pose": 1,
+      "label": "speak-up"
+    },
+    {
+      "start_seconds": 32.3,
+      "end_seconds": 34.4,
+      "dino_pose": 6,
+      "nurse_pose": 6,
+      "fox_pose": 1,
+      "label": "acknowledge"
+    },
+    {
+      "start_seconds": 34.4,
+      "end_seconds": 38.4,
+      "dino_pose": 7,
+      "nurse_pose": 7,
+      "fox_pose": 1,
+      "label": "recheck"
+    },
+    {
+      "start_seconds": 38.4,
+      "end_seconds": 42.3,
+      "dino_pose": 8,
+      "nurse_pose": 8,
+      "fox_pose": 1,
+      "label": "match"
+    },
+    {
+      "start_seconds": 42.3,
+      "end_seconds": 45,
+      "dino_pose": 9,
+      "nurse_pose": 9,
+      "fox_pose": 1,
+      "label": "relief"
+    },
+    {
+      "start_seconds": 45,
+      "end_seconds": 49.2,
+      "dino_pose": 10,
+      "nurse_pose": 10,
+      "fox_pose": 10,
+      "label": "other-patient"
+    },
+    {
+      "start_seconds": 49.2,
+      "end_seconds": 55,
+      "dino_pose": 10,
+      "nurse_pose": 10,
+      "fox_pose": 10,
+      "label": "ending"
+    }
+  ],
+  "camera": {
+    "wide_native_crop": [
+      45,
+      15,
+      1632,
+      908
+    ],
+    "acknowledgement_native_crop": [
+      900,
+      185,
+      1672,
+      619
+    ],
+    "comparison_and_match": "full native canvas",
+    "resize": "Pillow Lanczos"
+  },
+  "audio": {
+    "input_sample_rate": 24000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "gain_db": -1,
+    "gain_formula": "10**(-1/20)",
+    "rate_or_pitch_change": false,
+    "voice_config": "characters/DINO-001/voice.json",
+    "dino_recipe": "DINO-voice-1.1 B; 30% am_fenrir / 70% am_michael; speed1",
+    "source_wav_sha256": {
+      "dino-arrival": "56e208e557347033acb603cf3fa0442e21af43696625cc45f0874f6e1c6e680d",
+      "nurse-greeting": "0cd032c519277cf388d6f2eb124a22124b0aad3002a561eb6988e7a37d2f0c9a",
+      "dino-identifies": "29be911f03bec14afc7ddb39370260c6f3fe2b6e0d7015736580b98819925a07",
+      "nurse-card": "5eddc7b23d78dbaf1ba2e46464062297fd2e3d0b3c49b704be484aa76f6e5656",
+      "dino-question": "f71810eadc959ad13904acea427f0560fc7867f97fcfece339ac7266758453a5",
+      "nurse-rechecks": "a67e2f5e68482eb4a5ad6481aa32bb74aca3d1a900c83096e5c76ada79f82a43",
+      "dino-relief": "8305f7415f7140d82d54e9c7319abf03b13a7dbed220adc534b659c8fa5aef02",
+      "fox-waiting": "b41714e1e99f90756f679e59157dc1db1da7180faf4b7eea23247dcfd5c7182b"
+    }
+  },
+  "speech_envelope": {
+    "cue_ids": [
+      "aa",
+      "E",
+      "I",
+      "O",
+      "U",
+      "RR"
+    ],
+    "cue_strengths": {
+      "aa": 0.82,
+      "E": 0.62,
+      "I": 0.44,
+      "O": 0.7,
+      "U": 0.43,
+      "RR": 0.35
+    },
+    "center_duration_fraction": 0.45,
+    "merge_below_seconds": 0.19,
+    "pulse_sigma_seconds": 0.115,
+    "smoothing_sigma_seconds": 0.055,
+    "evaluation_hz": 240,
+    "aggregation": "maximum, then Gaussian smoothing",
+    "timing_provenance": "predicted cue/word times, not acoustic forced alignment"
+  },
+  "face": {
+    "controls": 9,
+    "apertures_checked": 19,
+    "amount_range": [
+      0,
+      0.9
+    ],
+    "rest_threshold": 0.015,
+    "screening_lambda": 0.45,
+    "lip_union_dilation_kernel": [
+      9,
+      9
+    ],
+    "nose_dilation_kernel": [
+      7,
+      7
+    ],
+    "foreground_alpha_threshold": 220,
+    "foreground_interior_distance_gt_pixels": 4,
+    "cavity_green_threshold": 155,
+    "neutral_lip_seed_y_offsets_inclusive": [
+      -6,
+      8
+    ],
+    "cavity_blur_kernel": [
+      3,
+      3
+    ],
+    "cavity_blur_sigma": 0.45,
+    "nurse_height_cap": "10*amount+.1",
+    "fox_protected_nose_ellipse": [
+      266,
+      403,
+      17,
+      13
+    ],
+    "dynamic_alpha_change": false,
+    "broad_skin_rectangle_animation": false
+  },
+  "body": {
+    "tracks": {
+      "Dino": [
+        [
+          0,
+          0
+        ],
+        [
+          2.6,
+          0.8
+        ],
+        [
+          5.4,
+          -0.3
+        ],
+        [
+          8.5,
+          1.0
+        ],
+        [
+          10.2,
+          0.3
+        ],
+        [
+          13,
+          -0.6
+        ],
+        [
+          16,
+          0.5
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          29,
+          1.3
+        ],
+        [
+          32,
+          0.2
+        ],
+        [
+          35,
+          -0.7
+        ],
+        [
+          38,
+          0.1
+        ],
+        [
+          42,
+          0.3
+        ],
+        [
+          45,
+          -0.4
+        ],
+        [
+          49,
+          0.7
+        ],
+        [
+          55,
+          0.2
+        ]
+      ],
+      "Nurse": [
+        [
+          0,
+          0
+        ],
+        [
+          3,
+          -0.7
+        ],
+        [
+          6,
+          0.3
+        ],
+        [
+          8,
+          -0.8
+        ],
+        [
+          10,
+          0.2
+        ],
+        [
+          13,
+          -0.6
+        ],
+        [
+          16,
+          0.6
+        ],
+        [
+          19,
+          0
+        ],
+        [
+          27,
+          0
+        ],
+        [
+          30,
+          -0.8
+        ],
+        [
+          33,
+          -0.4
+        ],
+        [
+          36,
+          0.5
+        ],
+        [
+          38,
+          0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          45,
+          -0.3
+        ],
+        [
+          49,
+          0.6
+        ],
+        [
+          55,
+          0.1
+        ]
+      ],
+      "Fox": [
+        [
+          0,
+          0
+        ],
+        [
+          8,
+          0.3
+        ],
+        [
+          17,
+          -0.2
+        ],
+        [
+          27,
+          0.1
+        ],
+        [
+          37,
+          -0.3
+        ],
+        [
+          45,
+          0
+        ],
+        [
+          47,
+          0.8
+        ],
+        [
+          50,
+          0.2
+        ],
+        [
+          55,
+          0
+        ]
+      ]
+    },
+    "eye_landmarks": {
+      "Dino": {
+        "1": [
+          [
+            548,
+            335,
+            42,
+            43
+          ],
+          [
+            683,
+            304,
+            17,
+            29
+          ]
+        ],
+        "2": [
+          [
+            548,
+            335,
+            42,
+            43
+          ],
+          [
+            683,
+            304,
+            17,
+            29
+          ]
+        ],
+        "3": [
+          [
+            570,
+            342,
+            43,
+            43
+          ],
+          [
+            696,
+            309,
+            17,
+            29
+          ]
+        ],
+        "4": [
+          [
+            552,
+            357,
+            43,
+            43
+          ],
+          [
+            679,
+            339,
+            17,
+            32
+          ]
+        ],
+        "5": [
+          [
+            585,
+            344,
+            74,
+            81
+          ],
+          [
+            755,
+            300,
+            24,
+            60
+          ]
+        ],
+        "6": [
+          [
+            597,
+            343,
+            41,
+            42
+          ],
+          [
+            718,
+            314,
+            16,
+            28
+          ]
+        ],
+        "7": [
+          [
+            579,
+            349,
+            42,
+            42
+          ],
+          [
+            702,
+            318,
+            17,
+            29
+          ]
+        ],
+        "8": [
+          [
+            585,
+            344,
+            74,
+            81
+          ],
+          [
+            755,
+            300,
+            24,
+            60
+          ]
+        ],
+        "9": [
+          [
+            559,
+            336,
+            42,
+            43
+          ],
+          [
+            689,
+            306,
+            17,
+            29
+          ]
+        ],
+        "10": [
+          [
+            590,
+            342,
+            42,
+            43
+          ],
+          [
+            708,
+            315,
+            17,
+            29
+          ]
+        ]
+      },
+      "Nurse": {
+        "1": [
+          [
+            1282,
+            348,
+            15,
+            21
+          ],
+          [
+            1343,
+            353,
+            23,
+            23
+          ]
+        ],
+        "2": [
+          [
+            1225,
+            336,
+            13,
+            20
+          ],
+          [
+            1286,
+            347,
+            23,
+            23
+          ]
+        ],
+        "3": [
+          [
+            1260,
+            344,
+            14,
+            20
+          ],
+          [
+            1324,
+            350,
+            23,
+            23
+          ]
+        ],
+        "4": [
+          [
+            1222,
+            368,
+            15,
+            20
+          ],
+          [
+            1285,
+            370,
+            24,
+            22
+          ]
+        ],
+        "5": [
+          [
+            1179,
+            350,
+            18,
+            30
+          ],
+          [
+            1304,
+            380,
+            34,
+            31
+          ]
+        ],
+        "6": [
+          [
+            1215,
+            327,
+            13,
+            20
+          ],
+          [
+            1274,
+            337,
+            23,
+            23
+          ]
+        ],
+        "7": [
+          [
+            1215,
+            379,
+            15,
+            20
+          ],
+          [
+            1283,
+            382,
+            24,
+            22
+          ]
+        ],
+        "8": [
+          [
+            1179,
+            350,
+            18,
+            30
+          ],
+          [
+            1304,
+            380,
+            34,
+            31
+          ]
+        ],
+        "9": [
+          [
+            1285,
+            342,
+            15,
+            20
+          ],
+          [
+            1346,
+            351,
+            23,
+            23
+          ]
+        ],
+        "10": [
+          [
+            1232,
+            341,
+            14,
+            20
+          ],
+          [
+            1294,
+            351,
+            23,
+            23
+          ]
+        ]
+      },
+      "Fox": {
+        "1": [
+          [
+            228,
+            380,
+            11,
+            15
+          ],
+          [
+            276,
+            379,
+            9,
+            14
+          ]
+        ],
+        "10": [
+          [
+            236,
+            380,
+            11,
+            15
+          ],
+          [
+            281,
+            378,
+            9,
+            14
+          ]
+        ]
+      }
+    },
+    "legacy_blink_times_not_executed": {
+      "Dino": [
+        2.1,
+        8.6,
+        16.1,
+        23.8,
+        35,
+        43.7,
+        51.4
+      ],
+      "Nurse": [
+        5.7,
+        10,
+        18.7,
+        22.2,
+        31.8,
+        39.2,
+        47.4,
+        53
+      ],
+      "Fox": [
+        7.5,
+        20.5,
+        33.9,
+        48.6
+      ]
+    },
+    "shift_gain": 1.55,
+    "breath_gain": 1.55,
+    "tilt_per_unscaled_shift_degrees": 0.45,
+    "reading_closeup_gains": {
+      "shift": 0.25,
+      "tilt": 0.2,
+      "breath": 0.4,
+      "gesture": 0
+    },
+    "method": "bounded connected source displacement; approximate inverse sample; premultiplied RGBA remap",
+    "full_skeletal_rig": false,
+    "painted_blink_enabled": false
+  },
+  "hand_repairs": [
+    {
+      "shot": 1,
+      "box": [
+        745,
+        508,
+        876,
+        625
+      ],
+      "foreground_seeds": [
+        [
+          837,
+          566,
+          6
+        ],
+        [
+          830,
+          578,
+          6
+        ],
+        [
+          813,
+          584,
+          6
+        ],
+        [
+          807,
+          532,
+          7
+        ]
+      ],
+      "new_visible_pixels": 0
+    },
+    {
+      "shot": 3,
+      "box": [
+        739,
+        415,
+        895,
+        570
+      ],
+      "foreground_seeds": [
+        [
+          861,
+          490,
+          8
+        ],
+        [
+          854,
+          502,
+          7
+        ],
+        [
+          839,
+          513,
+          7
+        ],
+        [
+          824,
+          457,
+          5
+        ]
+      ],
+      "new_visible_pixels": 0
+    },
+    {
+      "shot": 9,
+      "box": [
+        760,
+        511,
+        891,
+        627
+      ],
+      "foreground_seeds": [
+        [
+          858,
+          566,
+          7
+        ],
+        [
+          851,
+          580,
+          7
+        ],
+        [
+          831,
+          587,
+          7
+        ],
+        [
+          825,
+          534,
+          7
+        ]
+      ],
+      "new_visible_pixels": 0
+    }
+  ],
+  "hand_padding_pixels": 12,
+  "fingertip_alpha_required_gt": 250,
+  "runtime": {
+    "python": "3.12.16",
+    "Pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "opencv-python-headless": "4.11.0.86",
+    "ffmpeg": "7.1.5",
+    "font_regular": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    "font_bold": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+    "dependencies_fully_vendored": false,
+    "fresh_windows_rebuild_verified": false
+  },
+  "reproduction": {
+    "original_delivery_count": 35,
+    "deliveries": [
+      {
+        "path": "deliverables/Dino_Clinic_Scene_v3.mp4",
+        "size_bytes": 7653785,
+        "sha256": "3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764"
+      },
+      {
+        "path": "deliverables/Dino_Clinic_Scene_v3.srt",
+        "size_bytes": 887,
+        "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49"
+      },
+      {
+        "path": "deliverables/Dino_Clinic_Scene_v3.html",
+        "size_bytes": 10207005,
+        "sha256": "94eb2553a6df6005d4c644a30a784b56070b5585a1b490ec444136ac173b013b"
+      },
+      {
+        "path": "deliverables/Dino_Clinic_Scene_v3_Source.zip",
+        "size_bytes": 64677060,
+        "sha256": "5ee6c2f493bd5ff8ecf4de6d3233a109715082a751951f5e1f81b381527572f4"
+      }
+    ],
+    "master_parts_manifest": "archives/clinic-film-v3-media/manifest.json",
+    "source_receipt": "studies/clinic-mixup/film-v3/evidence/source-restoration.json",
+    "rgb_sha256": {
+      "13.8": "a1eb8ae19bacc14651f6db093a681b7fafd8a718b44690d4194136846bdced66",
+      "33.3": "362d382f6c988b7dd232818657f9929592def8d767f0d82b4dbbae22e221e046"
+    },
+    "source_zip_entry_count": 130,
+    "source_zip_inventory_count": 128,
+    "exact_fresh_full_encode_verified": false,
+    "generative_prompt_identity_guaranteed": false
+  },
+  "source_bindings": [
+    {
+      "path": "studies/clinic-mixup/film-v3/build.py",
+      "size_bytes": 13936,
+      "sha256": "8983aa8c864d82547ad3c4ee8093c85fd98e3a76eb71071e253954a34d04f4f6"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/face_controls.py",
+      "size_bytes": 10900,
+      "sha256": "210576adc3a2ce3531e5d03b411c9bdcf574f919c9c3bfc33fba523c6b98e60a"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/repair_hands.py",
+      "size_bytes": 4023,
+      "sha256": "04a663101b23381b6f84dd835e3d9e88240ded86de2a5e6581acb0056d067dec"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/verify_faces.py",
+      "size_bytes": 3065,
+      "sha256": "364d237b892f7281674d1f9820387028f40f79a9c1e9a12351f11d75c5130457"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/package.py",
+      "size_bytes": 4479,
+      "sha256": "0fcaf11ba9d392d28199b7e3db45a8ca0aa72308ee11704a26266f361d4e88c3"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/export_source.py",
+      "size_bytes": 2038,
+      "sha256": "ef7fa154dee8606ec79d3d5b908cb837a795ed1a6330606f9015415188823540"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/assets/layers.json",
+      "size_bytes": 5361,
+      "sha256": "f442569aba1b56a19bf214445ac0c7775e7ac2e6b2e4cce153e24e6479bbf9a8"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/face-hand-verification.json",
+      "size_bytes": 1946,
+      "sha256": "cadbe436650a9bddbc18c2adb771386869e9070543164fb5b80a41d47d78e7ea"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/hand-repair.json",
+      "size_bytes": 1080,
+      "sha256": "3b452f963c14dc77a1ccb265d555b3060c18bbc8b478df2dd044034939d6cb4f"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/verification.json",
+      "size_bytes": 1690,
+      "sha256": "d9e92a0c9f758bafc7e12c21352d9aaf219d17af483069960a93d251d65c5db6"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/source-restoration.json",
+      "size_bytes": 328,
+      "sha256": "fc99702b60818286bad70530161fad2bc786fdbdf207da40f5ca7b08b3c9d9f8"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v3/evidence/preview-verification.json",
+      "size_bytes": 329,
+      "sha256": "a42cf5fbfb4c3d3efe19ae89b95602f3eaf1744f51ee767a3f1947d5b019edbb"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v1/scene-list.json",
+      "size_bytes": 6501,
+      "sha256": "06896e7005e2ba37795c659a98a36119d793c86c8461795798256b4b6d0799f6"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/storyboard.json",
+      "size_bytes": 6087,
+      "sha256": "8f5243f6bf2f46a39c6502fa42a5e1dc591080e47751cb3f132ed8c56a51aed1"
+    },
+    {
+      "path": "studies/clinic-mixup/storyboard-v1/image_prompts.json",
+      "size_bytes": 27069,
+      "sha256": "8896ada9a62b7fcc69af1eb41c92abec1843462e056f9147ab28f80c5dc1b2fe"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v2/DEPENDENCIES.txt",
+      "size_bytes": 537,
+      "sha256": "492a91d2a735282c96474452e1032c45f922af8b2e43c7737ea46f3b5f1af37b"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v2/assets/layers.json",
+      "size_bytes": 5079,
+      "sha256": "bea37d0fa72391c00881038a0272d5c19625712a4cda18b20054f0507b95f202"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v2/assets/muzzle-atlas-map.json",
+      "size_bytes": 1476,
+      "sha256": "b414bced224256ec875fe03e5de02dbde838379541ac36157fde2ad07f2d2fcc"
+    },
+    {
+      "path": "studies/clinic-mixup/film-v2/evidence/geometry-verification.json",
+      "size_bytes": 8653,
+      "sha256": "ad51711a8a16b3f7b1db247284db564e2c107b39378f06039739e620ff02bf4b"
+    }
+  ],
+  "quality_gates": {
+    "mouth_border_nose_exterior_alpha": "passed at 9 controls x19 apertures",
+    "repaired_hands_rgb_and_landmarks": "passed for01/03/09; all10 poses visually compared",
+    "full_decode": "passed",
+    "original_pcm_and_reference_aac": "passed",
+    "body_geometry": "v2 shared motion report:306 samples, minimum sampled Jacobian0.9308276176452637; not exhaustive new v3-alpha topology",
+    "final_encoded_samples": 17,
+    "normal_speed_browser_playback": "not performed in production host; Chromium executable missing",
+    "creative_acceptance": "director accepted delivered corrected scene"
+  },
+  "permissions": {
+    "clinic_backup_production_branch_authorized": true,
+    "main_merge_authorized": false,
+    "pages_publication_authorized": false,
+    "new_actions_authorized": false
+  },
+  "new_scene_policy": "Reuse principles and verified source; author new per-pose coordinates, storyboard, timings, controls and evidence; do not blindly reuse clinic constants."
+}

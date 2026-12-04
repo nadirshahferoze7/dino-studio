@@ -1,4 +1,9 @@
 # START HERE — Project DINO independent production handoff
+
+## Latest checkpoint — accepted clinic v3, 4 December 2026
+
+Start with [the clinic production manual](docs/clinic-production/README.md), [approval](docs/clinic-production/APPROVAL.md) and [machine restart prompt](docs/clinic-production/RESTART_PROMPT.md) for this scene. The director accepted the corrected55-second film and requested these complete reproducibility notes. All35 original exports are recoverable from Git; the manual distinguishes exact-byte recovery, preserved-source rendering and new artwork generation. Run tools/verify_clinic_handoff.py and tools/verify_clinic_production_manual.py. Earlier pending/rebuild notes below are historical. Scene/media/source bytes remain immutable; no new film or polishing is requested.
+
 Updated 2026-12-03. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
 
 ## Current approved baseline

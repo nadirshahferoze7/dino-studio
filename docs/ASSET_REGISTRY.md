@@ -1,5 +1,9 @@
 # Asset registry — import backlog
 
+## Current clinic production handoff — 4 December 2026
+
+Director accepted corrected film-v3. docs/clinic-production/README.md is the current reproduction entry point; APPROVAL.md records bounded acceptance. The manual binds original source/evidence, exact timeline/captions, source-image methods, face/hand repairs and runtime, and includes a machine contract, failure ledger and restart prompt. New notes are separate from immutable historical source/exports. All35 original artifacts and two selected RGB frames were reproduced again for this documentation. Original canonical visual and voice references are unchanged.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 

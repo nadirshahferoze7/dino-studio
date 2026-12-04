@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "bound_source_files": 19,
+  "dialogue_lines": 8,
+  "caption_cues": 13,
+  "storyboard_frames": 10,
+  "shot_intervals": 13,
+  "master_parts_checked": 15,
+  "exact_export_recipes": 35,
+  "local_manual_links_checked": 9,
+  "scope": "Contract/source/evidence/media-part checks; not a new visual or player review",
+  "contract_sha256": "99c794fd9151e1006a314e13e0ec609e1fb24336eb920a774c69ce01ceeb66bc",
+  "source_smoke": {
+    "status": "passed",
+    "source_inventory_files": 128,
+    "fresh_process_rgb_sha256": {
+      "13.8": "a1eb8ae19bacc14651f6db093a681b7fafd8a718b44690d4194136846bdced66",
+      "33.3": "362d382f6c988b7dd232818657f9929592def8d767f0d82b4dbbae22e221e046"
+    },
+    "scope": "Two raw RGB renders from original extracted source; no full encode or player test"
+  },
+  "negative_contract_tests": [
+    {
+      "case": "changed_source_hash",
+      "result": "rejected as required",
+      "error": "Verification failed: Bound source differs: studies/clinic-mixup/film-v3/build.py"
+    },
+    {
+      "case": "shortened_reading_hold",
+      "result": "rejected as required",
+      "error": "Verification failed: Quiet intervals differ"
+    }
+  ],
+  "exact_original_artifacts_restored": 35,
+  "original_source_zip_crc": "passed",
+  "original_source_zip_entries": 130,
+  "recorded_date": "2026-12-04",
+  "fresh_extracted_source_face_regressions": "passed:9 controls x19 apertures;3 hand RGB/landmark sets",
+  "scene_source_or_media_modified": false,
+  "full_movie_rerendered_for_documentation": false
+}

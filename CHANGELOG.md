@@ -1,5 +1,12 @@
 # Production history
 
+## 2026-12-04 — accepted clinic v3; reproducible production manual
+
+- Recorded the director's “this is amazing” acceptance of the corrected55-second clinic scene, bounded to the delivered film-v3 and unchanged canonical references.
+- Added docs/clinic-production: directing/learning score, original dialogue/caption and prop contracts, exact implementation/parameters, preserved versus reconstructed artwork prompt provenance, rejected-method ledger, isolated source rebuild, packaging-template caveat, reusable agent procedure and provider-neutral restart prompt.
+- Added a machine-readable scene contract bound to19 original source/evidence files and tools/verify_clinic_production_manual.py. Recovered all35 exact artifacts again; original source ZIP CRC/128-entry inventory and two fresh-process RGB reference renders passed. Original scene/source/exports and prior QA bytes are unchanged. Host normal-speed browser playback remains unperformed; no new full encode or offline Windows install is claimed.
+- Updated current entry points and source manifest. Preserve production/clinic-film-v2; no main merge, Pages publication or new Actions. Documentation remote durability requires commit/tree verification before completion is reported.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 
