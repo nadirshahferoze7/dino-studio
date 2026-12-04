@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "asset_type": "single six-panel illustrated story card",
+  "scene": "Dino Spots the Clinic Mix-Up",
+  "status": "prepared for director use; derivative illustration, not new canonical artwork",
+  "generator": "built-in image generation",
+  "prompt": "Use case: illustration-story.\nAsset type: ONE finished, high-resolution portrait comic story card for a LinkedIn post, readable when clicked open. Target 4:5 aspect ratio, approximately 2048 x 2560 or higher. This is a single image containing the complete story in SIX carefully ordered panels, two columns by three rows. Create a polished editorial learning comic, not a thumbnail contact sheet.\nINPUT REFERENCES (all supporting identity/story/style references, not edit targets): image 1 established clinic arrival; image 2 wrong-card versus wristband comparison; image 3 corrected-card comparison; image 4 seated fox introduction. Preserve exactly these original character identities and warm polished 3D-animation illustration style, green Dino's rounded head/muzzle/amber eyes, smooth green skin/cream underside, red scarf, brown right-hip satchel with gold buckle; same cream rabbit nurse in teal scrubs and orange fox in navy cardigan and brown trousers. No spikes, hair or crests on Dino. No mirroring his outfit or wristband. Band is on his anatomical LEFT wrist, nearest nurse. Fox stays seated in the same chair.\nDESIGN: warm ivory page with dark forest-green typography, thin generous gutters, rounded panel edges, small gold numbered tabs; rich warm woodland-clinic panels with consistent round window, golden daylight, connected anatomy and expressive restrained acting. High contrast, large crisp readable lettering and generous margins. Each panel has a SMALL summary label at top-left plus clear action/image, occasional large concise speech bubbles. Guide reading left-to-right then down. Do not crop hands, fingers, ears or crucial labels. Keep artwork uncluttered. Use varied medium shots and the necessary comparison closeups. Do not simply stack full screenshots with tiny text.\nTOP HEADER, exact text:\n\"A LITTLE QUESTION HELPED.\"\nSubtitle: \"Dino spots the clinic mix-up\"\nPANEL 1 top-left label: \"1  ARRIVAL\"\nScene: Dino at left explains his visit to nurse at right; nurse asks kindly, Dino responds; fox seated quietly in background. Two concise bubbles with clearly correct tails:\nNURSE: \"Your name and birthday?\"\nDINO: \"Dino Alder. June twelfth.\"\nSmall narration at panel bottom: \"Dino arrives for his checkup.\"\nPANEL 2 top-left label: \"2  NOTICE\"\nClose view of Dino comparing his left wristband and the WRONG purple-header card held by nurse; thoughtful mildly concerned, CLOSED mouth. Make the two sets of identifiers large, clear and independently readable. Band reads EXACTLY \"Dino Alder\" and \"12 June 2016\". Purple card reads \"CHECKUP CARD\", \"Dino Ash\", \"21 June 2016\". These details MUST differ; do not accidentally correct the wrong card in this panel. Narration: \"The name and birthday do not match.\"\nPANEL 3 top-left label: \"3  SPEAK UP\"\nDino politely indicating card then wristband, small speaking mouth, nurse attentively listening with closed mouth. One large bubble, tail to DINO:\n\"That card says June twenty-first. Mine says June twelfth.\"\nNo premature relief or huge smile.\nPANEL 4 top-left label: \"4  RECHECK\"\nNurse gives compassionate attention then verifies the wrong card; Dino calmly waits. Nurse speech bubble:\n\"Thanks for speaking up. Let me check.\"\nBottom narration: \"The card belongs to another patient.\"\nPANEL 5 top-left label: \"5  CONFIRM\"\nNurse holds the CORRECT card with DARK TEAL header. Dino checks it against same left-wrist band; both now clearly read \"Dino Alder\" and \"12 June 2016\". Show a relieved small smile after checking. Dino bubble:\n\"I'm glad I asked.\"\nBottom narration: \"Now both details match.\"\nPANEL 6 top-left label: \"6  UNDERSTAND\"\nFox remains SEATED far-left in same chair; gently raises one hand. Dino and nurse turn their eyes/head toward fox, both listening, closed mouths. Nurse still holds corrected teal card low near waist. Bubble tail points clearly to FOX:\n\"I'm Dino Ash. I'm waiting for my checkup too.\"\nBottom narration: \"Two patients. Similar names.\"\nBOTTOM TAKEAWAY, large clean exact text:\n\"Pay attention. Speak up. Check together.\"\nSmall credit at bottom:\n\"Project DINO | AI-assisted learning storytelling\"\nTEXT AND STORY RULES: ALL visible text in English, spelled accurately, readable, restrained. No additional hashtags, logos, fake buttons, QR code, fake hyperlinks, medical procedures, technology screens or EHR story. This is the accepted clinic identity mix-up scene, not a new plot. The nurse responds warmly without blame; concern follows noticing, relief follows corrected match. Keep all six panels distinct, logically ordered and visually cohesive. This one card must explain the entire scenario even without the video. Dialogue on this card is intentionally abridged from the film for readability.",
+  "reference_paths": [
+    "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png",
+    "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png",
+    "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png",
+    "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png"
+  ],
+  "layout": {
+    "columns": 2,
+    "rows": 3,
+    "panel_order": [
+      "Arrival",
+      "Notice",
+      "Speak up",
+      "Recheck",
+      "Confirm",
+      "Understand"
+    ]
+  },
+  "dialogue_policy": "Abridged from the accepted film for a single readable card; names, dates and story outcome preserved",
+  "review": {
+    "full_card_inspected": true,
+    "wrong_card": "Dino Ash / 21 June 2016",
+    "correct_band_and_card": "Dino Alder / 12 June 2016",
+    "fox_seated": true,
+    "corrected_card_retained_at_end": true,
+    "verbatim_full_film_dialogue": false
+  },
+  "image": {
+    "path": "studies/clinic-mixup/linkedin-card-v1/Dino_Clinic_Mixup_LinkedIn_Card_v1.png",
+    "size_pixels": [
+      1122,
+      1402
+    ],
+    "size_bytes": 2449179,
+    "sha256": "fcff1ecbdc70379e5369e49ebd845cf8ac557b98f02a84d56bee5bb133de263e"
+  },
+  "reference_sha256": {
+    "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1",
+    "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5",
+    "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991",
+    "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29"
+  }
+}

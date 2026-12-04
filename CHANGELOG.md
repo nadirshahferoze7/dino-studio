@@ -1,5 +1,9 @@
 # Production history
 
+## 2026-12-04 — complete LinkedIn story card
+
+Created studies/clinic-mixup/linkedin-card-v1/Dino_Clinic_Mixup_LinkedIn_Card_v1.png, a1122×1402 single-page six-panel illustration matching the accepted clinic characters/style. Preserved the mismatch, polite speak-up, warm recheck, corrected identity confirmation and seated other patient. Added the one-line post/tags and actual generation prompt/reference/output hashes; visually checked the full card and identity labels. Dialogue is intentionally abridged for card readability. Existing film-v3 source/media are unchanged.
+
 ## 2026-12-04 — accepted clinic v3; reproducible production manual
 
 - Recorded the director's “this is amazing” acceptance of the corrected55-second clinic scene, bounded to the delivered film-v3 and unchanged canonical references.

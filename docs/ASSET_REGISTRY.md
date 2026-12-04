@@ -1,5 +1,9 @@
 # Asset registry — import backlog
 
+## LinkedIn clinic story card — 4 December 2026
+
+studies/clinic-mixup/linkedin-card-v1 contains the1122×1402 six-panel PNG, ready-to-copy POST.md and generation.json with actual prompt, four accepted storyboard references and SHA-256 provenance. New marketing illustration for director use; not canonical character replacement. Wrong card:Dino Ash/21June2016; corrected card/band:Dino Alder/12June2016. Film-v3 remains the accepted video.
+
 ## Current clinic production handoff — 4 December 2026
 
 Director accepted corrected film-v3. docs/clinic-production/README.md is the current reproduction entry point; APPROVAL.md records bounded acceptance. The manual binds original source/evidence, exact timeline/captions, source-image methods, face/hand repairs and runtime, and includes a machine contract, failure ledger and restart prompt. New notes are separate from immutable historical source/exports. All35 original artifacts and two selected RGB frames were reproduced again for this documentation. Original canonical visual and voice references are unchanged.

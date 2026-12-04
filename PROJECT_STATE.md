@@ -1,5 +1,9 @@
 # Project state — updated 2026-12-04
 
+## Latest delivery — LinkedIn story card, 4 December 2026
+
+The director requested a one-line LinkedIn post, tags and one complete illustrated card to accompany the accepted video. studies/clinic-mixup/linkedin-card-v1 contains a six-panel story card, ready-to-copy POST.md and generation.json with the full actual prompt, source references, hashes and visual review. It covers arrival, mismatch, speaking up, recheck, confirmation and the seated fox's introduction. Dialogue is abridged for a single readable card; exact identity details/outcome are preserved. This is a new derivative illustration for director use, not a replacement character master or a change to film-v3. The accepted scene/production manual below remain unchanged.
+
 ## Current checkpoint — 4 December 2026
 Director accepted the corrected55-second clinic film-v3 (“this is amazing”) and requested a patient, machine-reproducible record of how it was made. Current acceptance: docs/clinic-production/APPROVAL.md. Current complete direction/implementation/recovery manual: docs/clinic-production/README.md; reusable agent procedure, restart prompt and machine contract are adjacent. Original master SHA-256:3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764. All35 original delivery files have verified exact Git-only recovery. Preserve original scene bytes and earlier evidence. Normal-speed v3 browser playback remains unperformed in the production host. The production manual is complete: payload3c74dcf19fc718efc65277e8aa32832e321c2d3c has20 changed paths and457 inventoried paths checked against remote Git, and a fresh fetched-commit export passed both verifiers and restored all35 exact deliveries. See docs/clinic-production/remote-verification.json. Next: director's next requested task; no further scene polishing or new film is requested. Older pending/rebuild notes below are chronological history.
 

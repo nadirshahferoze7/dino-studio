@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "scope": "Accepted clinic v3 source/evidence, original media parts/proxy, all35 exact exports, and machine-reproducible production manual",
+  "scope": "Accepted clinic v3 source/evidence, all35 exact exports, production manual, and LinkedIn six-panel story card",
   "files": [
     {
       "path": ".nojekyll",
@@ -16,15 +16,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 56921,
-      "sha256": "de280b8e5e92eb798c53fc982c2023cb5f2ebe0c4a90fc3f53f74ac5b0b19fdc",
-      "git_blob_sha1": "fc4a95bac3e33458d0495502730e05bcef227f86"
+      "size_bytes": 57500,
+      "sha256": "57a72f9476d2072f217316c01821ec1d619ff5a8c578aab63adfda7cb03a8bdb",
+      "git_blob_sha1": "b6f2d0a707ab5d66c8795ddd60be08423ccd8deb"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 77022,
-      "sha256": "b54ab4d3e9ce6cb4e46f699b07269304f4b30d9b8dbd9e30dc7839bb79c43c04",
-      "git_blob_sha1": "00085aaa5a1bf8fc8f926b0495f2d8112bff1a3b"
+      "size_bytes": 77762,
+      "sha256": "4609fce811c29c67e440966c74630ebbdc682174380ee0b0b72fed7e645d3320",
+      "git_blob_sha1": "ca0ff46dba0b1fdcb138878e8ac174fc7da0827f"
     },
     {
       "path": "README.md",
@@ -352,9 +352,9 @@
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
-      "size_bytes": 17552,
-      "sha256": "b19d7e1024dabc8d280011887821b202ee01fd381ad75038f030911c132eb68c",
-      "git_blob_sha1": "a145eb0d18a82f1682e7b1695665ec218f1f1712"
+      "size_bytes": 17995,
+      "sha256": "ac3aa1093d64b5785008205a470d5bf923a35c6c03c1959d0cb12bd9fd7b740a",
+      "git_blob_sha1": "7d66a1bfd492c3f45e94a20f56c9072c7550b400"
     },
     {
       "path": "docs/CHARACTER_BIBLE.md",
@@ -2509,6 +2509,24 @@
       "size_bytes": 762833,
       "sha256": "d118cac996e17d9c125013e3fe96b69c27790bffd10f6441b94973fa024ec6d6",
       "git_blob_sha1": "19b7e120c2efbfce3db422a39739d4d4088dcac8"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v1/Dino_Clinic_Mixup_LinkedIn_Card_v1.png",
+      "size_bytes": 2449179,
+      "sha256": "fcff1ecbdc70379e5369e49ebd845cf8ac557b98f02a84d56bee5bb133de263e",
+      "git_blob_sha1": "e2a65ecc3c9a754ab8920ebc690827dabd1ba5e0"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v1/POST.md",
+      "size_bytes": 307,
+      "sha256": "dc0e9d3bbdfef7a7c4991b8f017ab25f79ff3c41f216af922c2d8df74a0d3f72",
+      "git_blob_sha1": "7a5283a188803c658fb0ff107154c3f083abfb5b"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v1/generation.json",
+      "size_bytes": 6798,
+      "sha256": "d6347d16edac279497d4aa4d006b4f53a16327637662a9da4e5c745699f133d2",
+      "git_blob_sha1": "2feb904310630f092a8bf0eafebadfbe242396ca"
     },
     {
       "path": "studies/clinic-mixup/poses.json",
