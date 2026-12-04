@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "repository": "https://github.com/nadirshahferoze7/dino-studio",
+  "branch": "production/clinic-film-v2",
+  "payload_commit": "3c74dcf19fc718efc65277e8aa32832e321c2d3c",
+  "tree_sha": "3958fc0e336bb32f0cee70ae36be34f26a1ccd8f",
+  "changed_paths_verified": 20,
+  "inventory_paths_verified": 457,
+  "verification": "Remote Git blob SHA-1 and size match every changed path and inventoried source/artifact; local source restoration evidence is in verification.json",
+  "all_changed_files_are_text": true,
+  "source_media_unchanged": true,
+  "fresh_fetched_commit_export": "passed both handoff and production-manual verifiers",
+  "exact_original_artifacts_restored_from_remote": 35,
+  "current_creative_status": "director accepted corrected clinic v3",
+  "normal_speed_browser_playback": "not performed in production host",
+  "scope": "Receipt for the specified documentation payload commit; later receipt/status metadata has separate Git tree verification"
+}

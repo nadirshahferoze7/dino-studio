@@ -16,15 +16,15 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 56729,
-      "sha256": "3f5d9d763f1c2a199430ee59d252e2295ad0102cbe33e84b532f5a37737bceba",
-      "git_blob_sha1": "4b89cf757eba453c5242eed4471bbc0168be7fd6"
+      "size_bytes": 56921,
+      "sha256": "de280b8e5e92eb798c53fc982c2023cb5f2ebe0c4a90fc3f53f74ac5b0b19fdc",
+      "git_blob_sha1": "fc4a95bac3e33458d0495502730e05bcef227f86"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 76740,
-      "sha256": "4cf366830c13f49e1fe4c72908f05e8d80adf2adf59d9deeb7d3f5a190eeeaf6",
-      "git_blob_sha1": "f7a20214fd449dbbebb48b81d04755f6062181df"
+      "size_bytes": 77022,
+      "sha256": "b54ab4d3e9ce6cb4e46f699b07269304f4b30d9b8dbd9e30dc7839bb79c43c04",
+      "git_blob_sha1": "00085aaa5a1bf8fc8f926b0495f2d8112bff1a3b"
     },
     {
       "path": "README.md",
@@ -448,9 +448,9 @@
     },
     {
       "path": "docs/clinic-production/README.md",
-      "size_bytes": 7966,
-      "sha256": "aea038438d9129c7bcfb2c2ae6b6e0fb92129c039c2142aaeff1cb81f6476ee5",
-      "git_blob_sha1": "f7a380207e5a27be38bb74b4b30e16cb84c73aeb"
+      "size_bytes": 8224,
+      "sha256": "dce5ec89206024dc7266426d3b9ecaf249112a224460cc88177141d382041a86",
+      "git_blob_sha1": "e055dfe093bda9fd09c7b3e2be45f9c855d05441"
     },
     {
       "path": "docs/clinic-production/REBUILD.md",
@@ -463,6 +463,12 @@
       "size_bytes": 3250,
       "sha256": "9334cbf1c1fc5f1cf9dc0c87110cbe799a626b8a8eb546cab1186be7004d24c0",
       "git_blob_sha1": "22b91038c1d188461018da403fc326c80d070a09"
+    },
+    {
+      "path": "docs/clinic-production/remote-verification.json",
+      "size_bytes": 983,
+      "sha256": "069c6a30c6e6bb8c154dcc4b3a8554a0564ed54273cba9ba8c5e649e87490faf",
+      "git_blob_sha1": "0a263495a1d429a7c6e44f15c3c23e1183fe8db8"
     },
     {
       "path": "docs/clinic-production/requirements.txt",
@@ -478,9 +484,9 @@
     },
     {
       "path": "docs/clinic-production/verification.json",
-      "size_bytes": 1540,
-      "sha256": "210f903517451e56a331f8a49455217903e083255ea8b26391d1b95cfd05f92d",
-      "git_blob_sha1": "c5d881c56fc50f8d5d3b839c3ffe6c98ba7db953"
+      "size_bytes": 1541,
+      "sha256": "7fdaa34c98b9ac2d1f2c7a8e85bb4f3b42c46b194772c393e7449c4493ec63c3",
+      "git_blob_sha1": "def6c87e939c8811f103804c2e1062a475a7b076"
     },
     {
       "path": "studies/clinic-mixup/README.md",

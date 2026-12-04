@@ -7,7 +7,7 @@
   "shot_intervals": 13,
   "master_parts_checked": 15,
   "exact_export_recipes": 35,
-  "local_manual_links_checked": 9,
+  "local_manual_links_checked": 11,
   "scope": "Contract/source/evidence/media-part checks; not a new visual or player review",
   "contract_sha256": "99c794fd9151e1006a314e13e0ec609e1fb24336eb920a774c69ce01ceeb66bc",
   "source_smoke": {

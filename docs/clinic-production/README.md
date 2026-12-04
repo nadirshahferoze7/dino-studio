@@ -19,6 +19,8 @@ This manual is written for a new production agent with no conversation history. 
 | [RESTART_PROMPT.md](RESTART_PROMPT.md) | A provider-neutral prompt to resume with another agent |
 | [scene-contract.json](scene-contract.json) | Machine-readable timings, invariants, evidence and source bindings |
 | [APPROVAL.md](APPROVAL.md) | Current creative acceptance and its exact scope |
+| [verification.json](verification.json) | Local source reproduction, defect regressions and negative contract checks |
+| [remote-verification.json](remote-verification.json) | Saved-commit path/hash verification and independent Git-only delivery recovery |
 
 For watching or restoring the accepted result, read REBUILD first. For a new scene, read DIRECTION and AGENT_PROCEDURE first, then the relevant implementation sections. For a mouth or hand regression, read IMPLEMENTATION and the failure ledger before experimenting.
 
