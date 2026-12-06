@@ -1,5 +1,10 @@
 # Production history
 
+## 2026-12-06 · Woodland Clinic interactive webpage v1 candidate
+- Adapted the six approved storyboard panels into a responsive static lesson with two scored decisions, choice-specific feedback and a restartable recap.
+- Exported lightweight panels from the checksum-verified v3 PDF and captured desktop and mobile-width review images. Checked keyboard submission, answer locking, back navigation and scores of 0, 1 and 2 in Chromium.
+- Recorded the run and panel rebuild instructions in the [interactive handoff](studies/clinic-ehr-storyboard/interactive/v1/README.md).
+
 ## 2026-12-06 · Woodland Clinic EHR storyboard v1 to v3
 - Archived the six early digital-workflow cards and the three six-page PDF versions with build scripts, exact artwork, checksums and reviewed contact sheets.
 - Established the paper baseline, MR-number lookup with identity confirmation, duplicate-entry decision, proposed shared EHR, and a measured two-desk trial without invented results.
