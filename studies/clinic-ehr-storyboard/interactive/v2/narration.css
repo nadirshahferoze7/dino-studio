@@ -1,0 +1,58 @@
+.illustration { position: relative; }
+
+.image-speaker {
+  position: absolute;
+  z-index: 1;
+  left: var(--speaker-x);
+  top: var(--speaker-y);
+  transform: translate(-50%, calc(-100% - .6rem));
+  pointer-events: none;
+  padding: .24rem .46rem;
+  border: 1px solid #fffdf4;
+  border-radius: .35rem;
+  background: #16392f;
+  color: #fffdf4;
+  box-shadow: 0 .13rem .4rem #132d26a0;
+  font-size: clamp(.69rem, 1.55vw, .9rem);
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.image-speaker::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - .24rem);
+  top: 100%;
+  width: 0;
+  height: 0;
+  border: .24rem solid transparent;
+  border-top-color: #16392f;
+}
+
+.image-speaker[data-speaker="Narrator"] {
+  left: auto;
+  right: .55rem;
+  top: .55rem;
+  transform: none;
+}
+.image-speaker[data-speaker="Narrator"]::after { display: none; }
+
+.audio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-top: .9rem;
+}
+#audio-error { font-size: .85rem; color: #755322; }
+.story .spoken-line {
+  border-inline-start: .22rem solid transparent;
+  margin-inline-start: -.65rem;
+  padding: .3rem .43rem;
+}
+.spoken-line[aria-current="true"], legend[aria-current="true"] {
+  background: #ebf2e5;
+  border-inline-start: .22rem solid #356349;
+}
+legend[aria-current="true"] { padding-inline-start: .43rem; }
+.line-speaker { font-weight: 780; }

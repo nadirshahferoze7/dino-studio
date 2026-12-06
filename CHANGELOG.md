@@ -1,5 +1,10 @@
 # Production history
 
+## 2026-12-06 · Woodland Clinic narrated interactive webpage v2 candidate
+- Recorded 17 story, dialogue and decision-prompt lines using the pinned clinic audio pipeline. Reused Dino's approved voice and Rabbit Nurse's accepted-scene voice.
+- Added scene play, pause and replay, current-line highlighting and a speaker label anchored in the existing illustration. The scored decisions still wait for the learner's answer.
+- Verified playback cues and navigation in desktop and mobile-width Chromium and decoded all six MP3 tracks. See the [narrated lesson handoff](studies/clinic-ehr-storyboard/interactive/v2/README.md).
+
 ## 2026-12-06 · Woodland Clinic interactive webpage v1 candidate
 - Adapted the six approved storyboard panels into a responsive static lesson with two scored decisions, choice-specific feedback and a restartable recap.
 - Exported lightweight panels from the checksum-verified v3 PDF and captured desktop and mobile-width review images. Checked keyboard submission, answer locking, back navigation and scores of 0, 1 and 2 in Chromium.

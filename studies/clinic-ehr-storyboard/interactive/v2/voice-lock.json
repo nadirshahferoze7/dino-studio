@@ -1,0 +1,23 @@
+{
+  "engine": "HeadTTS",
+  "engineVersion": "1.3.0",
+  "runtimeLockRef": "27d592dbe3de8491836eb7be608240a868338953",
+  "model": "onnx-community/Kokoro-82M-v1.0-ONNX-timestamped",
+  "revision": "dd4401a9add81ac692d20e240d22ec9dda82cc29",
+  "cast": {
+    "Dino": { "voice": "dino_fenrir_michael_30_70", "language": "en-us", "status": "Approved DINO-voice-1.1, 30% Fenrir and 70% Michael" },
+    "Nurse": { "voice": "af_heart", "language": "en-us", "status": "Rabbit Nurse voice used in the accepted clinic film" },
+    "Bird": { "voice": "am_liam", "language": "en-us", "status": "New Bird voice candidate" },
+    "Narrator": { "voice": "bf_emma", "language": "en-us", "status": "Narrator for this lesson" }
+  },
+  "files": {
+    "config.json": "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f",
+    "tokenizer.json": "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34",
+    "tokenizer_config.json": "be1cb066d6ef6b074b3f15e6a6dd21ac88ff3cdaedf325f0aaed686c70f75d20",
+    "onnx/model.onnx": "651ea8291843a92276a4a003581a215cb07d15e47dde6fcfb1b768f9a1682054",
+    "voices/dino_fenrir_michael_30_70.bin": "7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4",
+    "voices/af_heart.bin": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b",
+    "voices/am_liam.bin": "52403be32fd047c6a44517cb0bcd6b134f2a18baa73e70ef41651e0eab921ade",
+    "voices/bf_emma.bin": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73"
+  }
+}
