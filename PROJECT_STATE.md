@@ -1,4 +1,10 @@
-# Project state — updated 2026-11-28
+# Project state — updated 2026-12-07
+
+## 2026-12-07 — Woodland Clinic: Ready to Go Home?
+
+Text storyboard checkpoint for the fictional discharge story on `production/woodland-clinic-ready-to-go-home`. The [storyboard](studies/woodland-clinic-ready-to-go-home/STORYBOARD.md) follows one family, AI-assisted evidence retrieval, Rabbit’s source check, ten planned discharges, one-week follow-up and the nurse’s decision to assign ownership and timing for unresolved transport. The [handoff](studies/woodland-clinic-ready-to-go-home/README.md) records the official questionnaire and findings, creative decisions, canon references and supporting voice proposals.
+
+Scope is text and research. The published CQC findings and questionnaire support the cited figures and question wording. No media was produced for this checkpoint. Resume by opening the storyboard and checking the evidence notes, then move to shot and dialogue planning after creative review.
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.

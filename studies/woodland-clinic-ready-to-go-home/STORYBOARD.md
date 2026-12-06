@@ -1,0 +1,45 @@
+# Woodland Clinic — Ready to Go Home?
+
+## 1. Two questions at the bedside
+
+A father is preparing to go home after surgery for a broken thigh bone. His daughter looks through the discharge papers.
+
+**Daughter** “I know Dad needs physio. Who do I call to book it? And how will I get him there?”
+
+## 2. Dino asks AI to find the relevant data
+
+Dino opens England’s 2025 Adult Inpatient Survey. He asks for the evidence behind the two problems the daughter raised.
+
+**Dino** “Find the questions about information for carers and support after discharge. Show me the results, who was counted and where each figure came from.”
+
+## 3. Rabbit checks the numbers against the source
+
+Rabbit opens the original questionnaire and the published results. On screen, match Q38 to **26%** and Q43 to **24%**. Q38 measures whether families or carers got the necessary information before discharge. Q43 measures whether patients received enough health or social care support after discharge. Use the [evidence notes](README.md#survey-evidence) for captions and respondent context.
+
+**Rabbit** “The first figure is from the patient’s perspective. The second answers a different question. We can use both to decide what to check here.”
+
+**Dino** “Then let’s check two things. Can the family explain the plan? And can they actually carry it out?”
+
+## 4. The nurse sets up a ten-discharge pilot
+
+Dino brings those two questions to the discharge nurse. She agrees to try the check with the next ten patients who’ll rely on someone at home, beginning with this family. The nurse records whether the family can explain the plan, whether a walking aid is ready when needed, whether they can arrange physiotherapy and whether transport is confirmed. The team logs any unresolved barriers and follows up after one week.
+
+**Nurse** “Let’s write down what’s sorted before they leave and what still needs follow-up.”
+
+## 5. The first family tries the check
+
+At the bedside, the daughter explains whom she’ll call about physiotherapy. The walking aid is ready. The nurse records transport as unconfirmed.
+
+**Daughter** “I’ll call the number you circled. I still have to find out if my brother can take us.”
+
+## 6. The follow-up shows what’s still open
+
+One week later, the daughter has booked the appointment, but her brother can’t drive them. The nurse checks when the appointment is and updates the same record.
+
+**Nurse** “I’ll check what transport help is available and call you back tomorrow.”
+
+## 7. The clinic makes one change
+
+Dino and the nurse review the first family’s entry. The daughter explained the plan and booked the appointment. Transport was flagged at discharge and the record had no follow-up owner or due date. The nurse adds two fields to the pilot sheet, **Who will follow up?** and **By when?**
+
+**Nurse** “From the next discharge, if a family still needs a ride, we’ll agree who’s following up and tell them when they’ll hear from us.”

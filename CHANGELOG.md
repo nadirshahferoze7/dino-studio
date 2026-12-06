@@ -1,5 +1,11 @@
 # Production history
 
+## 2026-12-07 — checkpoint the Woodland Clinic discharge storyboard
+
+- Added an editable seven-scene storyboard and source notes for CQC’s 2025 Adult Inpatient Survey (Q38 and Q43).
+- Preserved the analysis and ten-discharge pilot. The nurse acts on the one-week follow-up and adds an owner and due date for outstanding barriers. Removed audience questions from the narrative.
+- Linked the approved DINO-001 visual references and Voice B. Recorded supporting voices as proposals and the next production work as pending.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 
