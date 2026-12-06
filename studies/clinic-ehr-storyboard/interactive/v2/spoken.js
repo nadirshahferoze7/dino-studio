@@ -5,7 +5,7 @@ globalThis.clinicSpokenScenes = [
       ["Narrator", "Bird finds Dino’s paper file using his medical record (MR) number.", "Bird finds Dino's paper file using his medical record number."],
       ["Bird", "Your address?"],
       ["Dino", "12 Fern Lane.", "Twelve Fern Lane."],
-      ["Narrator", "You’re the clinic’s improvement lead. Watch what happens at both desks."],
+      ["Narrator", "You’re the clinic’s improvement lead. Watch what happens at both desks.", "You’re the clinic’s improvement leed. Watch what happens at both desks."],
     ],
   },
   {

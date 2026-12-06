@@ -14,7 +14,7 @@ globalThis.clinicAudioCues = [
     ],
     [
       9,
-      13.775
+      13.875
     ]
   ],
   [
