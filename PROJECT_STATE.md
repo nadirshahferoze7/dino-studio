@@ -1,5 +1,11 @@
 # Project state — updated 2026-12-07
 
+## 2026-12-07 — Woodland Clinic character lineup and narrator
+
+The [original cast lineup](studies/woodland-clinic-ready-to-go-home/character-lineup-v1.png) shows Rabbit, the badger discharge nurse, the daughter and her father as visual review candidates. [Cast notes](studies/woodland-clinic-ready-to-go-home/README.md#character-lineup-and-narration) record the artwork source, exact file checksum and intended deliveries. Use the approved Dino hero, turnaround and Voice B. Bella (`af_bella` in Kokoro) is selected for brief narration transitions. The [storyboard](studies/woodland-clinic-ready-to-go-home/STORYBOARD.md#6-the-follow-up-shows-whats-still-open) includes Bella’s one-week transition.
+
+Review the lineup with the approved Dino hero before preparing shots. Supporting-character voice casting, story-specific audio, scene artwork and animation are pending.
+
 ## 2026-12-07 — Woodland Clinic: Ready to Go Home?
 
 Text storyboard checkpoint for the fictional discharge story on `production/woodland-clinic-ready-to-go-home`. The [storyboard](studies/woodland-clinic-ready-to-go-home/STORYBOARD.md) follows one family, AI-assisted evidence retrieval, Rabbit’s source check, ten planned discharges, one-week follow-up and the nurse’s decision to assign ownership and timing for unresolved transport. The [handoff](studies/woodland-clinic-ready-to-go-home/README.md) records the official questionnaire and findings, creative decisions, canon references and supporting voice proposals.

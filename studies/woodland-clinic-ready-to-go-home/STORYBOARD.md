@@ -34,6 +34,8 @@ At the bedside, the daughter explains whom she’ll call about physiotherapy. Th
 
 ## 6. The follow-up shows what’s still open
 
+**Bella, narrator** “One week later.”
+
 One week later, the daughter has booked the appointment, but her brother can’t drive them. The nurse checks when the appointment is and updates the same record.
 
 **Nurse** “I’ll check what transport help is available and call you back tomorrow.”

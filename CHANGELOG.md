@@ -1,5 +1,10 @@
 # Production history
 
+## 2026-12-07 — Woodland Clinic cast and narration checkpoint
+
+- Saved the original PNG lineup for Rabbit, the badger discharge nurse, and the deer daughter and father as design candidates.
+- Recorded Bella (`af_bella`) as the selected narrator and marked her one-week transition in the storyboard. Dino retains Voice B. Story-specific recordings are pending.
+
 ## 2026-12-07 — checkpoint the Woodland Clinic discharge storyboard
 
 - Added an editable seven-scene storyboard and source notes for CQC’s 2025 Adult Inpatient Survey (Q38 and Q43).
