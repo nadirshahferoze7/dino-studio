@@ -99,3 +99,6 @@ v0.9.7-depth adds one exact30/70 style bank,3 fresh original chapter WAVs/engine
 
 ## 2026-11-28 — independent studio handoff
 Owner explicitly requires continuation even if OpenAI ceases operating. See START_HERE.md, docs/PORTABLE_PRODUCTION.md, docs/DEPENDENCY_REGISTER.md, docs/HANDOFF_GAPS.md, docs/UNIVERSAL_RESTART_PROMPT.md and docs/handoff-inventory.json. Canonical voice 1.1 is approved, v0.9.8 acting remains planning only. Recovered v0.9.1a refinement builder/manifest text; exact original source and final atlas already stored. All 14 archive entries have Git storage. Handoff inventory records all 561 pre-handoff blobs at e16e2a53b8aa86d6b20ca2caabf9bdfe65a7c55c. External model/runtime dependencies remain pinned but not fully vendored; no fresh full-clone or offline rebuild performed. Preserve prior versions and keep documentation provider-neutral. No new Actions.
+
+## Woodland Clinic EHR storyboard · 2026-12-06
+Exact early card artwork, three grid sources, three PDFs, build scripts and review contact sheets are indexed in the [study README](../studies/clinic-ehr-storyboard/README.md) with a [SHA-256 manifest](../studies/clinic-ehr-storyboard/SHA256SUMS). The shared hero and turnaround remain in the canonical character folder. V3 is director-approved scene art.

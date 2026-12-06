@@ -1,6 +1,9 @@
 # START HERE — Project DINO independent production handoff
 Updated 2026-11-28. This repository is the primary source of truth. No OpenAI account, ChatGPT history, Library, plugin, or Work mode is required to read, play, or continue the stored production. Any competent human or AI-assisted studio may use these files. New artwork requires an artist or suitable image-generation tool; exact historical generative model outputs are not promised to be reproducible. All approvals refer to existing assets, not future generated work.
 
+## Woodland Clinic EHR continuation
+For this separate story, start at [studies/clinic-ehr-storyboard](studies/clinic-ehr-storyboard/README.md). The six-card PDF v3 is approved. Use its learner decisions when building the interactive webpage with scoring and explanations.
+
 ## Current approved baseline
 - DINO-001 exact visual authority: characters/DINO-001/approved/hero.png and turnaround.png; identity.json contains SHA-256 and asymmetry/proportions. Character Bible describes personality and design. No redesign, no mirroring.
 - Palm-forward wave and connected shoulder: releases/v0.2.1. Concerned expression correction: releases/v0.4.1. Gait: releases/v0.5.1. Lowering: releases/v0.7.4. Complete rest sequence: releases/v0.8.0, explicitly approved. Older candidate labels in immutable releases are historical.

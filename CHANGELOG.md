@@ -1,5 +1,12 @@
 # Production history
 
+## 2026-12-06 · Woodland Clinic EHR storyboard v1 to v3
+- Archived the six early digital-workflow cards and the three six-page PDF versions with build scripts, exact artwork, checksums and reviewed contact sheets.
+- Established the paper baseline, MR-number lookup with identity confirmation, duplicate-entry decision, proposed shared EHR, and a measured two-desk trial without invented results.
+- Moved the main question to card 2, opened with “Dino checks in”, added an explicit duplicate-work footer, embedded fonts and refined Dino against the approved hero and turnaround.
+- Replaced repeated open-mouth smiles with beat-specific expressions. The director accepted the small closed-mouth smile on the last card and the motivated satchel shift in card 2.
+- Checked all six v3 rendered cards and compared extracted v3 text against v2. [Handoff and rebuild commands](studies/clinic-ehr-storyboard/README.md).
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 

@@ -1,5 +1,8 @@
 # Project state — updated 2026-11-28
 
+## 2026-12-06 · Woodland Clinic EHR storyboard
+Director approved the six-card illustrated scenario v3. This branch holds the exact PDFs, early card drafts, source grids, PDF builders, checksums and review evidence in [studies/clinic-ehr-storyboard](studies/clinic-ehr-storyboard/README.md). Paper duplicate entry comes first. The reader acts as improvement lead and makes two decisions before the change and trial plans are revealed. V3 uses understated, closed-mouth reactions based on the canonical character art. Validate the extracted copy and the visual render independently. The next phase is a scored interactive webpage with answer explanations. Read the study README for evidence, reproduction and decision design.
+
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.
 
