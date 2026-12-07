@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f2e8">
+<title>Woodland Clinic — Ready to Go Home?</title>
+<style>
+:root{color-scheme:light;--paper:#f6f2e8;--ink:#20382e;--muted:#52675b;--green:#24634d;--rule:#d9e1d6;--white:#fffef9;--pale:#e8f1e8;--gold:#f4cd7a;--cast:url("data:image/webp;base64,@@CAST@@");--dino:url("data:image/webp;base64,@@DINO@@");font-family:system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,#e9ebdc 0,transparent 48%),var(--paper);color:var(--ink)}
+[hidden]{display:none!important}
+.shell{max-width:1150px;margin:auto;padding:24px clamp(16px,4vw,48px) 36px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:1px solid #c4d0c3;padding-bottom:18px;margin-bottom:24px}
+.brand,.kicker,.sheet-caption,.speaker{font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.brand{color:var(--green);margin:0 0 6px}
+h1,h2{font-family:Georgia,serif;font-weight:600;line-height:1.06;margin:0;letter-spacing:-.025em}
+h1{font-size:clamp(2.1rem,5.5vw,4rem)}
+h2{font-size:clamp(1.35rem,3vw,2.05rem)}
+.progress{min-width:140px;text-align:right;font-size:.85rem;font-weight:700}
+progress{display:block;margin:7px 0 0 auto;width:100%;height:8px;border:0;border-radius:20px;overflow:hidden;background:#dce5d8;accent-color:var(--green)}
+progress::-webkit-progress-bar{background:#dce5d8}
+progress::-webkit-progress-value{background:var(--green);border-radius:20px}
+progress::-moz-progress-bar{background:var(--green)}
+.layout{display:grid;grid-template-columns:minmax(245px,.8fr) minmax(0,1.7fr);align-items:start;gap:22px}
+.panel,.guide,.intro,.handoff{border:1px solid var(--rule);border-radius:21px;overflow:hidden;background:var(--white);box-shadow:0 13px 32px #233b2810}
+.guide{background:#e9efe3;position:sticky;top:10px;z-index:2}
+.art{height:160px;background-color:#f9eee8;background-repeat:no-repeat}
+.art[data-person="rabbit"]{background-image:var(--cast);background-size:460% auto;background-position:3% 20%}
+.art[data-person="dino"]{background-image:var(--dino);background-size:95% auto;background-position:50% 12%}
+.art[data-person="nurse"]{background-image:var(--cast);background-size:470% auto;background-position:31% 24%}
+.guide-copy{padding:18px 19px 20px}
+.speaker{color:var(--green);margin:0 0 6px}
+#instruction{margin:0;font-size:clamp(1.07rem,1.7vw,1.36rem);font-weight:730;line-height:1.3}
+.phase-list{list-style:none;margin:16px 0 0;padding:15px 0 0;border-top:1px solid #c7d6c5;display:flex;gap:5px;flex-wrap:wrap}
+.phase-list li{font-size:.7rem;color:#566a5d;font-weight:750;padding:4px 7px;border-radius:30px}
+.phase-list li[aria-current="step"]{color:white;background:var(--green)}
+.intro-art{height:clamp(190px,26vw,290px);background:#f9eee8 var(--cast) no-repeat 100% 9% / 198% auto}
+.intro-body,.handoff-body{padding:clamp(18px,4vw,31px)}
+.intro-body .speaker{margin-top:17px}
+blockquote{font-family:Georgia,serif;font-size:clamp(1.12rem,2.7vw,1.45rem);line-height:1.36;margin:0 0 18px}
+button{font:inherit;min-height:44px;touch-action:manipulation;user-select:none}
+button:enabled{cursor:pointer}
+.action{border:1px solid var(--green);border-radius:10px;background:var(--green);color:#fff;padding:8px 13px;font-size:.89rem;font-weight:750}
+.action:disabled{background:#edf0e9;border-color:#dce3d8;color:#66796d}
+button:enabled:focus-visible{outline:3px solid #bb7921;outline-offset:3px}
+button:enabled:hover{filter:brightness(1.07)}
+.panel-heading{padding:18px 19px 15px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--rule)}
+.kicker{color:var(--green);margin:0 0 5px}
+.tab-bar{display:flex;gap:6px;flex-wrap:wrap;padding:11px 14px;background:#eaf0e6;border-bottom:1px solid var(--rule)}
+.tab{border:1px solid #d4ddce;border-radius:8px;background:#fffef9;color:var(--ink);padding:5px 12px;font-size:.78rem;font-weight:700}
+.tab:disabled{color:#53695b;background:#eaf0e6}
+.tab[aria-pressed="true"]{color:#fff;background:var(--green);border-color:var(--green)}
+.panel-body{padding:15px}
+.sheet-caption{color:var(--green);margin:0 0 8px}
+.source-title{margin:0 0 9px;line-height:1.3;font-size:.92rem;font-weight:700}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:.84rem;table-layout:fixed}
+.source th:first-child{width:48%}
+th,td{padding:6px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:middle}
+thead th{color:#385947;background:#edf2eb;font-size:.77rem}
+tbody th{font-weight:650}
+.source tr.selected th,.source tr.selected td{background:#eaf3e7}
+.cell{border:1px solid transparent;border-radius:7px;background:transparent;color:var(--ink);font-size:.84rem;padding:3px 5px;text-align:left;font-variant-numeric:tabular-nums;font-weight:690}
+.cell:enabled,.tab:enabled,.note:enabled{color:#243a2d;background:#ffe2a2;border-color:#9d6923;box-shadow:0 0 0 2px #f7cc76}
+.cell:disabled,.note:disabled{opacity:1}
+.pair{display:flex;align-items:center;justify-content:flex-start;gap:3px;flex-wrap:wrap}
+.source-row{width:100%}
+.note{border:1px solid var(--rule);background:#f5f7f0;color:var(--muted);border-radius:9px;margin:10px 0 0;padding:8px 10px;text-align:left;width:100%;font-size:.8rem;line-height:1.37}
+.divider{border:0;border-top:1px solid var(--rule);margin:16px 0}
+.work th,.work td{text-align:right;font-variant-numeric:tabular-nums}
+.work th:first-child{text-align:left;width:17%}
+.work td{font-weight:700}
+.work td.empty{color:#667a6b;font-weight:400}
+.work-note,.sheet-info,.formula,.report{margin:9px 0 0;font-size:.81rem;line-height:1.45;color:#405e50}
+.actions{display:flex;gap:8px;margin:13px 0 0;flex-wrap:wrap}
+.formula{padding:8px 11px;background:#eef4eb;border-radius:8px;font-weight:750}
+figure{margin:14px 0 0;padding:13px;background:#f1f5ed;border-radius:12px}
+figcaption{font-size:.83rem;font-weight:750;margin-bottom:10px}
+.bar-row{display:grid;grid-template-columns:3rem 1fr;align-items:center;gap:7px;margin:7px 0;font-size:.8rem;font-weight:750}
+.track{background:#dfe9db;border-radius:5px;height:27px;overflow:hidden}
+.bar{display:flex;align-items:center;justify-content:flex-end;min-width:37px;height:100%;color:white;background:#396b55;padding:0 7px}
+.bar.current{background:#23513f}
+.axis{text-align:right;font-size:.69rem;color:var(--muted);margin:2px 0 0}
+.report{border-left:3px solid #629077;padding:9px 12px;background:#edf4e9;color:var(--ink)}
+.complete{display:inline-block;margin-bottom:12px;color:var(--green);font-size:.82rem;font-weight:780}
+.handoff blockquote{margin-top:7px}
+.handoff-body .action{margin-top:10px}
+.handoff-body a{display:inline-block;color:var(--green);font-size:.86rem;font-weight:700;margin-top:15px}
+@media(max-width:760px){header{gap:12px;margin-bottom:14px}.progress{min-width:88px;font-size:.72rem}.layout{grid-template-columns:1fr;gap:13px}.guide{display:grid;grid-template-columns:88px 1fr;top:4px}button{scroll-margin-top:150px}.art{height:100%;min-height:100px}.art[data-person="rabbit"]{background-size:510% auto;background-position:3% 12%}.art[data-person="dino"]{background-size:140% auto;background-position:47% 8%}.art[data-person="nurse"]{background-size:545% auto;background-position:29% 16%}.guide-copy{padding:11px 13px}.phase-list{margin-top:7px;padding-top:6px}.phase-list li{font-size:.65rem;padding:3px 5px}.source th:first-child{width:42%}.panel-body{padding:11px}.panel-heading{padding:12px}.intro-art{height:190px}.source td,.source th,.work td,.work th{padding:4px}.pair{gap:1px}.cell{padding:3px 4px;font-size:.79rem}}
+@media(max-width:380px){.shell{padding:14px 10px}.source th:first-child{width:39%}.work{font-size:.75rem}.guide{grid-template-columns:74px 1fr}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header>
+  <div><p class="brand">Woodland Clinic</p><h1>Ready to Go Home?</h1></div>
+  <div class="progress"><span id="progress-label">Step 1 of 15</span><progress id="progress" value="0" max="15" aria-label="Mission progress"></progress></div>
+</header>
+<div class="layout">
+<aside class="guide" aria-label="Current instruction">
+  <div class="art" id="guide-art" data-person="rabbit" aria-hidden="true"></div>
+  <div class="guide-copy">
+    <p class="speaker" id="guide-speaker">Rabbit · Data desk</p>
+    <p id="instruction" aria-live="polite"></p>
+    <ol class="phase-list" aria-label="Workflow">
+      <li data-phase="0">Open</li><li data-phase="1">Prepare</li><li data-phase="2">Analyse</li><li data-phase="3">Report</li>
+    </ol>
+  </div>
+</aside>
+<div>
+  <section class="intro" id="intro" aria-labelledby="intro-title">
+    <div class="intro-art" role="img" aria-label="The daughter holding discharge papers beside her father"></div>
+    <div class="intro-body">
+      <p class="kicker">Mission 1</p><h2 id="intro-title">Why did the percentage go up?</h2>
+      <p class="speaker">Daughter</p>
+      <blockquote>“I know Dad needs physio. Who do I call? And how will I get him there?”</blockquote>
+      <button class="action" id="open" type="button">Open survey workbook</button>
+    </div>
+  </section>
+  <section class="panel" id="workbook" hidden aria-labelledby="workbook-title">
+    <div class="panel-heading">
+      <div><p class="kicker">CQC Adult Inpatient Survey</p><h2 id="workbook-title">National tables</h2></div>
+      <span class="sheet-info">2025 release · Workbook excerpt</span>
+    </div>
+    <div class="tab-bar" aria-label="Workbook tabs">
+      <button class="tab" type="button" disabled>Guidance</button>
+      <button class="tab" type="button" disabled>Q38</button>
+      <button class="tab" id="q43" type="button" aria-pressed="false">Q43</button>
+    </div>
+    <div class="panel-body">
+      <section id="source-sheet" hidden aria-labelledby="source-title">
+        <p class="sheet-caption">Source · Q43</p>
+        <p class="source-title" id="source-title">After leaving hospital, did patients receive enough support from health or social care services?</p>
+        <table class="source" aria-label="Q43 published responses">
+          <thead><tr><th scope="col">Response</th><th scope="col">2024</th><th scope="col">2025</th></tr></thead>
+          <tbody id="source-rows"></tbody>
+        </table>
+        <button id="scope" class="note" type="button"></button>
+      </section>
+      <section id="comparison" hidden aria-labelledby="comparison-title">
+        <hr class="divider"><h3 class="sheet-caption" id="comparison-title">Working table</h3>
+        <table class="work" aria-label="Learner comparison">
+          <thead><tr><th scope="col">Year</th><th scope="col">Reported no</th><th scope="col">Published share</th><th scope="col">Respondents included</th></tr></thead>
+          <tbody id="work-rows"></tbody>
+        </table>
+        <p class="work-note" id="scope-copy" hidden></p>
+        <div class="actions" id="analysis-controls" hidden>
+          <button class="action" id="format" type="button">Format as percentage</button>
+          <button class="action" id="calculate" type="button">Calculate percentage-point change</button>
+          <button class="action" id="chart" type="button">Create bar chart</button>
+        </div>
+        <p class="formula" id="formula" hidden></p>
+        <figure id="figure" hidden>
+          <figcaption>Respondents who reported insufficient support after discharge</figcaption>
+          <div id="bars"></div>
+          <p class="axis">Share of respondents included · 0–100%</p>
+        </figure>
+        <div class="actions" id="report-controls" hidden>
+          <button class="action" id="write" type="button">Add finding to report</button>
+          <button class="action" id="send" type="button">Send report to the nurse</button>
+        </div>
+        <p class="report" id="report" hidden></p>
+      </section>
+    </div>
+  </section>
+  <section class="handoff" id="handoff" hidden aria-labelledby="handoff-title">
+    <div class="handoff-body">
+      <span class="complete">Mission complete</span>
+      <h2 id="handoff-title" tabindex="-1">Report delivered</h2>
+      <p class="report" id="delivered"></p>
+      <p class="speaker" style="margin-top:20px">Discharge nurse</p>
+      <blockquote>“For the next ten discharges, let’s check what each family understands and what help they still need. We’ll call a week later to see what’s still open.”</blockquote>
+      <button class="action" id="replay" type="button">Play mission again</button><br>
+      <a href="https://www.cqc.org.uk/publications/surveys/adult-inpatient-survey" target="_blank" rel="noopener">View the CQC survey and national tables</a>
+    </div>
+  </section>
+</div>
+</div>
+</main>
+<script>
+"use strict";
+// Q43 values are extracted from the published national workbook when building this standalone file.
+const survey = @@SURVEY@@;
+const formatInteger = new Intl.NumberFormat("en-GB");
+const number = value => formatInteger.format(value);
+const percent = value => Math.round(value * 100) + "%";
+const byId = id => document.getElementById(id);
+const main = document.querySelector("main");
+const sourceTable = byId("source-rows");
+const workingTable = byId("work-rows");
+const scopeNote = "People who said they did not need support were excluded.";
+let position = 0;
+let worksheet = {};
+
+function capture(year, field, value) {
+  worksheet[year] ??= {};
+  worksheet[year][field] = value;
+}
+function columnStep(row, yearIndex, fieldIndex, field, label) {
+  const year = survey.years[yearIndex];
+  const value = row.values[yearIndex][fieldIndex];
+  const id = field + "-" + year;
+  const display = field === "share" ? percent(value) : number(value);
+  return {
+    id,
+    phase: 1,
+    instruction: "Tap the " + year + " " + label + ", " + display + ".",
+    apply: () => capture(year, field, value)
+  };
+}
+const noSupport = survey.responses[2];
+const steps = [
+  {id:"open", phase:0, instruction:"Tap Open survey workbook."},
+  {id:"q43", phase:0, instruction:"Tap the Q43 tab."},
+  {id:"no-row", phase:0, instruction:"Tap the row labelled “No, but support would have been useful”."},
+  ...survey.years.flatMap((year, i) => [
+    columnStep(noSupport, i, 0, "count", "count"),
+    columnStep(noSupport, i, 1, "share", "percentage")
+  ]),
+  ...survey.years.map((year, i) => columnStep(survey.total, i, 0, "total", "respondent total")),
+  {id:"scope", phase:1, instruction:"Tap the note below the source table to save who was counted."},
+  {id:"format", phase:2, instruction:"Tap Format as percentage to change the values from decimals to percentages."},
+  {id:"calculate", phase:2, instruction:"Tap Calculate percentage-point change to subtract 2024 from 2025."},
+  {id:"chart", phase:2, instruction:"Tap Create bar chart to show the two published shares on the same scale."},
+  {id:"write", phase:3, instruction:"Tap Add finding to report to record what the count and share tell us."},
+  {id:"send", phase:3, instruction:"Tap Send report to the nurse."}
+];
+function element(tag, value, attrs = {}) {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  for (const [key, val] of Object.entries(attrs)) node.setAttribute(key, val);
+  return node;
+}
+function cellButton(text, id, label, extra = "") {
+  return element("button", text, {id, "aria-label": label, class:"cell " + extra, type:"button", disabled:""});
+}
+function renderSource() {
+  for (const row of [...survey.responses, survey.total]) {
+    const isTarget = row === noSupport;
+    const isTotal = row === survey.total;
+    const tr = element("tr", "");
+    if (isTarget) tr.id = "selected-row";
+    const heading = element("th", isTarget ? "" : row.label, {scope:"row"});
+    if (isTarget) heading.append(cellButton(row.label, "no-row", row.label, "source-row"));
+    tr.append(heading);
+    row.values.forEach(([count, share], index) => {
+      const year = survey.years[index];
+      const td = element("td", "");
+      const pair = element("div", "", {class:"pair"});
+      const countText = number(count);
+      const shareText = percent(share);
+      if (isTarget || isTotal) {
+        const kind = isTotal ? "total" : "count";
+        pair.append(cellButton(countText, kind + "-" + year, year + " " + (isTotal ? "respondent total" : "count") + ", " + countText));
+      } else {
+        pair.append(element("span", countText, {class:"cell"}));
+      }
+      if (isTarget) {
+        pair.append(cellButton(shareText, "share-" + year, year + " percentage, " + shareText));
+      } else {
+        pair.append(element("span", shareText, {class:"cell"}));
+      }
+      td.append(pair);
+      tr.append(td);
+    });
+    sourceTable.append(tr);
+  }
+  byId("scope").textContent = "Workbook note · " + scopeNote;
+}
+
+const done = id => position > steps.findIndex(step => step.id === id);
+function renderWorkingTable() {
+  workingTable.replaceChildren();
+  for (const year of survey.years) {
+    const row = worksheet[year] ?? {};
+    const tr = element("tr", "");
+    tr.append(element("th", year, {scope:"row"}));
+    for (const field of ["count", "share", "total"]) {
+      const value = row[field];
+      let label = "—";
+      if (value !== undefined) {
+        label = field !== "share" ? number(value) : done("format") ? percent(value) : (value).toFixed(2);
+      }
+      tr.append(element("td", label, {class:value === undefined ? "empty" : "filled"}));
+    }
+    workingTable.append(tr);
+  }
+}
+function computeFinding() {
+  const [fromYear, toYear] = survey.years;
+  const from = worksheet[fromYear];
+  const to = worksheet[toYear];
+  const change = Math.round(to.share * 100) - Math.round(from.share * 100);
+  const formula = percent(to.share) + " − " + percent(from.share) + " = " + change + " percentage point" + (change === 1 ? "" : "s");
+  const finding = "Fewer respondents reported unmet support in " + toYear + " (" + number(to.count) + " versus " +
+    number(from.count) + "), while the published share rose from " + percent(from.share) + " to " + percent(to.share) +
+    ". The " + toYear + " result included fewer respondents (" + number(to.total) + " versus " + number(from.total) + ").";
+  return {formula, finding};
+}
+function renderChart() {
+  const bars = byId("bars");
+  bars.replaceChildren();
+  survey.years.forEach((year, index) => {
+    const barRow = element("div", "", {class:"bar-row"});
+    const track = element("div", "", {class:"track"});
+    const share = percent(worksheet[year].share);
+    track.append(element("span", share, {class:index === 0 ? "bar" : "bar current", style:"width:" + share}));
+    barRow.append(element("span", year), track);
+    bars.append(barRow);
+  });
+}
+function show(id, visible) {
+  byId(id).hidden = !visible;
+}
+function render(moveFocus) {
+  const step = steps[position];
+  const complete = !step;
+  byId("progress").max = steps.length;
+  byId("progress").value = position;
+  byId("progress-label").textContent = complete ? "Complete" : "Step " + (position + 1) + " of " + steps.length;
+  byId("instruction").textContent = complete ? "The nurse has the report." : step.instruction;
+  byId("guide-art").dataset.person = complete ? "nurse" : step.id === "send" ? "dino" : "rabbit";
+  byId("guide-speaker").textContent = complete ? "Discharge nurse" : step.id === "send" ? "Dino · Clinic" : "Rabbit · Data desk";
+  document.querySelectorAll("[data-phase]").forEach(item => {
+    if (!complete && Number(item.dataset.phase) === step.phase) item.setAttribute("aria-current", "step");
+    else item.removeAttribute("aria-current");
+  });
+  show("intro", !done("open"));
+  show("workbook", done("open") && !complete);
+  show("source-sheet", done("q43") && !done("scope"));
+  byId("q43").setAttribute("aria-pressed", String(done("q43")));
+  byId("selected-row").classList.toggle("selected", done("no-row"));
+  show("comparison", done("no-row"));
+  show("scope-copy", done("scope"));
+  byId("scope-copy").textContent = scopeNote + " The chart uses CQC’s published weighted percentages.";
+  show("analysis-controls", done("scope"));
+  show("formula", done("calculate"));
+  show("figure", done("chart"));
+  show("report-controls", done("chart"));
+  show("report", done("write"));
+  show("handoff", complete);
+  renderWorkingTable();
+  if (done("calculate")) {
+    const {formula, finding} = computeFinding();
+    byId("formula").textContent = formula;
+    if (done("chart")) renderChart();
+    if (done("write")) {
+      byId("report").textContent = finding;
+      byId("delivered").textContent = finding;
+    }
+  }
+  const activeId = complete ? "replay" : step.id;
+  main.querySelectorAll("button").forEach(button => { button.disabled = button.id !== activeId; });
+  if (moveFocus) {
+    const active = byId(complete ? "handoff-title" : activeId);
+    active.focus({preventScroll:true});
+    const bounds = active.getBoundingClientRect();
+    const guideBottom = innerWidth <= 760 ? document.querySelector(".guide").getBoundingClientRect().bottom : 0;
+    if (bounds.bottom > innerHeight || bounds.top < Math.max(0, guideBottom)) active.scrollIntoView({block:"nearest"});
+  }
+}
+main.addEventListener("click", event => {
+  const button = event.target.closest("button");
+  if (!button || button.disabled) return;
+  const step = steps[position];
+  if (!step && button.id === "replay") {
+    position = 0;
+    worksheet = {};
+  } else if (step && button.id === step.id) {
+    step.apply?.();
+    position += 1;
+  } else {
+    return;
+  }
+  render(true);
+});
+renderSource();
+render(false);
+</script>
+</body>
+</html>

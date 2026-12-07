@@ -2,17 +2,23 @@
 
 ## 1. Two questions at the bedside
 
+[Storyboard image](scenes/scene-01/bedside-question.png) · [Original image](scenes/scene-01/bedside-original.png) · [Voiced scene](scenes/scene-01/Woodland_Clinic_Scene_01.mp4)
+
 A father is preparing to go home after surgery for a broken thigh bone. His daughter looks through the discharge papers.
 
 **Daughter** “I know Dad needs physio. Who do I call to book it? And how will I get him there?”
 
 ## 2. Dino asks AI to find the relevant data
 
+[Storyboard image](scenes/scene-02-dino-looks-for-evidence.png)
+
 Dino opens England’s 2025 Adult Inpatient Survey. He asks for the evidence behind the two problems the daughter raised.
 
 **Dino** “Find the questions about information for carers and support after discharge. Show me the results, who was counted and where each figure came from.”
 
 ## 3. Rabbit checks the numbers against the source
+
+[Storyboard image](scenes/scene-03-rabbit-checks-the-source.png)
 
 Rabbit opens the original questionnaire and the published results. On screen, match Q38 to **26%** and Q43 to **24%**. Q38 measures whether families or carers got the necessary information before discharge. Q43 measures whether patients received enough health or social care support after discharge. Use the [evidence notes](README.md#survey-evidence) for captions and respondent context.
 
@@ -23,6 +29,8 @@ Rabbit opens the original questionnaire and the published results. On screen, ma
 **Dino** “Then let’s check two things. Can the family explain the plan? And can they actually carry it out?”
 
 ## 4. The nurse sets up a ten-discharge pilot
+
+[Storyboard image](scenes/scene-04-nurse-plans-the-pilot.png)
 
 Dino brings those two questions to the discharge nurse. She agrees to try the check with the next ten patients who’ll rely on someone at home, beginning with this family. The nurse records whether the family can explain the plan, whether a walking aid is ready when needed, whether they can arrange physiotherapy and whether transport is confirmed. The team logs any unresolved barriers and follows up after one week.
 

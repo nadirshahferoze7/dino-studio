@@ -1,10 +1,10 @@
 # Woodland Clinic — Ready to Go Home?
 
-**Status** · Mission 1 is playable. The storyboard, survey research, character lineup and narrator selection are saved here.
+**Status** · Mission 1 is playable. Scenes 01–04 have storyboard artwork and Scene 01 also has a voiced, captioned animation.
 
 A father is about to go home after surgery for a broken thigh bone. His daughter knows he needs physiotherapy and has two practical questions: who can book it, and how can she get him there? Dino and Rabbit use a real survey to decide what the fictional Woodland Clinic should measure. The discharge nurse tests those ideas locally.
 
-[Read the seven-scene storyboard](STORYBOARD.md)
+[Read the seven-scene storyboard](STORYBOARD.md) · [Watch Scene 01](scenes/scene-01/Woodland_Clinic_Scene_01.mp4) · [Open the production handoff](PRODUCTION.md)
 
 ## Play Mission 1
 
@@ -46,7 +46,7 @@ Compare **what each question measures**. Q38 is about information for family or 
 | Dino | Use the approved hero art and turnaround linked above. | Approved DINO-voice-1.1 (Voice B). |
 | Rabbit | Sandy tan rabbit with round glasses, an ochre vest and a tablet. | Clear and curious. Casting pending. |
 | Discharge nurse | Badger with charcoal-and-cream markings, teal scrubs and a small badge. | Calm and practical. Casting pending. |
-| Daughter | Adult cinnamon-brown doe in a plum cardigan, holding the discharge papers. | Concerned and direct. Casting pending. |
+| Daughter | Adult cinnamon-brown doe in a plum cardigan, holding the discharge papers. | Heart (`af_heart`), used in the Scene 01 cut. |
 | Father | Older deer with a lighter muzzle, small antlers and a navy cardigan, seated in a wooden chair. | No dialogue in this draft. |
 
 **Narrator** · Bella (`af_bella` in Kokoro) is the selection for this story. Keep the delivery conversational and unhurried, with room to breathe. Use Bella for short transitions such as “One week later.” Dino and Rabbit speak the survey analysis in character. Story-specific audio takes are pending. [Kokoro voice samples](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX#voicessamples)
@@ -55,4 +55,4 @@ The lineup is a visual review candidate for the four supporting characters. It w
 
 ## Handoff
 
-Review the playable mission and the storyboard together. The prototype ends at the handoff to the nurse. Supporting-character voice casting, story-specific audio, animation and the remaining scenes are pending.
+Review the playable mission, storyboard artwork and Scene 01 cut together. The prototype ends at the handoff to the nurse. Scene 01 is delivered as a separate MP4. Scenes 02–04 have artwork, and Scenes 05–07 are scripted. The next animation in sequence is Scene 02.
