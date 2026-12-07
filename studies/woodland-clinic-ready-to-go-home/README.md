@@ -1,10 +1,20 @@
 # Woodland Clinic — Ready to Go Home?
 
-**Status** · Text storyboard, survey research, supporting-character visual candidates and narrator selection.
+**Status** · Mission 1 is playable. The storyboard, survey research, character lineup and narrator selection are saved here.
 
 A father is about to go home after surgery for a broken thigh bone. His daughter knows he needs physiotherapy and has two practical questions: who can book it, and how can she get him there? Dino and Rabbit use a real survey to decide what the fictional Woodland Clinic should measure. The discharge nurse tests those ideas locally.
 
 [Read the seven-scene storyboard](STORYBOARD.md)
+
+## Play Mission 1
+
+[Open the standalone mission HTML](Woodland_Clinic_Mission_1.html) in a browser. It runs offline as one file, with the artwork and Q43 table embedded. It starts with the daughter’s question and ends when Dino delivers the learner’s report to the nurse.
+
+Rabbit supplies the exact next action for all 15 steps. The current target is the sole enabled control. The learner copies the relevant counts, published shares and respondent totals from Q43, moves the workbook note alongside the working table, formats percentages, calculates the change, builds a chart and adds the finding to the report. The chart uses CQC’s published weighted shares. The one percentage point change is calculated from the two published rounded percentages.
+
+The Q43 values were extracted from the official national tables (original ODS SHA-256 `07fa86c59138a5f52fcce738bd8a66a96319ac344ae0eb677055f6404e9097e2`). The embedded artwork is a compressed preview of the existing hero and lineup assets. The illustrated mission uses text dialogue.
+
+The 15-step flow, action lock, final figures, replay and error-free offline playback were verified in Chromium at 320×650, 390×844 and 1366×850. The mobile-width runs used touch and the desktop run used keyboard navigation.
 
 ## Survey evidence
 
@@ -23,7 +33,7 @@ Compare **what each question measures**. Q38 is about information for family or 
 ## Creative decisions
 
 - The daughter’s two questions drive the story. Dino uses AI to locate relevant findings. Rabbit verifies the wording, respondent perspective, response categories and published figures. The nurse owns the pilot and makes the final decision.
-- The earlier audience prompts have been dropped. The evidence check and decision play out through the characters.
+- Rabbit’s playable tutorial supplies the evidence-checking actions. The nurse makes the pilot decision in the story.
 - Follow the approved [Dino hero](../../characters/DINO-001/approved/hero.png), [turnaround](../../characters/DINO-001/approved/turnaround.png), and [character identity](../../characters/DINO-001/identity.json). Use restrained expressions that fit the dialogue.
 - Dino uses approved [Voice B / DINO-voice-1.1](../../characters/DINO-001/voice.json).
 
@@ -45,4 +55,4 @@ The lineup is a visual review candidate for the four supporting characters. It w
 
 ## Handoff
 
-Open the storyboard, lineup and linked survey sources for the next creative review. Shot planning, scene artwork, audio takes, animation and playable or video export are pending.
+Review the playable mission and the storyboard together. The prototype ends at the handoff to the nurse. Supporting-character voice casting, story-specific audio, animation and the remaining scenes are pending.

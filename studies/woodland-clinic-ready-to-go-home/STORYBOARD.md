@@ -18,6 +18,8 @@ Rabbit opens the original questionnaire and the published results. On screen, ma
 
 **Rabbit** “The first figure is from the patient’s perspective. The second answers a different question. We can use both to decide what to check here.”
 
+**Playable beat** · In [Mission 1](Woodland_Clinic_Mission_1.html), Rabbit guides the learner through the original Q43 data for 2024 and 2025. Each of the 15 steps exposes one action. The learner prepares a comparison, charts the published shares and sends the resulting report to the nurse before the pilot begins.
+
 **Dino** “Then let’s check two things. Can the family explain the plan? And can they actually carry it out?”
 
 ## 4. The nurse sets up a ten-discharge pilot
