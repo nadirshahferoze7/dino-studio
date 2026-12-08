@@ -26,17 +26,27 @@ Dino pauses in the corridor outside the patient’s room. He looks back toward t
 
 Dino opens England’s 2025 Adult Inpatient Survey. He asks for the evidence behind the two problems the daughter raised.
 
-**Dino** “Find the questions about information for carers and support after discharge. Show me the results, who was counted and where each figure came from.”
+**Dino’s on-screen captions**
+
+1. “Find the questions about information for carers and support after discharge.”
+2. “Show me the results, who was counted and where each figure came from.”
 
 ## 3. Rabbit checks the numbers against the source
 
 [Storyboard image](scenes/scene-03-rabbit-checks-the-source.png)
 
-Rabbit opens the original questionnaire and the published results. On screen, match Q38 to **26%** and Q43 to **24%**. Q38 measures whether families or carers got the necessary information before discharge. Q43 measures whether patients received enough health or social care support after discharge. Use the [evidence notes](README.md#survey-evidence) for captions and respondent context.
+Rabbit opens the original questionnaire and the published results.
+
+**On-screen figures**
+
+- **Q38 · 26%** said their family or carers didn’t get the information they needed before discharge, among respondents who considered it necessary.
+- **Q43 · 24%** reported insufficient support after discharge, among respondents who needed support.
+
+See the [evidence notes](README.md#survey-evidence) for the source and respondent context.
 
 **Rabbit** “The first figure is from the patient’s perspective. The second answers a different question. We can use both to decide what to check here.”
 
-**Playable beat** · In [Mission 1](Woodland_Clinic_Mission_1.html), Rabbit guides the learner through the original Q43 data for 2024 and 2025. Each of the 15 steps exposes one action. The learner prepares a comparison, charts the published shares and sends the resulting report to the nurse before the pilot begins.
+**Mission 1 opens after Rabbit speaks.** In [Mission 1](Woodland_Clinic_Mission_1.html), Rabbit guides the learner through the original Q43 data for 2024 and 2025. Each of the 15 steps exposes one action. The learner prepares a comparison, charts the published shares and sends the resulting report to the nurse before the pilot begins. Return to Dino’s line below after the mission.
 
 **Dino** “Then let’s check two things. Can the family explain the plan? And can they actually carry it out?”
 
