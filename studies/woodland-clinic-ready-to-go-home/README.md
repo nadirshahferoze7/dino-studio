@@ -1,10 +1,10 @@
 # Woodland Clinic — Ready to Go Home?
 
-**Status** · Mission 1 is playable. Scenes 01–04 have storyboard artwork and Scene 01 also has a voiced, captioned animation.
+**Status** · Mission 1 is playable. Scenes 01–04 have storyboard artwork, including the 01A corridor bridge. Scene 01 also has a voiced, captioned animation.
 
 A father is about to go home after surgery for a broken thigh bone. His daughter knows he needs physiotherapy and has two practical questions: who can book it, and how can she get him there? Dino and Rabbit use a real survey to decide what the fictional Woodland Clinic should measure. The discharge nurse tests those ideas locally.
 
-[Read the seven-scene storyboard](STORYBOARD.md) · [Watch Scene 01](scenes/scene-01/Woodland_Clinic_Scene_01.mp4) · [Open the production handoff](PRODUCTION.md)
+[Read the storyboard](STORYBOARD.md) · [Watch Scene 01](scenes/scene-01/Woodland_Clinic_Scene_01.mp4) · [Open the production handoff](PRODUCTION.md)
 
 ## Play Mission 1
 

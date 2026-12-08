@@ -7,12 +7,15 @@ Scene 01 is a 7.54-second, 1440×810 clip at 24 fps with the daughter’s three 
 | Scene | Progress |
 | --- | --- |
 | 01 · Two questions at the bedside | [Original still](scenes/scene-01/bedside-original.png), [question-cloud still](scenes/scene-01/bedside-question.png) and [voiced MP4](scenes/scene-01/Woodland_Clinic_Scene_01.mp4) |
+| 01A · Dino pauses to think | [Approved still](scenes/scene-01a-dino-pauses-to-think.png) and [inner monologue](STORYBOARD.md#01a-dino-pauses-to-think) |
 | 02 · Dino looks for evidence | [Storyboard still](scenes/scene-02-dino-looks-for-evidence.png) |
 | 03 · Rabbit checks the source | [Storyboard still](scenes/scene-03-rabbit-checks-the-source.png) and [guided Mission 1](Woodland_Clinic_Mission_1.html) |
 | 04 · The nurse plans the pilot | [Storyboard still](scenes/scene-04-nurse-plans-the-pilot.png) |
 | 05–07 · Pilot, follow-up and process change | [Scripted beats](STORYBOARD.md#5-the-first-family-tries-the-check) |
 
 The first cut played through in Chromium with zero dropped frames and a decoded audio track. FFmpeg independently decoded the full file and confirmed H.264 video and stereo AAC audio. The [review contact sheet](scenes/scene-01/review/qa-contact-sheet.jpg) records the bedside introduction, bubble reveal and spoken captions.
+
+Scene 01A is the approved bridge between the bedside question and Dino’s search. It gives his reason for seeking outside evidence. The artwork and inner monologue are ready for production.
 
 ## Rebuild Scene 01
 
@@ -53,3 +56,4 @@ These are the exact originals and reviewed render, with no additional re-encodin
 | [scenes/scene-01/source/dialogue.wav](scenes/scene-01/source/dialogue.wav) | 361100 | `169469dd1d31b7711e0d2596393e9fee3c931fce8a56750b23852734553b34e1` |
 | [scenes/scene-01/source/room-tone.wav](scenes/scene-01/source/room-tone.wav) | 361100 | `ec6b568138dd9770c856dced31a1728940ebe50e66027d6ed64a3634c15f3af1` |
 | [scenes/scene-01/review/qa-contact-sheet.jpg](scenes/scene-01/review/qa-contact-sheet.jpg) | 65434 | `af7faa601c600c377f38e0be1590fcdfa5116c291b379dab33503741c2ec357c` |
+| [scenes/scene-01a-dino-pauses-to-think.png](scenes/scene-01a-dino-pauses-to-think.png) | 1926088 | `07562d7bb2aa765eef0e6f4ce61a00a74aec851a63c686201676d7d486ebdd4f` |

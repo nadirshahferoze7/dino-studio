@@ -8,6 +8,18 @@ A father is preparing to go home after surgery for a broken thigh bone. His daug
 
 **Daughter** “I know Dad needs physio. Who do I call to book it? And how will I get him there?”
 
+## 01A. Dino pauses to think
+
+[Storyboard image](scenes/scene-01a-dino-pauses-to-think.png)
+
+Dino pauses in the corridor outside the patient’s room. He looks back toward the bedside, then heads to the work desk.
+
+**Dino, inner monologue**
+
+1. “She knows her dad needs physio. She’s still figuring out who to call and how to get him there.”
+2. “We can make those next steps clearer for families here at Woodland Clinic.”
+3. “Let me look up what patients at other hospitals said about the help they got after discharge.”
+
 ## 2. Dino asks AI to find the relevant data
 
 [Storyboard image](scenes/scene-02-dino-looks-for-evidence.png)
