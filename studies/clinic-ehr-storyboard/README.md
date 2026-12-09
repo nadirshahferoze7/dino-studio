@@ -2,6 +2,10 @@
 
 Start with the director-approved [v3 six-card PDF](Dino_EHR_Storyboard_v3.pdf) and its [contact sheet](review/v3-contact-sheet.png). The cards are designed for a LinkedIn document post and read without audio. This is a fictional training scenario with no patient data or measured trial results.
 
+## Published release
+
+[Play the narrated interactive lesson](https://nadirshahferoze7.github.io/dino-studio/studies/clinic-ehr-storyboard/interactive/v2/) or open the [LinkedIn release archive](release/README.md) for the final caption, exact walkthrough video and offline recovery instructions.
+
 ## Story and learning design
 
 1. Dino checks in. Bird finds his paper file using a medical record (MR) number and records his address.
@@ -11,7 +15,7 @@ Start with the director-approved [v3 six-card PDF](Dino_EHR_Storyboard_v3.pdf) a
 5. Bird organises a Tuesday morning trial at both desks. Nurse compares time per patient and address errors with the Monday paper baseline. The trial is a plan; the story contains no outcome claims.
 6. The recap separates the roles of Lean (spot duplicate work), EHR (share the record) and project management (give the trial an owner, date and measures). Process improvement is the umbrella. Kaizen can support successive small improvements alongside Lean.
 
-The next deliverable is an interactive webpage built from the approved cards. At the two decision points, let the learner commit to a choice before showing feedback. Score the choices and explain the reasoning. Assess duplicate transcription separately from identity checking. Assess the trial design on ownership and meaningful comparisons. Avoid treating Lean and Kaizen as mutually exclusive answers. This milestone did not implement the webpage or SCORM package.
+The narrated interactive lesson built from the approved cards lets learners commit to two choices before seeing feedback and a score. It assesses duplicate transcription separately from identity checking and tests the design of the trial. See the [narrated lesson handoff](interactive/v2/README.md) for the source and voice pipeline.
 
 ## Visual direction and review
 

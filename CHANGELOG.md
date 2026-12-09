@@ -1,5 +1,11 @@
 # Production history
 
+## Woodland Clinic EHR · LinkedIn release archive
+
+- Archived the final walkthrough and prepared LinkedIn copy with the public lesson link on the production branch.
+- Added checksum-verified restoration for the MP4, standalone lesson, approved storyboard and post copy. The release reuses the existing lesson and artwork source.
+- Recorded the verified GitHub Pages publication, Scene 1 pronunciation correction and handoff in the [release archive](studies/clinic-ehr-storyboard/release/README.md).
+
 ## 2026-12-06 · Woodland Clinic narrated interactive webpage v2 candidate
 - Recorded 17 story, dialogue and decision-prompt lines using the pinned clinic audio pipeline. Reused Dino's approved voice and Rabbit Nurse's accepted-scene voice.
 - Added scene play, pause and replay, current-line highlighting and a speaker label anchored in the existing illustration. The scored decisions still wait for the learner's answer.

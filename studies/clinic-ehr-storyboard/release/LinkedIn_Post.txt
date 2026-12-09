@@ -1,0 +1,6 @@
+Why enter the same patient details twice? In this AI-assisted learning prototype, Dino explores how a clinic team can reduce duplicate work and test the change.
+
+Try the narrated interactive lesson:
+https://nadirshahferoze7.github.io/dino-studio/studies/clinic-ehr-storyboard/interactive/v2/
+
+#ProcessImprovement #LeanHealthcare #DigitalHealth #LearningDesign #Experimental

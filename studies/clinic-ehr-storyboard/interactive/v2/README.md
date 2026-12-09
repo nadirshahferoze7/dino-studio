@@ -2,6 +2,8 @@
 
 Open [index.html](index.html) from a cloned repository or static server. Start audio with **Play scene audio**. Playback highlights each spoken line, including the two decision prompts, and places a named marker near the speaker in the illustration. The Narrator tag sits in the corner. Pause and resume keep the current position. Moving between scenes stops playback. The answer options and individualized feedback are read on screen.
 
+This lesson is [live on GitHub Pages](https://nadirshahferoze7.github.io/dino-studio/studies/clinic-ehr-storyboard/interactive/v2/). The release includes Emma’s corrected pronunciation of “improvement lead” in Scene 1. The [release archive](../../release/README.md) restores the exact delivered offline HTML and final walkthrough.
+
 ## Voice cast
 
 | Role | Voice | Status |
