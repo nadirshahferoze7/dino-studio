@@ -1,4 +1,12 @@
-# Project state — updated 2026-12-04
+# Project state — updated 2026-12-09
+
+## Current checkpoint — LinkedIn posted; final Git backup, 9 December 2026
+
+The director reports posting the clinic mix-up work and explicitly requests Git backup of everything. Current sharing assets are linkedin-card-v2's footer-free PNG and shortened post with #Experimental. [All final outputs](studies/clinic-mixup/FINAL_OUTPUTS.md) includes the earlier interactive activity, final movie, storyboard, captions, source and handoff. Public LinkedIn URL/upload details were not supplied; posting is director-reported.
+
+Added exact reconstruction of the original39-file final collection: tools/restore_clinic_final_outputs.py; archives/clinic-final-delivery-v1/manifest.json; new image, immutable snapshots and11 original delivered-PDF parts. Original108,125,758-byte ZIP SHA-256 ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659 was reproduced with CRC and all39 files checked. Older35 export recipes/source/media remain unchanged. Direct individual links are preferred for user review; the large ZIP is an optional backup.
+
+Current task: explicit approval of the exact34-file destination/payload was received9December2026 (“yes please do”). All12 new binary objects have successful Git blob receipts. Commit and verify the complete checkpoint on production/clinic-film-v2. The original collection already reconstructs locally with matching SHA-256/CRC and39 files. No new film, main merge, Pages publication or Actions change is implied. Next after verification: the director's next requested task.
 
 ## Latest delivery — LinkedIn story card, 4 December 2026
 

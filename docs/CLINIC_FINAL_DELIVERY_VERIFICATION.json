@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "status": "local exact reconstruction passed; all12 binary uploads complete; branch verification pending",
+  "collection_files": 39,
+  "restored_archive_size_bytes": 108125758,
+  "restored_archive_sha256": "ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659",
+  "archive_crc": "passed",
+  "negative_checks": [
+    {
+      "case": "changed_file_hash",
+      "result": "rejected as required",
+      "error": "Collection restoration failed: Collection entry differs: Dino_Clinic_Mixup_Final_Outputs/00_START_HERE.html"
+    },
+    {
+      "case": "unsafe_output_path",
+      "result": "rejected as required",
+      "error": "Collection restoration failed: Manifest path escapes its root: ../../escape.html"
+    }
+  ],
+  "recovered_archive_bytes_equal_original": true,
+  "source_or_voice_rerendered": false,
+  "live_linkedin_post_verified": false,
+  "pending_remote_paths": [],
+  "auto_review_rejection_record": "docs/CLINIC_BACKUP_APPROVAL_PENDING.json",
+  "last_verified_branch_head": "27d592dbe3de8491836eb7be608240a868338953",
+  "branch_update_performed": false,
+  "explicit_confirmation": "yes please do,9December2026, in reply to exact34-file/repository/branch request"
+}

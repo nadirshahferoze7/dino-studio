@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "scope": "Accepted clinic v3 source/evidence, all35 exact exports, production manual, and LinkedIn six-panel story card",
+  "date": "2026-12-09",
+  "scope": "Explicitly approved posted clinic checkpoint: original scene/source, footer-free card, latest prepared post, exact39-file final collection recipe and all original-PDF parts",
   "files": [
     {
       "path": ".nojekyll",
@@ -10,33 +10,33 @@
     },
     {
       "path": "AGENTS.md",
-      "size_bytes": 8200,
-      "sha256": "13244e37c460529ac5e2554be516e5c6edb9f89d056d3ab3587d32e1855076ba",
-      "git_blob_sha1": "ca6c558b7d00e1832bbebfa1d7b76c9085b9291d"
+      "size_bytes": 9331,
+      "sha256": "c30dcbf7698e9a6b2fe553ee3997128bcd71055ddd68bc4e476a76876f2a2030",
+      "git_blob_sha1": "83fafd9a9b5cc82cd636ab05070a81cecb72d50f"
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 57500,
-      "sha256": "57a72f9476d2072f217316c01821ec1d619ff5a8c578aab63adfda7cb03a8bdb",
-      "git_blob_sha1": "b6f2d0a707ab5d66c8795ddd60be08423ccd8deb"
+      "size_bytes": 58511,
+      "sha256": "0f3f463105a5c9db979f7dba906252f17e5ae0b86f377a7196d02792882fdca8",
+      "git_blob_sha1": "45a074174d721f2544e27c5fa5f9acffe9ee6d84"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 77762,
-      "sha256": "4609fce811c29c67e440966c74630ebbdc682174380ee0b0b72fed7e645d3320",
-      "git_blob_sha1": "ca0ff46dba0b1fdcb138878e8ac174fc7da0827f"
+      "size_bytes": 79286,
+      "sha256": "e359be5cb605dae748f1aa53d55156b8388677e694082c53ad91d2de9c1b8054",
+      "git_blob_sha1": "5170e9186557ef5a9a590e8b420a7ab168a1580a"
     },
     {
       "path": "README.md",
-      "size_bytes": 12661,
-      "sha256": "88757dc51b796f68885d316f35de37bc4c6b2da109f9b631bdfca37b136da3c9",
-      "git_blob_sha1": "ef2f222e29257d8e78df6ef56e84ba72810994d4"
+      "size_bytes": 13297,
+      "sha256": "1a7627d90d6a97ef6f11bd9147688ec25e373b01455557fb9fe16f6e79649432",
+      "git_blob_sha1": "9d52e09b77d2ccf417a33367ee5ba3b484118fcf"
     },
     {
       "path": "START_HERE.md",
-      "size_bytes": 7704,
-      "sha256": "f6bba551161ffd8e0e94ca54bb856f71ff469028a4f5a8c9de4129ddb6846177",
-      "git_blob_sha1": "bd91f397da5563659cf27797cdf43fdeb3bb027d"
+      "size_bytes": 8423,
+      "sha256": "c83e698519ad70f2043122fc66e768ddce47fdd23f42f2e59dc6669644aee00c",
+      "git_blob_sha1": "a4fa08ef1b5eec00d89797076678515e206b3daa"
     },
     {
       "path": "archives/clinic-exports/README.md",
@@ -321,6 +321,108 @@
       "git_blob_sha1": "e24a245029d51c76b43c9b4ea977e29bea4d8d01"
     },
     {
+      "path": "archives/clinic-final-delivery-v1/README.md",
+      "size_bytes": 1812,
+      "sha256": "f858d2097e428190be5f09841bfc7bd29ae76e444c5493d162480531f6d2aa22",
+      "git_blob_sha1": "a15de96873f936d2523583d55c0eac528b48e1ff"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/manifest.json",
+      "size_bytes": 38144,
+      "sha256": "9f7d4416b88c92935b6baa24e52898845c6537cb2e9ccf06ca3069daf3d2eab2",
+      "git_blob_sha1": "e371c61d7c6ee1d511d7b00a3d4c202c550c3178"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/snapshots/00_START_HERE.html",
+      "size_bytes": 9541,
+      "sha256": "2af793265259c5628cde790c2989e56a3f58d6be329f93f11cf4462060ed3102",
+      "git_blob_sha1": "d0cd2096ff76c630ca872fdcecb678d3de554e16"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/snapshots/CHECKSUMS.sha256",
+      "size_bytes": 4305,
+      "sha256": "1a237a7e0cff9df7ead5292e0bfe25b5c46f1051fa02a111ff6b4122f2eee763",
+      "git_blob_sha1": "34b4dc23971d09b78e161696236126f0776fdeec"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/snapshots/MANIFEST.json",
+      "size_bytes": 7952,
+      "sha256": "e591673c2017c6fc42ca42ef747c7acf54a566cb58a33d979fedf4ae2d14a789",
+      "git_blob_sha1": "757c458fc7ee902a65ad1d5c704ba0bdbf6dd8a3"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/snapshots/READ_ME_FIRST.md",
+      "size_bytes": 2269,
+      "sha256": "6a69c53101c9bf6c4c87db1a10cd347c687c0949cfd0bf71001c67ae90919aaf",
+      "git_blob_sha1": "dc7d40d29ea9ce36d41ee73e7585a96cd07becf3"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-001.bin",
+      "size_bytes": 524288,
+      "sha256": "5453e7a349ad3ae898bf3756181cf98b633685283cfb6771fe60fad79ec4a406",
+      "git_blob_sha1": "1ddc25f9da806e6844a8e45fc2ef19973ffadf69"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-002.bin",
+      "size_bytes": 524288,
+      "sha256": "12284ec00cfde03ef718e7747325579197cee4583b90ec9bb41e09eff4cddcf9",
+      "git_blob_sha1": "be8481431c777a009ec119b12d7b247542681a99"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-003.bin",
+      "size_bytes": 524288,
+      "sha256": "3d49cb116ecac860cf0e2315a2a49677cdcf0f54df84dc7159b4d02405a13eb6",
+      "git_blob_sha1": "23278d67e445ba3446eec81b3975a948cc4dba8b"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-004.bin",
+      "size_bytes": 524288,
+      "sha256": "324b092cd1607420557ff945b5c2fcf6bff102be0d081861f5b77b99968d94f2",
+      "git_blob_sha1": "cd2eae2b586156e192bea9dfcaf76b34f65a64be"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-005.bin",
+      "size_bytes": 524288,
+      "sha256": "22eecc05f83f2cfa4c317405a631e413809704d758324a073782820f3dabf182",
+      "git_blob_sha1": "0e8e8a7422aafe13f029fcea3eec7c2bf16a6b11"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-006.bin",
+      "size_bytes": 524288,
+      "sha256": "55391ddebe7c9e9beb744c3fcd2b91b3768135c94dbd69af98f45acc411d3298",
+      "git_blob_sha1": "15b68564b33ee98bdc90b6f6876cf41f8899835c"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-007.bin",
+      "size_bytes": 524288,
+      "sha256": "74a708de5fef228e709b5579feb6778d963d015f34055911d901cd31880acb9c",
+      "git_blob_sha1": "87b6fb243662aeb94600b20e0d05c2150fc514e2"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-008.bin",
+      "size_bytes": 524288,
+      "sha256": "dff402c05b7d31fdfd756bfa0e16f067975ee49d1d0f2d7d8640cee203760496",
+      "git_blob_sha1": "6074a5c3254e002df0844c976bbf079c3540dac9"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-009.bin",
+      "size_bytes": 524288,
+      "sha256": "1c544b9591939bf5c93d90f41c74d4eb37abb54c58cf6d4b9e9f7fb3aa6c38ac",
+      "git_blob_sha1": "d96e112fd9c8c296c11227f1de79ccc62d0cff1e"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-010.bin",
+      "size_bytes": 524288,
+      "sha256": "d38eed64482f07016f397a31c84ac57f07c8a0eb36dcd9421133b4ba41cfc837",
+      "git_blob_sha1": "ccb0e1c6d1fb81c890a37603e43926748c261c52"
+    },
+    {
+      "path": "archives/clinic-final-delivery-v1/storyboard-original/part-011.bin",
+      "size_bytes": 467995,
+      "sha256": "714028d8967c8a56da961030799926e6a0dad9719928ae9e85b2433877219a88",
+      "git_blob_sha1": "09ad72712a9d4a0ef5ef52e6f605e590ed785259"
+    },
+    {
       "path": "characters/DINO-001/approved/hero.png",
       "size_bytes": 2265452,
       "sha256": "82920f602cbd72bf83887c1b4b2140b880f800df05c8caa8df651f96de175a1a",
@@ -352,9 +454,9 @@
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
-      "size_bytes": 17995,
-      "sha256": "ac3aa1093d64b5785008205a470d5bf923a35c6c03c1959d0cb12bd9fd7b740a",
-      "git_blob_sha1": "7d66a1bfd492c3f45e94a20f56c9072c7550b400"
+      "size_bytes": 18782,
+      "sha256": "d016740d12cd0980e0d8be896801bf6f9533939ea694234bdf5c3c48733d8e6f",
+      "git_blob_sha1": "cc042119461225a881f3e1dc39a851087fbb42cd"
     },
     {
       "path": "docs/CHARACTER_BIBLE.md",
@@ -367,6 +469,12 @@
       "size_bytes": 2251,
       "sha256": "5eae2317ff595aaa0f1bdc99f53432ec92a79b25e99c7f995780fc7cff87bb54",
       "git_blob_sha1": "bc4f2bf2302b569b4a8e6fd95fdcad6f37a94098"
+    },
+    {
+      "path": "docs/CLINIC_BACKUP_APPROVAL_PENDING.json",
+      "size_bytes": 2915,
+      "sha256": "0585bffcca6de229d81057d569c784b9706c91656ad7d89650ad5db6d357716d",
+      "git_blob_sha1": "10abb5d1c4f469bdae63d1346a3c5ef57240fc1d"
     },
     {
       "path": "docs/CLINIC_FILM_V2_BACKUP.md",
@@ -397,6 +505,18 @@
       "size_bytes": 1047,
       "sha256": "d4c9ebe665e451bcd881e336bc6ea383e9dde1a23907ae162231ae21d60dfe97",
       "git_blob_sha1": "baa52e9878c471e0c49a8edf61cba70c0ef24adf"
+    },
+    {
+      "path": "docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json",
+      "size_bytes": 1215,
+      "sha256": "6d53f3c3e9135e4004943868efffd28a4f78f7b431e018ef0b82bd3f5d9aa3d7",
+      "git_blob_sha1": "8f647a4eff4f02b52738690fda639882242287ef"
+    },
+    {
+      "path": "docs/CLINIC_POSTING_LESSONS_2026-12-09.md",
+      "size_bytes": 5516,
+      "sha256": "20295901f06cc7fce4fb9e95414d285f7076366ed23e1f4e58d8440d7ac9133a",
+      "git_blob_sha1": "4d13892579468a911b54f32c904b3a62b51bf095"
     },
     {
       "path": "docs/VOICE_BIBLE.md",
@@ -487,6 +607,18 @@
       "size_bytes": 1541,
       "sha256": "7fdaa34c98b9ac2d1f2c7a8e85bb4f3b42c46b194772c393e7449c4493ec63c3",
       "git_blob_sha1": "def6c87e939c8811f103804c2e1062a475a7b076"
+    },
+    {
+      "path": "studies/clinic-mixup/FINAL_OUTPUTS.md",
+      "size_bytes": 3622,
+      "sha256": "890d65e5518a904d4877caf5c64cbb4eb24767d635cc1c426f1d8d6b60b13924",
+      "git_blob_sha1": "6716fbb299295f77aea5c9cbe13eeddf8b83271d"
+    },
+    {
+      "path": "studies/clinic-mixup/POSTED.json",
+      "size_bytes": 604,
+      "sha256": "23bab6d3b3196f57c915a1cb50ca2bbd72570c07cb98d3c60160f224dd40722a",
+      "git_blob_sha1": "cc867dac6c7f43305f296031092926036636cf16"
     },
     {
       "path": "studies/clinic-mixup/README.md",
@@ -2529,6 +2661,30 @@
       "git_blob_sha1": "2feb904310630f092a8bf0eafebadfbe242396ca"
     },
     {
+      "path": "studies/clinic-mixup/linkedin-card-v2/Dino_Clinic_Mixup_Story_Card_No_Footer.png",
+      "size_bytes": 2334767,
+      "sha256": "a4270f0d96152bbf95c21d1aeb5b969924c8bf4dc658023e8b8d2ee210dd9195",
+      "git_blob_sha1": "aecca6a676095b3691f8d763263b476a09cf6671"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v2/LinkedIn_Post.txt",
+      "size_bytes": 140,
+      "sha256": "86ab6ef0dd6058b76f77353e0ba88e3be0f066fb07509f5f054b27a2062d3fe6",
+      "git_blob_sha1": "bb89684ae370ef0ab2e548265155114ce9f97b0a"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v2/README.md",
+      "size_bytes": 1260,
+      "sha256": "8820f062e412b74424128bfd4f12d6b2855c89406177affc5a9d2ae12a29d200",
+      "git_blob_sha1": "7f0fe1051e1ff54f971d29aa1bcd76a8bf90bb25"
+    },
+    {
+      "path": "studies/clinic-mixup/linkedin-card-v2/generation.json",
+      "size_bytes": 1454,
+      "sha256": "94eb9bb4ec5d3e5e13103861f3edb22e3100638a15888f8e531c3d50142f9159",
+      "git_blob_sha1": "0fd0f541741dea272dc586432b5c5ce8088e5755"
+    },
+    {
       "path": "studies/clinic-mixup/poses.json",
       "size_bytes": 1087,
       "sha256": "2afe16c95ea41e031606d1a2244f22d721d40a4a5b40bfe830dbd749a02facf0",
@@ -2757,6 +2913,12 @@
       "git_blob_sha1": "de36a2bfe673fcae36ca090cf409e832ccac7261"
     },
     {
+      "path": "tools/restore_clinic_final_outputs.py",
+      "size_bytes": 7769,
+      "sha256": "6e0538dd97198e2382a91d60ba5c64cda5057eaea4d66f4c1e82021f6a8cfc34",
+      "git_blob_sha1": "efc6b276b417a447412d33ec0e71631e7b1f9681"
+    },
+    {
       "path": "tools/verify_clinic_handoff.py",
       "size_bytes": 1381,
       "sha256": "d5f07b54660d5e33a3dd866f203e448490f00fcdc290dd10ea801f3cf3b46058",
@@ -2777,5 +2939,6 @@
     "docs/clinic-handoff-manifest.json",
     "docs/CLINIC_BACKUP_PROGRESS.json"
   ],
-  "note": "A matching local manifest is not proof of remote storage. Compare every record with the remote commit tree."
+  "note": "A matching local manifest is not proof of remote storage. Compare every record with the remote commit tree.",
+  "pending_remote_paths": []
 }

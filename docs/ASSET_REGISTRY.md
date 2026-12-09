@@ -1,5 +1,9 @@
 # Asset registry — import backlog
 
+## Clinic final sharing and collection — 9 December 2026
+
+Latest footer-free PNG and prepared post: studies/clinic-mixup/linkedin-card-v2. Current output index: studies/clinic-mixup/FINAL_OUTPUTS.md; director-reported posting: POSTED.json. archives/clinic-final-delivery-v1 retains original39-file collection metadata, four exact snapshots and11 bounded parts of the exact delivered storyboard PDF. Existing scene assets and original export recipes supply the remaining bytes. The tool verifies and restores the exact final ZIP/folder. Explicit9December2026 approval resolved the original-PDF transfer blocker; all12 new binary objects are uploaded. See CLINIC_BACKUP_APPROVAL_PENDING.json for authorization history. Old versions remain preserved; no published-post URL was supplied.
+
 ## LinkedIn clinic story card — 4 December 2026
 
 studies/clinic-mixup/linkedin-card-v1 contains the1122×1402 six-panel PNG, ready-to-copy POST.md and generation.json with actual prompt, four accepted storyboard references and SHA-256 provenance. New marketing illustration for director use; not canonical character replacement. Wrong card:Dino Ash/21June2016; corrected card/band:Dino Alder/12June2016. Film-v3 remains the accepted video.

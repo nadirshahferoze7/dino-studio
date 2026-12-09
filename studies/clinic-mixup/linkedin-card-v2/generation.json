@@ -1,0 +1,15 @@
+{
+  "date_generated": "2026-12-04",
+  "date_backed_up": "2026-12-09",
+  "status": "final requested footer-removal revision; director later reported posting work",
+  "image": {
+    "path": "studies/clinic-mixup/linkedin-card-v2/Dino_Clinic_Mixup_Story_Card_No_Footer.png",
+    "size_bytes": 2334767,
+    "sha256": "a4270f0d96152bbf95c21d1aeb5b969924c8bf4dc658023e8b8d2ee210dd9195"
+  },
+  "source_record": "libfile_db5ec033e67481919cca85215516e36c",
+  "parent_visual": "linkedin-card-v1; exact selected edit-input bytes were not retained separately",
+  "method": "built-in image edit of the selected card",
+  "prompt": "Edit the supplied exact image with one precise local change only: REMOVE the small bottommost credit/footer text 'Project DINO | AI-assisted learning storytelling' and remove the two thin gold horizontal rules flanking that credit. Fill only that bottom credit area seamlessly with the existing warm ivory paper background. KEEP the large takeaway 'Pay attention. Speak up. Check together.' exactly as it is. Preserve all six story panels, characters, speech bubbles, all other text, title, layout, illustration details, colors, resolution and image dimensions. Do not recompose, redraw, crop, change any text elsewhere, or add anything. Only remove the bottom credit line and its small decorative flanking rules.",
+  "reproduction_policy": "Use the preserved PNG bytes for exact appearance; generative reruns are not deterministic."
+}

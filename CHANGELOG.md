@@ -1,5 +1,9 @@
 # Production history
 
+## 2026-12-09 — posted clinic work and complete final-delivery backup
+
+Recorded the director-reported LinkedIn posting and explicit Git-backup instruction. Added footer-free linkedin-card-v2 PNG/provenance, latest prepared post with #Experimental, FINAL_OUTPUTS.md and posting lessons. Preserved the original39-file final collection via existing Git bytes/export recipes plus exact original delivered-PDF parts and immutable index/manifest/readme/checksum snapshots. New standard-library restoration tool reproduced the original108,125,758-byte ZIP SHA-256/CRC and all39 outputs. Source/master bytes and earlier35 export recipes are unchanged. Earlier automatic-review blocks were resolved when the director explicitly approved the exact34-file payload/repository/branch on9December2026 (“yes please do”). All12 binary objects have verified upload receipts; final commit/tree verification follows. See CLINIC_BACKUP_APPROVAL_PENDING.json for authorization history. No main merge or Pages/Actions change.
+
 ## 2026-12-04 — complete LinkedIn story card
 
 Created studies/clinic-mixup/linkedin-card-v1/Dino_Clinic_Mixup_LinkedIn_Card_v1.png, a1122×1402 single-page six-panel illustration matching the accepted clinic characters/style. Preserved the mismatch, polite speak-up, warm recheck, corrected identity confirmation and seated other patient. Added the one-line post/tags and actual generation prompt/reference/output hashes; visually checked the full card and identity labels. Dialogue is intentionally abridged for card readability. Existing film-v3 source/media are unchanged.

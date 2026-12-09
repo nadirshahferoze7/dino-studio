@@ -1,0 +1,13 @@
+{
+  "reported_date": "2026-12-09",
+  "platform": "LinkedIn",
+  "status": "posted, as reported by director",
+  "director_quote": "alright i posted it! thanks now please git everything.",
+  "public_post_url": null,
+  "live_post_independently_inspected": false,
+  "published_upload_configuration_verified": false,
+  "prepared_caption_file": "studies/clinic-mixup/linkedin-card-v2/LinkedIn_Post.txt",
+  "final_output_index": "studies/clinic-mixup/FINAL_OUTPUTS.md",
+  "backup_branch": "production/clinic-film-v2",
+  "scope": "Clinic identity mix-up scenario; distinct from the EHR duplicate-details story"
+}

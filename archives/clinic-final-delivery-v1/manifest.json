@@ -1,0 +1,626 @@
+{
+  "format": 1,
+  "purpose": "Exact Git-only reconstruction of the delivered final39-file collection without duplicating existing movie/source exports",
+  "archive_name": "Dino_Clinic_Mixup_Final_Outputs.zip",
+  "archive_size_bytes": 108125758,
+  "archive_sha256": "ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659",
+  "root_directory": "Dino_Clinic_Mixup_Final_Outputs",
+  "original_assembled_date": "2026-12-08",
+  "backed_up_date": "2026-12-09",
+  "entries": [
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/00_START_HERE.html",
+      "size_bytes": 9541,
+      "sha256": "2af793265259c5628cde790c2989e56a3f58d6be329f93f11cf4462060ed3102",
+      "source": {
+        "kind": "git",
+        "path": "archives/clinic-final-delivery-v1/snapshots/00_START_HERE.html"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAIypiF3yGhOGHA0AAEUlAAAyAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMF9TVEFSVF9IRVJFLmh0bWw=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3356,
+      "compressed_sha256": "669f4f4b4712155ab9c2b9515f967eadc66287b79cc54c11b5ba8d5074a3b062"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/01_Watch_and_Post/Dino_Clinic_Mixup_Story_Card_No_Footer.png",
+      "size_bytes": 2334767,
+      "sha256": "a4270f0d96152bbf95c21d1aeb5b969924c8bf4dc658023e8b8d2ee210dd9195",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/linkedin-card-v2/Dino_Clinic_Mixup_Story_Card_No_Footer.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF0BaOQCL6AjAC+gIwBcAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMV9XYXRjaF9hbmRfUG9zdC9EaW5vX0NsaW5pY19NaXh1cF9TdG9yeV9DYXJkX05vX0Zvb3Rlci5wbmc=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 2334767,
+      "compressed_sha256": "a4270f0d96152bbf95c21d1aeb5b969924c8bf4dc658023e8b8d2ee210dd9195"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/01_Watch_and_Post/Dino_Clinic_Scene_v3.mp4",
+      "size_bytes": 7653785,
+      "sha256": "3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764",
+      "source": {
+        "kind": "clinic_export",
+        "original_path": "deliverables/Dino_Clinic_Scene_v3.mp4"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF0a7y7Wmcl0AJnJdABKAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMV9XYXRjaF9hbmRfUG9zdC9EaW5vX0NsaW5pY19TY2VuZV92My5tcDQ=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 7653785,
+      "compressed_sha256": "3abdf1a278de31cf7f0e105f5cbc2235416397b69a5711d2de98ab0a74636764"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/01_Watch_and_Post/LinkedIn_Post.txt",
+      "size_bytes": 140,
+      "sha256": "86ab6ef0dd6058b76f77353e0ba88e3be0f066fb07509f5f054b27a2062d3fe6",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/linkedin-card-v2/LinkedIn_Post.txt"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAGCpiF3ETy4+dAAAAIwAAABDAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMV9XYXRjaF9hbmRfUG9zdC9MaW5rZWRJbl9Qb3N0LnR4dA==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 116,
+      "compressed_sha256": "bb81e2cc7f2d3e50d73464b9e07c4aaefd6f7d031a9fa52c9b05f901c0ed97ae"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/02_Player_and_Captions/Dino_Clinic_Scene_v3.html",
+      "size_bytes": 10207005,
+      "sha256": "94eb2553a6df6005d4c644a30a784b56070b5585a1b490ec444136ac173b013b",
+      "source": {
+        "kind": "clinic_export",
+        "original_path": "deliverables/Dino_Clinic_Scene_v3.html"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAGCpiF3vuTHkp391AB2/mwBQAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMl9QbGF5ZXJfYW5kX0NhcHRpb25zL0Rpbm9fQ2xpbmljX1NjZW5lX3YzLmh0bWw=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 7700391,
+      "compressed_sha256": "464719e8ffa0c8428e6dc4a0950896368b4aac55f586c684824def8f8a0b5ee2"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/02_Player_and_Captions/Dino_Clinic_Scene_v3.srt",
+      "size_bytes": 887,
+      "sha256": "f2c237cae35de19f70dfadfb809c0f610873e9a59b86bc67d376cf5f9ad26f49",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3.srt"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAGCpiF3wvQgEogEAAHcDAABPAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMl9QbGF5ZXJfYW5kX0NhcHRpb25zL0Rpbm9fQ2xpbmljX1NjZW5lX3YzLnNydA==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 418,
+      "compressed_sha256": "7ebc529240ef1be29b4973f1b7155a045ae2fb972ce2720210fd8aabb806c7ce"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/APPROVAL.md",
+      "size_bytes": 547,
+      "sha256": "2290f6743912520b42642ab328f043eb5995ddbc5353f66a42bb3566401991f1",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/APPROVAL.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFypiF0vdDbJQQEAACMCAAA5AAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL0FQUFJPVkFMLm1k",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 321,
+      "compressed_sha256": "f184a9b79b91ce336728cc0a4dc10567aab4c1b947132cb4d46f93a03dc7a2cc"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/Dino_Clinic_Dialogue_Storyboard_v1.pdf",
+      "size_bytes": 5710875,
+      "sha256": "6d7db4091f361670a340564edcbbb0f156b1d734c719ee7ee7d58c2c347585fd",
+      "source": {
+        "kind": "parts",
+        "parts": [
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-001.bin",
+            "size_bytes": 524288,
+            "sha256": "5453e7a349ad3ae898bf3756181cf98b633685283cfb6771fe60fad79ec4a406",
+            "git_blob_sha1": "1ddc25f9da806e6844a8e45fc2ef19973ffadf69"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-002.bin",
+            "size_bytes": 524288,
+            "sha256": "12284ec00cfde03ef718e7747325579197cee4583b90ec9bb41e09eff4cddcf9",
+            "git_blob_sha1": "be8481431c777a009ec119b12d7b247542681a99"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-003.bin",
+            "size_bytes": 524288,
+            "sha256": "3d49cb116ecac860cf0e2315a2a49677cdcf0f54df84dc7159b4d02405a13eb6",
+            "git_blob_sha1": "23278d67e445ba3446eec81b3975a948cc4dba8b"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-004.bin",
+            "size_bytes": 524288,
+            "sha256": "324b092cd1607420557ff945b5c2fcf6bff102be0d081861f5b77b99968d94f2",
+            "git_blob_sha1": "cd2eae2b586156e192bea9dfcaf76b34f65a64be"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-005.bin",
+            "size_bytes": 524288,
+            "sha256": "22eecc05f83f2cfa4c317405a631e413809704d758324a073782820f3dabf182",
+            "git_blob_sha1": "0e8e8a7422aafe13f029fcea3eec7c2bf16a6b11"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-006.bin",
+            "size_bytes": 524288,
+            "sha256": "55391ddebe7c9e9beb744c3fcd2b91b3768135c94dbd69af98f45acc411d3298",
+            "git_blob_sha1": "15b68564b33ee98bdc90b6f6876cf41f8899835c"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-007.bin",
+            "size_bytes": 524288,
+            "sha256": "74a708de5fef228e709b5579feb6778d963d015f34055911d901cd31880acb9c",
+            "git_blob_sha1": "87b6fb243662aeb94600b20e0d05c2150fc514e2"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-008.bin",
+            "size_bytes": 524288,
+            "sha256": "dff402c05b7d31fdfd756bfa0e16f067975ee49d1d0f2d7d8640cee203760496",
+            "git_blob_sha1": "6074a5c3254e002df0844c976bbf079c3540dac9"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-009.bin",
+            "size_bytes": 524288,
+            "sha256": "1c544b9591939bf5c93d90f41c74d4eb37abb54c58cf6d4b9e9f7fb3aa6c38ac",
+            "git_blob_sha1": "d96e112fd9c8c296c11227f1de79ccc62d0cff1e"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-010.bin",
+            "size_bytes": 524288,
+            "sha256": "d38eed64482f07016f397a31c84ac57f07c8a0eb36dcd9421133b4ba41cfc837",
+            "git_blob_sha1": "ccb0e1c6d1fb81c890a37603e43926748c261c52"
+          },
+          {
+            "path": "archives/clinic-final-delivery-v1/storyboard-original/part-011.bin",
+            "size_bytes": 467995,
+            "sha256": "714028d8967c8a56da961030799926e6a0dad9719928ae9e85b2433877219a88",
+            "git_blob_sha1": "09ad72712a9d4a0ef5ef52e6f605e590ed785259"
+          }
+        ]
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF2RkQDkGyRXABskVwBUAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL0Rpbm9fQ2xpbmljX0RpYWxvZ3VlX1N0b3J5Ym9hcmRfdjEucGRm",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 5710875,
+      "compressed_sha256": "6d7db4091f361670a340564edcbbb0f156b1d734c719ee7ee7d58c2c347585fd"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/STORYBOARD.md",
+      "size_bytes": 3241,
+      "sha256": "06e68da686501793a4e6e5802578066eedddb1238f0bc2ea740f35f2863e9ba3",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/STORYBOARD.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFypiF0lj12UhQUAAKkMAAA7AAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL1NUT1JZQk9BUkQubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 1413,
+      "compressed_sha256": "aec243cd21cbe8f360ae32cf4a39071070e4302c8a48d36d5c36012ffd40d115"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/01-dino-arrival.png",
+      "size_bytes": 2006274,
+      "sha256": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/01-dino-arrival.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF0tcWsyAp0eAAKdHgBIAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wMS1kaW5vLWFycml2YWwucG5n",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 2006274,
+      "compressed_sha256": "35af4d35463bb816eb1f8d94056da5d800ef7fffa00f84c4d10e68f3e78f12b1"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/02-nurse-greeting.png",
+      "size_bytes": 1938993,
+      "sha256": "1eb426466a7322a6724d7de0ab624a5a372264c774557684dec2ebe5f616779c",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/02-nurse-greeting.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF0D7oapMZYdADGWHQBKAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wMi1udXJzZS1ncmVldGluZy5wbmc=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1938993,
+      "compressed_sha256": "1eb426466a7322a6724d7de0ab624a5a372264c774557684dec2ebe5f616779c"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/03-dino-identifies.png",
+      "size_bytes": 1935031,
+      "sha256": "78c27f7e2a182129d67dfa97b96077aa8a64943ed177faaeb64a4907a95bc075",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/03-dino-identifies.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF1nw656t4YdALeGHQBLAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wMy1kaW5vLWlkZW50aWZpZXMucG5n",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1935031,
+      "compressed_sha256": "78c27f7e2a182129d67dfa97b96077aa8a64943ed177faaeb64a4907a95bc075"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/04-nurse-card.png",
+      "size_bytes": 1962351,
+      "sha256": "2e3e4125e374f31676f1ca43d25e09658426ff9f737a619a875de006be9c1fbe",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/04-nurse-card.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF25QVNbb/EdAG/xHQBGAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNC1udXJzZS1jYXJkLnBuZw==",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1962351,
+      "compressed_sha256": "2e3e4125e374f31676f1ca43d25e09658426ff9f737a619a875de006be9c1fbe"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/05-quiet-comparison.png",
+      "size_bytes": 2160361,
+      "sha256": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/05-quiet-comparison.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF221ATN6fYgAOn2IABMAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNS1xdWlldC1jb21wYXJpc29uLnBuZw==",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 2160361,
+      "compressed_sha256": "ae8b3b44b2d6331e1b999b95a126d696760651cd1a6f184105efd67fbdb1b7a5"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/06-dino-question.png",
+      "size_bytes": 1979091,
+      "sha256": "29034f1c98bd914646b6dc5d61293ddbd9c59e045d067153ed3eb69b1bac340c",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/06-dino-question.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF3JqrGk0zIeANMyHgBJAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNi1kaW5vLXF1ZXN0aW9uLnBuZw==",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1979091,
+      "compressed_sha256": "29034f1c98bd914646b6dc5d61293ddbd9c59e045d067153ed3eb69b1bac340c"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/07-nurse-rechecks.png",
+      "size_bytes": 1986770,
+      "sha256": "4426772c1890e58788863e60c7d2e90602f1702e18d002db487ac3d4bfdfa277",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/07-nurse-rechecks.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF2dhS/40lAeANJQHgBKAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNy1udXJzZS1yZWNoZWNrcy5wbmc=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1986770,
+      "compressed_sha256": "4426772c1890e58788863e60c7d2e90602f1702e18d002db487ac3d4bfdfa277"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/08-matching-card.png",
+      "size_bytes": 2067302,
+      "sha256": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/08-matching-card.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF15NBCXZosfAGaLHwBJAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wOC1tYXRjaGluZy1jYXJkLnBuZw==",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 2067302,
+      "compressed_sha256": "9ea48e23b02968e6d832d95954b612ce8fbd4ca575feca710292cfc92e286991"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/09-dino-relief.png",
+      "size_bytes": 1997550,
+      "sha256": "38eb8e462e6b6c9522a8846e421951d138377cbf684509ccf9c45bbf98ab7491",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/09-dino-relief.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF0splZt7noeAO56HgBHAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wOS1kaW5vLXJlbGllZi5wbmc=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1997550,
+      "compressed_sha256": "38eb8e462e6b6c9522a8846e421951d138377cbf684509ccf9c45bbf98ab7491"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/frames/10-fox-waiting.png",
+      "size_bytes": 1937582,
+      "sha256": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/frames/10-fox-waiting.png"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF2rHWverpAdAK6QHQBHAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8xMC1mb3gtd2FpdGluZy5wbmc=",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 1937582,
+      "compressed_sha256": "a290d646c5a56e391a555e94630e6737b2208536e304b71e8ed09bfae6881e29"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/image_prompts.json",
+      "size_bytes": 27069,
+      "sha256": "8896ada9a62b7fcc69af1eb41c92abec1843462e056f9147ab28f80c5dc1b2fe",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/image_prompts.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAF2piF3fKo8e9xQAAL1pAABAAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ltYWdlX3Byb21wdHMuanNvbg==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 5367,
+      "compressed_sha256": "fa15d4429149b36bd7661a0bf791df01b5b9625deac6d7897c3da1a6251f80da"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/03_Storyboard/storyboard.json",
+      "size_bytes": 6087,
+      "sha256": "8f5243f6bf2f46a39c6502fa42a5e1dc591080e47751cb3f132ed8c56a51aed1",
+      "source": {
+        "kind": "git",
+        "path": "studies/clinic-mixup/storyboard-v1/storyboard.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAF2piF0S9zK5rwcAAMcXAAA9AAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL3N0b3J5Ym9hcmQuanNvbg==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 1967,
+      "compressed_sha256": "0a893af525ae4db241f271dce5c84b98e073ad3e6959c3b23bd9f1fbdf94d583"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/AGENT_PROCEDURE.md",
+      "size_bytes": 7434,
+      "sha256": "df5e6dc74da2b734f072b6c75f894322ec691eace9d43ee8f97b461230a4abb9",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/AGENT_PROCEDURE.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFipiF3cM8THoQ0AAAodAABfAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9BR0VOVF9QUk9DRURVUkUubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3489,
+      "compressed_sha256": "f613b98e56c52fa0c6a988ff5ec8b1da8b70c56598f220c9bee9baf6a23bd59a"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/APPROVAL.md",
+      "size_bytes": 1492,
+      "sha256": "b4e6b0133f45f6cdbf23d5a1085c728a97462e4928f29482bfbf2d7934622b80",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/APPROVAL.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFipiF3xPCDDfwMAANQFAABYAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9BUFBST1ZBTC5tZA==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 895,
+      "compressed_sha256": "f483646dc2ad7883c29f4b2a40a219d98fc53db1c10bff23ffc33643dffe9535"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/ARTWORK_RECIPES.md",
+      "size_bytes": 6771,
+      "sha256": "53b604307ce2981a9e89ca41d2e10b867e62afe4e306969e20aa62b9ccf29beb",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/ARTWORK_RECIPES.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFmpiF298HbnEgwAAHMaAABfAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9BUlRXT1JLX1JFQ0lQRVMubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3090,
+      "compressed_sha256": "437330b8320f61f90b56ef1c6c26b36e917e9b1dba38041f69fdf9792046a1da"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/DIRECTION.md",
+      "size_bytes": 11528,
+      "sha256": "bc87fa1af482d33eb75907b52b1ecf5fdcf27350d8fc24ff9a2bc41e5ebace6a",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/DIRECTION.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFmpiF0P3u/W6xMAAAgtAABZAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9ESVJFQ1RJT04ubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 5099,
+      "compressed_sha256": "bf6a52126fcc036efc91028c392bfb8520e9256ff04e94ad393a81798c488e6e"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/FAILURES_AND_RULES.md",
+      "size_bytes": 6216,
+      "sha256": "c97dd49b334756b6467bf3a43f9e4aa56ee4c3c7123eeccf73a2421365965328",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/FAILURES_AND_RULES.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFmpiF20x+Fk2QsAAEgYAABiAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9GQUlMVVJFU19BTkRfUlVMRVMubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3033,
+      "compressed_sha256": "c4a13f2cbce419769b6ed9da9038581cf59bf4a9509f5ddd4ba617a29bcaedaf"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/IMPLEMENTATION.md",
+      "size_bytes": 19896,
+      "sha256": "ca3af2339ad7573371e61bed69ae939b9689202119fe58d622a0ea8e34c134c0",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/IMPLEMENTATION.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFqpiF1xDksa6yIAALhNAABeAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9JTVBMRU1FTlRBVElPTi5tZA==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 8939,
+      "compressed_sha256": "abe40d10152076872f45cc3bc51d9d5a333cda76ddcfc17e868067634e63a249"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/README.md",
+      "size_bytes": 8224,
+      "sha256": "dce5ec89206024dc7266426d3b9ecaf249112a224460cc88177141d382041a86",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/README.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFqpiF0FIzNoTA8AACAgAABWAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9SRUFETUUubWQ=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3916,
+      "compressed_sha256": "0e0904cfcb56363bceeb61704cf5fe6f316ce58ce1247ae9c28280e4837610a4"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/REBUILD.md",
+      "size_bytes": 13621,
+      "sha256": "1ea6e9605cbe1cb34e9f59a0468665402dbda61afd7d0bc589d307d2728b9acb",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/REBUILD.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFqpiF20lNmCdBYAADU1AABXAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9SRUJVSUxELm1k",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 5748,
+      "compressed_sha256": "f5086408f3a8c539f2fbe78c9ba8c99d2da7ab5330ce56cc1ee0a9718f6121b4"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/RESTART_PROMPT.md",
+      "size_bytes": 3250,
+      "sha256": "9334cbf1c1fc5f1cf9dc0c87110cbe799a626b8a8eb546cab1186be7004d24c0",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/RESTART_PROMPT.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFupiF2kkOeOwAYAALIMAABeAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9SRVNUQVJUX1BST01QVC5tZA==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 1728,
+      "compressed_sha256": "b469ed0fe9f0672174d28f056c7c78f67b58fc73ab1dd5692bfed5b67f35f94f"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/remote-verification.json",
+      "size_bytes": 983,
+      "sha256": "069c6a30c6e6bb8c154dcc4b3a8554a0564ed54273cba9ba8c5e649e87490faf",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/remote-verification.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFupiF3UGL3hLQIAANcDAABlAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9yZW1vdGUtdmVyaWZpY2F0aW9uLmpzb24=",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 557,
+      "compressed_sha256": "f7a7f27cfda5787b50bce75d75185793e08b702eacf094c27c17d3dae4dc12c6"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/requirements.txt",
+      "size_bytes": 241,
+      "sha256": "fd5d62e4c5ce4d94d794af8c46b5eeda974aaeebfbf4e3dc6f9124591acd82b6",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/requirements.txt"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFupiF3yhOxiwQAAAPEAAABdAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9yZXF1aXJlbWVudHMudHh0",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 193,
+      "compressed_sha256": "daef284397eb25fac81418ae1191521316420040fd05f032e5985bd51253bd92"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/scene-contract.json",
+      "size_bytes": 30869,
+      "sha256": "99c794fd9151e1006a314e13e0ec609e1fb24336eb920a774c69ce01ceeb66bc",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/scene-contract.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFupiF2Wi1uIxx8AAJV4AABgAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9zY2VuZS1jb250cmFjdC5qc29u",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 8135,
+      "compressed_sha256": "c956e704b0aa345fa0af57c773168d6c38ddb307f3403dbb5d31c970c52ddece"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/docs/clinic-production/verification.json",
+      "size_bytes": 1541,
+      "sha256": "7fdaa34c98b9ac2d1f2c7a8e85bb4f3b42c46b194772c393e7449c4493ec63c3",
+      "source": {
+        "kind": "git",
+        "path": "docs/clinic-production/verification.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAFypiF3aiptmGAMAAAUGAABeAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi92ZXJpZmljYXRpb24uanNvbg==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 792,
+      "compressed_sha256": "59ce8df33af4c1e4b021770f211360b9611cc77e0a879f3e98dd75ed564005ce"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/04_Production_Handoff/tools/verify_clinic_production_manual.py",
+      "size_bytes": 11110,
+      "sha256": "eb2582b4c407b66ab52a123f49763aa2b99773f2ef8ca9acbf5b13a2bf906d25",
+      "source": {
+        "kind": "git",
+        "path": "tools/verify_clinic_production_manual.py"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAF2piF1GcIK5nw4AAGYrAABeAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvdG9vbHMvdmVyaWZ5X2NsaW5pY19wcm9kdWN0aW9uX21hbnVhbC5weQ==",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 3743,
+      "compressed_sha256": "e7252edf896ce5f232909be532986278c21b5107c38caab9d6a5cf71fc5fde87"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/05_Editable_Source/Dino_Clinic_Scene_v3_Source.zip",
+      "size_bytes": 64677060,
+      "sha256": "5ee6c2f493bd5ff8ecf4de6d3233a109715082a751951f5e1f81b381527572f4",
+      "source": {
+        "kind": "clinic_export",
+        "original_path": "deliverables/Dino_Clinic_Scene_v3_Source.zip"
+      },
+      "local_header_base64": "UEsDBBQAAAAAAGCpiF3JhiEhxOTaA8Tk2gNSAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNV9FZGl0YWJsZV9Tb3VyY2UvRGlub19DbGluaWNfU2NlbmVfdjNfU291cmNlLnppcA==",
+      "compression": 0,
+      "compression_level": 6,
+      "compressed_size_bytes": 64677060,
+      "compressed_sha256": "5ee6c2f493bd5ff8ecf4de6d3233a109715082a751951f5e1f81b381527572f4"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/CHECKSUMS.sha256",
+      "size_bytes": 4305,
+      "sha256": "1a237a7e0cff9df7ead5292e0bfe25b5c46f1051fa02a111ff6b4122f2eee763",
+      "source": {
+        "kind": "git",
+        "path": "archives/clinic-final-delivery-v1/snapshots/CHECKSUMS.sha256"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAKWpiF14/VhNUwgAANEQAAAwAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy9DSEVDS1NVTVMuc2hhMjU2",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 2131,
+      "compressed_sha256": "ee2ec8c3ec9559634e2efa6b638d361f05fcb00c620a7c06dbc5725bbc678db7"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/MANIFEST.json",
+      "size_bytes": 7952,
+      "sha256": "e591673c2017c6fc42ca42ef747c7acf54a566cb58a33d979fedf4ae2d14a789",
+      "source": {
+        "kind": "git",
+        "path": "archives/clinic-final-delivery-v1/snapshots/MANIFEST.json"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAKWpiF0kjC3uagsAABAfAAAtAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy9NQU5JRkVTVC5qc29u",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 2922,
+      "compressed_sha256": "fbc87ee5be3f485df73de1f85684dbb86b1936442b0c9551a7e2ba3534fec0ce"
+    },
+    {
+      "archive_path": "Dino_Clinic_Mixup_Final_Outputs/READ_ME_FIRST.md",
+      "size_bytes": 2269,
+      "sha256": "6a69c53101c9bf6c4c87db1a10cd347c687c0949cfd0bf71001c67ae90919aaf",
+      "source": {
+        "kind": "git",
+        "path": "archives/clinic-final-delivery-v1/snapshots/READ_ME_FIRST.md"
+      },
+      "local_header_base64": "UEsDBBQAAAAIAKWpiF0yI3HGlwQAAN0IAAAwAAAARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy9SRUFEX01FX0ZJUlNULm1k",
+      "compression": 8,
+      "compression_level": 6,
+      "compressed_size_bytes": 1175,
+      "compressed_sha256": "40549fb7762859e2be4c6b9529da4db2cc1a5165a2e0fdbf41fa652e7b078a9c"
+    }
+  ],
+  "central_directory_and_footer_base64": "UEsBAhQDFAAAAAgAjKmIXfIaE4YcDQAARSUAADIAAAAAAAAAAAAAAKSBAAAAAERpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDBfU1RBUlRfSEVSRS5odG1sUEsBAhQDFAAAAAAAYKmIXQFo5AIvoCMAL6AjAFwAAAAAAAAAAAAAAKSBbA0AAERpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDFfV2F0Y2hfYW5kX1Bvc3QvRGlub19DbGluaWNfTWl4dXBfU3RvcnlfQ2FyZF9Ob19Gb290ZXIucG5nUEsBAhQDFAAAAAAAYKmIXRrvLtaZyXQAmcl0AEoAAAAAAAAAAAAAAKSBFa4jAERpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDFfV2F0Y2hfYW5kX1Bvc3QvRGlub19DbGluaWNfU2NlbmVfdjMubXA0UEsBAhQDFAAAAAgAYKmIXcRPLj50AAAAjAAAAEMAAAAAAAAAAAAAAKSBFniYAERpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDFfV2F0Y2hfYW5kX1Bvc3QvTGlua2VkSW5fUG9zdC50eHRQSwECFAMUAAAACABgqYhd77kx5Kd/dQAdv5sAUAAAAAAAAAAAAAAApIHreJgARGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMl9QbGF5ZXJfYW5kX0NhcHRpb25zL0Rpbm9fQ2xpbmljX1NjZW5lX3YzLmh0bWxQSwECFAMUAAAACABgqYhd8L0IBKIBAAB3AwAATwAAAAAAAAAAAAAApIEA+Q0BRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wMl9QbGF5ZXJfYW5kX0NhcHRpb25zL0Rpbm9fQ2xpbmljX1NjZW5lX3YzLnNydFBLAQIUAxQAAAAIAFypiF0vdDbJQQEAACMCAAA5AAAAAAAAAAAAAACkgQ/7DQFEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvQVBQUk9WQUwubWRQSwECFAMUAAAAAABgqYhdkZEA5BskVwAbJFcAVAAAAAAAAAAAAAAApIGn/A0BRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL0Rpbm9fQ2xpbmljX0RpYWxvZ3VlX1N0b3J5Ym9hcmRfdjEucGRmUEsBAhQDFAAAAAgAXKmIXSWPXZSFBQAAqQwAADsAAAAAAAAAAAAAAKSBNCFlAURpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDNfU3Rvcnlib2FyZC9TVE9SWUJPQVJELm1kUEsBAhQDFAAAAAAAYKmIXS1xazICnR4AAp0eAEgAAAAAAAAAAAAAAKSBEidlAURpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDNfU3Rvcnlib2FyZC9mcmFtZXMvMDEtZGluby1hcnJpdmFsLnBuZ1BLAQIUAxQAAAAAAGCpiF0D7oapMZYdADGWHQBKAAAAAAAAAAAAAACkgXrEgwFEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvZnJhbWVzLzAyLW51cnNlLWdyZWV0aW5nLnBuZ1BLAQIUAxQAAAAAAGCpiF1nw656t4YdALeGHQBLAAAAAAAAAAAAAACkgRNboQFEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvZnJhbWVzLzAzLWRpbm8taWRlbnRpZmllcy5wbmdQSwECFAMUAAAAAABgqYhduUFTW2/xHQBv8R0ARgAAAAAAAAAAAAAApIEz4r4BRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNC1udXJzZS1jYXJkLnBuZ1BLAQIUAxQAAAAAAGCpiF221ATN6fYgAOn2IABMAAAAAAAAAAAAAACkgQbU3AFEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvZnJhbWVzLzA1LXF1aWV0LWNvbXBhcmlzb24ucG5nUEsBAhQDFAAAAAAAYKmIXcmqsaTTMh4A0zIeAEkAAAAAAAAAAAAAAKSBWcv9AURpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDNfU3Rvcnlib2FyZC9mcmFtZXMvMDYtZGluby1xdWVzdGlvbi5wbmdQSwECFAMUAAAAAABgqYhdnYUv+NJQHgDSUB4ASgAAAAAAAAAAAAAApIGT/hsCRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wNy1udXJzZS1yZWNoZWNrcy5wbmdQSwECFAMUAAAAAABgqYhdeTQQl2aLHwBmix8ASQAAAAAAAAAAAAAApIHNTzoCRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wM19TdG9yeWJvYXJkL2ZyYW1lcy8wOC1tYXRjaGluZy1jYXJkLnBuZ1BLAQIUAxQAAAAAAGCpiF0splZt7noeAO56HgBHAAAAAAAAAAAAAACkgZrbWQJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvZnJhbWVzLzA5LWRpbm8tcmVsaWVmLnBuZ1BLAQIUAxQAAAAAAGCpiF2rHWverpAdAK6QHQBHAAAAAAAAAAAAAACkge1WeAJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvZnJhbWVzLzEwLWZveC13YWl0aW5nLnBuZ1BLAQIUAxQAAAAIAF2piF3fKo8e9xQAAL1pAABAAAAAAAAAAAAAAACkgQDolQJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzAzX1N0b3J5Ym9hcmQvaW1hZ2VfcHJvbXB0cy5qc29uUEsBAhQDFAAAAAgAXamIXRL3MrmvBwAAxxcAAD0AAAAAAAAAAAAAAKSBVf2VAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDNfU3Rvcnlib2FyZC9zdG9yeWJvYXJkLmpzb25QSwECFAMUAAAACABYqYhd3DPEx6ENAAAKHQAAXwAAAAAAAAAAAAAApIFfBZYCRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9BR0VOVF9QUk9DRURVUkUubWRQSwECFAMUAAAACABYqYhd8Twgw38DAADUBQAAWAAAAAAAAAAAAAAApIF9E5YCRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi9BUFBST1ZBTC5tZFBLAQIUAxQAAAAIAFmpiF298HbnEgwAAHMaAABfAAAAAAAAAAAAAACkgXIXlgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL0FSVFdPUktfUkVDSVBFUy5tZFBLAQIUAxQAAAAIAFmpiF0P3u/W6xMAAAgtAABZAAAAAAAAAAAAAACkgQEklgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL0RJUkVDVElPTi5tZFBLAQIUAxQAAAAIAFmpiF20x+Fk2QsAAEgYAABiAAAAAAAAAAAAAACkgWM4lgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL0ZBSUxVUkVTX0FORF9SVUxFUy5tZFBLAQIUAxQAAAAIAFqpiF1xDksa6yIAALhNAABeAAAAAAAAAAAAAACkgbxElgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL0lNUExFTUVOVEFUSU9OLm1kUEsBAhQDFAAAAAgAWqmIXQUjM2hMDwAAICAAAFYAAAAAAAAAAAAAAKSBI2iWAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDRfUHJvZHVjdGlvbl9IYW5kb2ZmL2RvY3MvY2xpbmljLXByb2R1Y3Rpb24vUkVBRE1FLm1kUEsBAhQDFAAAAAgAWqmIXbSU2YJ0FgAANTUAAFcAAAAAAAAAAAAAAKSB43eWAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDRfUHJvZHVjdGlvbl9IYW5kb2ZmL2RvY3MvY2xpbmljLXByb2R1Y3Rpb24vUkVCVUlMRC5tZFBLAQIUAxQAAAAIAFupiF2kkOeOwAYAALIMAABeAAAAAAAAAAAAAACkgcyOlgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL1JFU1RBUlRfUFJPTVBULm1kUEsBAhQDFAAAAAgAW6mIXdQYveEtAgAA1wMAAGUAAAAAAAAAAAAAAKSBCJaWAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDRfUHJvZHVjdGlvbl9IYW5kb2ZmL2RvY3MvY2xpbmljLXByb2R1Y3Rpb24vcmVtb3RlLXZlcmlmaWNhdGlvbi5qc29uUEsBAhQDFAAAAAgAW6mIXfKE7GLBAAAA8QAAAF0AAAAAAAAAAAAAAKSBuJiWAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDRfUHJvZHVjdGlvbl9IYW5kb2ZmL2RvY3MvY2xpbmljLXByb2R1Y3Rpb24vcmVxdWlyZW1lbnRzLnR4dFBLAQIUAxQAAAAIAFupiF2Wi1uIxx8AAJV4AABgAAAAAAAAAAAAAACkgfSZlgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi9kb2NzL2NsaW5pYy1wcm9kdWN0aW9uL3NjZW5lLWNvbnRyYWN0Lmpzb25QSwECFAMUAAAACABcqYhd2oqbZhgDAAAFBgAAXgAAAAAAAAAAAAAApIE5upYCRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy8wNF9Qcm9kdWN0aW9uX0hhbmRvZmYvZG9jcy9jbGluaWMtcHJvZHVjdGlvbi92ZXJpZmljYXRpb24uanNvblBLAQIUAxQAAAAIAF2piF1GcIK5nw4AAGYrAABeAAAAAAAAAAAAAACkgc29lgJEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzLzA0X1Byb2R1Y3Rpb25fSGFuZG9mZi90b29scy92ZXJpZnlfY2xpbmljX3Byb2R1Y3Rpb25fbWFudWFsLnB5UEsBAhQDFAAAAAAAYKmIXcmGISHE5NoDxOTaA1IAAAAAAAAAAAAAAKSB6MyWAkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvMDVfRWRpdGFibGVfU291cmNlL0Rpbm9fQ2xpbmljX1NjZW5lX3YzX1NvdXJjZS56aXBQSwECFAMUAAAACAClqYhdeP1YTVMIAADREAAAMAAAAAAAAAAAAAAApIEcsnEGRGlub19DbGluaWNfTWl4dXBfRmluYWxfT3V0cHV0cy9DSEVDS1NVTVMuc2hhMjU2UEsBAhQDFAAAAAgApamIXSSMLe5qCwAAEB8AAC0AAAAAAAAAAAAAAKSBvbpxBkRpbm9fQ2xpbmljX01peHVwX0ZpbmFsX091dHB1dHMvTUFOSUZFU1QuanNvblBLAQIUAxQAAAAIAKWpiF0yI3HGlwQAAN0IAAAwAAAAAAAAAAAAAACkgXLGcQZEaW5vX0NsaW5pY19NaXh1cF9GaW5hbF9PdXRwdXRzL1JFQURfTUVfRklSU1QubWRQSwUGAAAAACcAJwDREgAAV8txBgAA"
+}

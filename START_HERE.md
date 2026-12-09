@@ -1,5 +1,9 @@
 # START HERE — Project DINO independent production handoff
 
+## Latest checkpoint — posted clinic mix-up and final collection
+
+Director-reported LinkedIn posting is recorded for9December2026. Begin at [the final-output index](studies/clinic-mixup/FINAL_OUTPUTS.md). The footer-free sharing revision is linkedin-card-v2. The exact original39-file collection recipe is tested, and the director explicitly approved the full payload/destination on9December2026. tools/restore_clinic_final_outputs.py reconstructs it from Git; original35 export recipes remain intact. [Sharing lessons](docs/CLINIC_POSTING_LESSONS_2026-12-09.md) record direct-link preference, footer removal, short caption/tags and #Experimental. No new film, merge, Pages publication or Actions change is implied.
+
 ## Latest checkpoint — accepted clinic v3, 4 December 2026
 
 Start with [the clinic production manual](docs/clinic-production/README.md), [approval](docs/clinic-production/APPROVAL.md) and [machine restart prompt](docs/clinic-production/RESTART_PROMPT.md) for this scene. The director accepted the corrected55-second film and requested these complete reproducibility notes. All35 original exports are recoverable from Git; the manual distinguishes exact-byte recovery, preserved-source rendering and new artwork generation. Run tools/verify_clinic_handoff.py and tools/verify_clinic_production_manual.py. Earlier pending/rebuild notes below are historical. Scene/media/source bytes remain immutable; no new film or polishing is requested.

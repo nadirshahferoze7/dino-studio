@@ -1,5 +1,9 @@
 # DINO Studio
 
+## Latest sharing checkpoint — 9 December 2026
+
+The director reports posting the clinic mix-up work. [All final outputs](studies/clinic-mixup/FINAL_OUTPUTS.md) now points to the footer-free card, latest prepared caption/tags, final movie, earlier interactive prototype, storyboard, source and production handoff. The director explicitly approved the full prepared backup and named destination on9December2026. Restore the complete original collection with `python3 tools/restore_clinic_final_outputs.py --output recovered-clinic-final`. Individual review links remain the preferred delivery; prior source and versions are preserved.
+
 ## Latest accepted clinic scene — 4 December 2026
 
 The director accepted the corrected55-second film-v3. [Watch the GitHub preview](studies/clinic-mixup/film-v3/Dino_Clinic_Scene_v3_Preview.mp4) · [Reproducible production manual](docs/clinic-production/README.md) · [Acceptance record](docs/clinic-production/APPROVAL.md) · [Restart prompt](docs/clinic-production/RESTART_PROMPT.md). The manual covers directing, eLearning intention, exact source, mouths, connected motion, repaired hands, failures, runtime, recovery and machine checks. Older dated statuses below are history; PROJECT_STATE's top checkpoint is current.
