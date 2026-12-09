@@ -1,7 +1,7 @@
 # DINO Studio
 
 ## Woodland Clinic EHR storyboard
-The [approved six-card storyboard and production handoff](studies/clinic-ehr-storyboard/README.md) cover duplicate work, electronic health records and project management in a fictional clinic. The v3 PDF is the current document-post deliverable.
+The [approved six-card storyboard and production handoff](studies/clinic-ehr-storyboard/README.md) cover duplicate work, electronic health records and project management in a fictional clinic. The v3 PDF is the current document-post deliverable. See the [release archive](studies/clinic-ehr-storyboard/release/README.md) for the walkthrough, LinkedIn copy and recovery instructions.
 
 ## Locked voice — milestone complete (2026-11-28)
 Director approved **B: 30% am_fenrir / 70% am_michael**, now **DINO-voice-1.1**, speed 1. Use `characters/DINO-001/voice.json` as the authoritative voice configuration. Exact style bank SHA-256: `7140b7553f9115b7d8e5d55f8d2ebe571e3c549b568ba0fa9a191f3286f06ec4`. This supersedes the 70/30 v1.0 baseline; all previous audio and versioned comparison pages remain preserved as historical review records.

@@ -1,6 +1,6 @@
 # Woodland Clinic · LinkedIn release archive
 
-The director confirmed posting the Woodland Clinic EHR scenario. [LinkedIn_Post.txt](LinkedIn_Post.txt) is the prepared caption, lesson URL and five hashtags. It records the approved posting copy. The published LinkedIn permalink was not provided.
+The director confirmed posting the Woodland Clinic EHR scenario. [Woodland_Clinic_LinkedIn_Post.txt](Woodland_Clinic_LinkedIn_Post.txt) preserves the supplied caption and five hashtags byte for byte. [LinkedIn_Post.txt](LinkedIn_Post.txt) is the posting draft that includes the lesson URL.
 
 | Deliverable | Location |
 | --- | --- |
@@ -18,7 +18,7 @@ From the repository root on the production branch, run with Python 3.11 or later
 python3 studies/clinic-ehr-storyboard/release/restore-release.py /path/to/empty-output-directory
 ```
 
-The script checks each MP4 part, assembles the original 3,967,876-byte video, rebuilds the standalone HTML, and copies the PDF and post. It checks the four outputs against [DELIVERABLES.sha256](DELIVERABLES.sha256). It uses the Git checkout and Python standard library. The video is 1920 × 1080 at 30 fps with H.264 video and AAC audio. The walkthrough preserves the six narrated scenes, both correct choices, their feedback, and the final 2/2 recap.
+The script checks each MP4 part, assembles the original 3,967,876-byte video, rebuilds the standalone HTML, and copies the PDF and both caption files. It checks all five outputs against [DELIVERABLES.sha256](DELIVERABLES.sha256). It uses the Git checkout and Python standard library. The video is 1920 × 1080 at 30 fps with H.264 video and AAC audio. The walkthrough preserves the six narrated scenes, both correct choices, their feedback, and the final 2/2 recap.
 
 ## Publication evidence
 

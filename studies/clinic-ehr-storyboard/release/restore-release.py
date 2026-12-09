@@ -27,7 +27,8 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     names = ("Woodland_Clinic_Walkthrough.mp4",
              "Woodland_Clinic_Interactive_v2_1_Narrated.html",
-             "Dino_EHR_Storyboard_v3.pdf", "LinkedIn_Post.txt")
+             "Dino_EHR_Storyboard_v3.pdf", "LinkedIn_Post.txt",
+             "Woodland_Clinic_LinkedIn_Post.txt")
     destinations = [args.output / name for name in names]
     for path in destinations:
         if path.exists():
@@ -46,7 +47,8 @@ def main():
         subprocess.run([sys.executable, str(scene / "interactive/v2/export-preview.py"),
                         str(staged[1])], check=True)
         staged[2].write_bytes((scene / names[2]).read_bytes())
-        staged[3].write_bytes((release / names[3]).read_bytes())
+        for path in staged[3:]:
+            path.write_bytes((release / path.name).read_bytes())
         for path in staged:
             verify(path, checksums[path.name])
         for path, destination in zip(staged, destinations):

@@ -102,3 +102,6 @@ Owner explicitly requires continuation even if OpenAI ceases operating. See STAR
 
 ## Woodland Clinic EHR storyboard · 2026-12-06
 Exact early card artwork, three grid sources, three PDFs, build scripts and review contact sheets are indexed in the [study README](../studies/clinic-ehr-storyboard/README.md) with a [SHA-256 manifest](../studies/clinic-ehr-storyboard/SHA256SUMS). The shared hero and turnaround remain in the canonical character folder. V3 is director-approved scene art.
+
+## Woodland Clinic EHR release · 2026-12-09
+The [release archive](../studies/clinic-ehr-storyboard/release/README.md) contains the exact walkthrough bytes in order and both LinkedIn caption files. The restore command assembles the MP4 and exports the standalone narrated HTML from the committed lesson source, audio and artwork. The delivery manifest verifies all five outputs.

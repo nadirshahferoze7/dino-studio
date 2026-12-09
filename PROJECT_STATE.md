@@ -1,8 +1,8 @@
-# Project state — updated 2026-11-28
+# Project state — updated 2026-12-09
 
 ## Woodland Clinic EHR · published and archived
 
-The director confirmed posting the scenario to LinkedIn. The [narrated lesson](https://nadirshahferoze7.github.io/dino-studio/studies/clinic-ehr-storyboard/interactive/v2/) is live on GitHub Pages. The [release archive](studies/clinic-ehr-storyboard/release/README.md) is the handoff for exact recovery of the 1:34 walkthrough, standalone narrated HTML, approved six-card PDF and prepared post copy. Source and previous milestones remain in this branch’s history.
+The director confirmed posting the scenario to LinkedIn. The [narrated lesson](https://nadirshahferoze7.github.io/dino-studio/studies/clinic-ehr-storyboard/interactive/v2/) is live on GitHub Pages. The [release archive](studies/clinic-ehr-storyboard/release/README.md) is the handoff for exact recovery of the 1:34 walkthrough, standalone narrated HTML, approved six-card PDF, supplied LinkedIn caption and posting draft with the lesson URL. A clean Git checkout restored the release and passed the delivery and storyboard SHA-256 checks. The restored MP4, HTML and supplied caption matched the originals byte for byte. The study handoff indexes the editable source and previous milestones.
 
 ## 2026-12-06 · Woodland Clinic interactive webpage v1
 The [interactive lesson candidate](studies/clinic-ehr-storyboard/interactive/v1/README.md) adapts the six approved v3 storyboard cards. The two decisions assess duplicate entry and planning a trial. Each committed answer gets immediate reasoning and earns up to one point. The recap reports the score out of two. Desktop and mobile-width Chromium runs covered correct and incorrect outcomes, back navigation, restarting and all six artwork panels. Source is on the production branch for director review before publication.

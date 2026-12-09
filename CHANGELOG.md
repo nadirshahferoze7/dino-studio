@@ -1,5 +1,10 @@
 # Production history
 
+## 2026-12-09 · Woodland Clinic EHR release verification
+
+- Archived the exact supplied LinkedIn caption and retained the draft with the lesson URL. Updated the restore script and checksum manifest to include both.
+- Restored the release from Git, checked the storyboard manifest, and compared the walkthrough, offline lesson and supplied caption byte for byte with the delivered files.
+
 ## Woodland Clinic EHR · LinkedIn release archive
 
 - Archived the final walkthrough and prepared LinkedIn copy with the public lesson link on the production branch.
