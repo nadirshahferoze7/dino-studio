@@ -2,7 +2,7 @@
 
 ## Latest sharing checkpoint — 9 December 2026
 
-The director reports posting the clinic mix-up work. [All final outputs](studies/clinic-mixup/FINAL_OUTPUTS.md) now points to the footer-free card, latest prepared caption/tags, final movie, earlier interactive prototype, storyboard, source and production handoff. The director explicitly approved the full prepared backup and named destination on9December2026. Restore the complete original collection with `python3 tools/restore_clinic_final_outputs.py --output recovered-clinic-final`. Individual review links remain the preferred delivery; prior source and versions are preserved.
+The director reports posting the clinic mix-up work. [All final outputs](studies/clinic-mixup/FINAL_OUTPUTS.md) now points to the footer-free card, latest prepared caption/tags, final movie, earlier interactive prototype, storyboard, source and production handoff. The director explicitly approved the full prepared backup and named destination on9December2026. The complete payload is saved and verified; see [verification](docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json). Restore the complete original collection with `python3 tools/restore_clinic_final_outputs.py --output recovered-clinic-final`. Individual review links remain the preferred delivery; prior source and versions are preserved.
 
 ## Latest accepted clinic scene — 4 December 2026
 

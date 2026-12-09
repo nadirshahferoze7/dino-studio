@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "explicit_user_approval_received; all binary objects uploaded; branch verification pending",
+  "status": "resolved: explicit approval received and complete payload saved/verified",
   "action": "Upload the remaining parts of the exact original delivered10-page fictional clinic storyboard PDF to the existing production branch",
   "repository": "https://github.com/nadirshahferoze7/dino-studio",
   "branch": "production/clinic-film-v2",
@@ -14,12 +14,12 @@
     "Reconstructed the exact original39-file final collection and ZIP CRC locally"
   ],
   "retry_after_checks": "Earlier checks/retry remained blocked; subsequent explicit confirmation now authorizes the exact payload and destination",
-  "unaffected_work": "All12 binary objects now have successful Git blob SHA receipts; final branch commit/tree verification remains next",
-  "scope_note": "The already Git-stored storyboard PDF and10 source images remain available. Only complete byte-exact original delivered-PDF/combined-ZIP recovery is pending.",
+  "unaffected_work": "All prepared34 changes and488 inventory paths match the saved payload tree; exact39-file collection recovery passed from a separate checked Git source layout",
+  "scope_note": "Historical filename retained as an authorization/audit record; there is no current pending upload or approval.",
   "additional_blocked_action": "Create final GitHub tree referencing the prepared card, source/recovery code, metadata and already uploaded original-PDF parts",
   "additional_review_reason": "Reviewer said the tree contained extensive unpublished project source and media and the user had not explicitly authorized this exact payload/repository in trusted user text.",
-  "branch_update_performed": false,
-  "last_verified_branch_head": "27d592dbe3de8491836eb7be608240a868338953",
+  "branch_update_performed": true,
+  "last_verified_branch_head": "6ca8535d7c4aed429af32bb5f2234b83ed22a89e",
   "required_confirmation": "Approve all remaining Clinic Mix-Up final-output files, including the footer-free card, latest prepared post, original delivered storyboard PDF, source/recovery notes and collection records, to https://github.com/nadirshahferoze7/dino-studio on production/clinic-film-v2.",
   "previously_rejected_paths": [
     "archives/clinic-final-delivery-v1/storyboard-original/part-009.bin",

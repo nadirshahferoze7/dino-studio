@@ -15,7 +15,7 @@ Director reported posting this work on LinkedIn on9December2026. This is the sin
 
 ## Restore the exact final collection
 
-The director explicitly approved the full prepared backup to this repository/branch on9December2026. From a complete checkout of this production branch:
+The full prepared backup was explicitly approved, saved and verified on9December2026. See [verification](../../../docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json). From a complete checkout of this production branch:
 
 ~~~bash
 python3 tools/restore_clinic_final_outputs.py --output recovered-clinic-final

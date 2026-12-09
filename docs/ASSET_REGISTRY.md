@@ -2,7 +2,7 @@
 
 ## Clinic final sharing and collection — 9 December 2026
 
-Latest footer-free PNG and prepared post: studies/clinic-mixup/linkedin-card-v2. Current output index: studies/clinic-mixup/FINAL_OUTPUTS.md; director-reported posting: POSTED.json. archives/clinic-final-delivery-v1 retains original39-file collection metadata, four exact snapshots and11 bounded parts of the exact delivered storyboard PDF. Existing scene assets and original export recipes supply the remaining bytes. The tool verifies and restores the exact final ZIP/folder. Explicit9December2026 approval resolved the original-PDF transfer blocker; all12 new binary objects are uploaded. See CLINIC_BACKUP_APPROVAL_PENDING.json for authorization history. Old versions remain preserved; no published-post URL was supplied.
+Latest footer-free PNG and prepared post: studies/clinic-mixup/linkedin-card-v2. Current output index: studies/clinic-mixup/FINAL_OUTPUTS.md; director-reported posting: POSTED.json. archives/clinic-final-delivery-v1 retains original39-file collection metadata, four exact snapshots and11 bounded parts of the exact delivered storyboard PDF. Existing scene assets and original export recipes supply the remaining bytes. The tool verifies and restores the exact final ZIP/folder. Explicit9December2026 approval resolved the original-PDF transfer blocker; all12 new binary objects are included in verified payload 6ca8535d7c4aed429af32bb5f2234b83ed22a89e. The34 changed paths and488 inventoried paths match remote Git; separate exact collection recovery passed. See CLINIC_BACKUP_APPROVAL_PENDING.json for authorization history. Old versions remain preserved; no published-post URL was supplied.
 
 ## LinkedIn clinic story card — 4 December 2026
 

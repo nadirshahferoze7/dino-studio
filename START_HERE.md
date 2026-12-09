@@ -2,7 +2,7 @@
 
 ## Latest checkpoint — posted clinic mix-up and final collection
 
-Director-reported LinkedIn posting is recorded for9December2026. Begin at [the final-output index](studies/clinic-mixup/FINAL_OUTPUTS.md). The footer-free sharing revision is linkedin-card-v2. The exact original39-file collection recipe is tested, and the director explicitly approved the full payload/destination on9December2026. tools/restore_clinic_final_outputs.py reconstructs it from Git; original35 export recipes remain intact. [Sharing lessons](docs/CLINIC_POSTING_LESSONS_2026-12-09.md) record direct-link preference, footer removal, short caption/tags and #Experimental. No new film, merge, Pages publication or Actions change is implied.
+Director-reported LinkedIn posting is recorded for9December2026. Begin at [the final-output index](studies/clinic-mixup/FINAL_OUTPUTS.md). The footer-free sharing revision is linkedin-card-v2. The exact original39-file collection and full approved payload are now saved and verified on the production branch. See docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json. tools/restore_clinic_final_outputs.py reconstructs it from Git; original35 export recipes remain intact. [Sharing lessons](docs/CLINIC_POSTING_LESSONS_2026-12-09.md) record direct-link preference, footer removal, short caption/tags and #Experimental. No new film, merge, Pages publication or Actions change is implied.
 
 ## Latest checkpoint — accepted clinic v3, 4 December 2026
 

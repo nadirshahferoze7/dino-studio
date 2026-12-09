@@ -38,10 +38,14 @@ Original delivered storyboard PDF bytes differ from the directly stored reposito
 
 Read [the current output index](../studies/clinic-mixup/FINAL_OUTPUTS.md) and tools/restore_clinic_final_outputs.py for the reproducible route. User-facing review should remain individual links; the archive is a backup and optional grouped download.
 
-## Backup completion blocker
+## Historical backup-review blocker
 
 Automatic approval review rejected original delivered-PDF parts009–011, saying exact payload/destination approval was not established. Content and existing authorization checks were completed, and the checked retry was rejected again. Preserve the locally tested recipe, save all unaffected work, and request explicit approval of this exact PDF to the named production repository. Do not bypass the rejection or describe the full39-file archive as remotely complete until the missing bytes are stored.
 
 ## Explicit approval resolving the blocker
 
-The director replied “yes please do” to the exact34-file payload and named repository/branch request on9December2026. This explicitly authorizes the remaining final Clinic Mix-Up files, including the original storyboard PDF, footer-free card, post text, recovery code and notes. The remaining3 PDF parts then uploaded successfully. Preserve the rejection/approval history; do not infer that an earlier rejection remains current after this explicit confirmation. Final remote completion requires the commit/tree checks recorded in CLINIC_FINAL_DELIVERY_VERIFICATION.json.
+The director replied “yes please do” to the exact34-file payload and named repository/branch request on9December2026. This explicitly authorizes the remaining final Clinic Mix-Up files, including the original storyboard PDF, footer-free card, post text, recovery code and notes. The remaining3 PDF parts then uploaded successfully. Preserve the rejection/approval history; do not infer that an earlier rejection remains current after this explicit confirmation. The complete payload 6ca8535d7c4aed429af32bb5f2234b83ed22a89e subsequently passed remote tree/blob and separate exact-collection recovery checks, recorded in CLINIC_FINAL_DELIVERY_VERIFICATION.json. There is no remaining approval/upload blocker.
+
+## Exact text-byte lesson
+
+When rehydrating Git text for archive verification, preserve trailing newlines exactly. A text patch helper can append a newline to a file that originally had none, changing its hash. Refetch the exact UTF-8 content, write those exact bytes and compare the Git blob identity before running archive recovery. This was a verification-workspace transport issue; the saved payload bytes were correct.

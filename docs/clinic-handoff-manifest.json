@@ -16,27 +16,27 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 58511,
-      "sha256": "0f3f463105a5c9db979f7dba906252f17e5ae0b86f377a7196d02792882fdca8",
-      "git_blob_sha1": "45a074174d721f2544e27c5fa5f9acffe9ee6d84"
+      "size_bytes": 58735,
+      "sha256": "ed5ed3543919013d3ebc87cfdad4996510b1e8313cf54c8468876ba6f194b98f",
+      "git_blob_sha1": "5ebf1340e9a75e081024a757846957d594298792"
     },
     {
       "path": "PROJECT_STATE.md",
-      "size_bytes": 79286,
-      "sha256": "e359be5cb605dae748f1aa53d55156b8388677e694082c53ad91d2de9c1b8054",
-      "git_blob_sha1": "5170e9186557ef5a9a590e8b420a7ab168a1580a"
+      "size_bytes": 79405,
+      "sha256": "d41ff37eba3a25322ddcf623f602ae9206606cbfbd5cf5cdffc0781c752298e4",
+      "git_blob_sha1": "699dcd23968277eef3b1d8ee9d0d06c9052baba4"
     },
     {
       "path": "README.md",
-      "size_bytes": 13297,
-      "sha256": "1a7627d90d6a97ef6f11bd9147688ec25e373b01455557fb9fe16f6e79649432",
-      "git_blob_sha1": "9d52e09b77d2ccf417a33367ee5ba3b484118fcf"
+      "size_bytes": 13407,
+      "sha256": "978a1f4195becbbba099249d5edc4ff13c27455ffdff50c25191739b337ca150",
+      "git_blob_sha1": "7d4da8b667ca890cd578aed3cfda511b8ad5f4df"
     },
     {
       "path": "START_HERE.md",
-      "size_bytes": 8423,
-      "sha256": "c83e698519ad70f2043122fc66e768ddce47fdd23f42f2e59dc6669644aee00c",
-      "git_blob_sha1": "a4fa08ef1b5eec00d89797076678515e206b3daa"
+      "size_bytes": 8451,
+      "sha256": "858fa714fc6950d1a2e6963bfafbdd38953530bc8384480d8b5515f4da826f97",
+      "git_blob_sha1": "cf148e29665f8dda663f282d960219fb199ad746"
     },
     {
       "path": "archives/clinic-exports/README.md",
@@ -454,9 +454,9 @@
     },
     {
       "path": "docs/ASSET_REGISTRY.md",
-      "size_bytes": 18782,
-      "sha256": "d016740d12cd0980e0d8be896801bf6f9533939ea694234bdf5c3c48733d8e6f",
-      "git_blob_sha1": "cc042119461225a881f3e1dc39a851087fbb42cd"
+      "size_bytes": 18949,
+      "sha256": "1042c5b7f2d4715a0c812100755a85d2712b919395e8796e589959e35b634158",
+      "git_blob_sha1": "0721e190356334174cfb9eb365c57107fa806404"
     },
     {
       "path": "docs/CHARACTER_BIBLE.md",
@@ -472,9 +472,9 @@
     },
     {
       "path": "docs/CLINIC_BACKUP_APPROVAL_PENDING.json",
-      "size_bytes": 2915,
-      "sha256": "0585bffcca6de229d81057d569c784b9706c91656ad7d89650ad5db6d357716d",
-      "git_blob_sha1": "10abb5d1c4f469bdae63d1346a3c5ef57240fc1d"
+      "size_bytes": 2893,
+      "sha256": "f5c15d834d79cd08c126c760ccbd1d3cfe10c863b4fadc1c6f0247092a059685",
+      "git_blob_sha1": "717f5bbff436c808005e9289a0ec3b7a382f653b"
     },
     {
       "path": "docs/CLINIC_FILM_V2_BACKUP.md",
@@ -508,15 +508,15 @@
     },
     {
       "path": "docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json",
-      "size_bytes": 1215,
-      "sha256": "6d53f3c3e9135e4004943868efffd28a4f78f7b431e018ef0b82bd3f5d9aa3d7",
-      "git_blob_sha1": "8f647a4eff4f02b52738690fda639882242287ef"
+      "size_bytes": 2113,
+      "sha256": "1249e19a26071cb352b3cbc76d27f5af6d5c16646753c7437a025be65b419328",
+      "git_blob_sha1": "f29c803dcbed1401cb2cf676d90687a5c7a005c9"
     },
     {
       "path": "docs/CLINIC_POSTING_LESSONS_2026-12-09.md",
-      "size_bytes": 5516,
-      "sha256": "20295901f06cc7fce4fb9e95414d285f7076366ed23e1f4e58d8440d7ac9133a",
-      "git_blob_sha1": "4d13892579468a911b54f32c904b3a62b51bf095"
+      "size_bytes": 6085,
+      "sha256": "85cc4c3b25ba67a1828a529c9559005c601b05d64462999c58f8c60b3663b2cb",
+      "git_blob_sha1": "7165c4a8a524688f0507b946743cd6ae6cff8521"
     },
     {
       "path": "docs/VOICE_BIBLE.md",
@@ -610,9 +610,9 @@
     },
     {
       "path": "studies/clinic-mixup/FINAL_OUTPUTS.md",
-      "size_bytes": 3622,
-      "sha256": "890d65e5518a904d4877caf5c64cbb4eb24767d635cc1c426f1d8d6b60b13924",
-      "git_blob_sha1": "6716fbb299295f77aea5c9cbe13eeddf8b83271d"
+      "size_bytes": 3682,
+      "sha256": "be5e176a67403a1a6dd7df8e102224f16291c0ddfcfab975dd3da1a868668255",
+      "git_blob_sha1": "eced5bb933c9b0f759aae7b4128b34834167c470"
     },
     {
       "path": "studies/clinic-mixup/POSTED.json",

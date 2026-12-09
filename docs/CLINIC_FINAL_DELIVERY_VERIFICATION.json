@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "local exact reconstruction passed; all12 binary uploads complete; branch verification pending",
+  "status": "backup payload saved and verified complete",
   "collection_files": 39,
   "restored_archive_size_bytes": 108125758,
   "restored_archive_sha256": "ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659",
@@ -22,7 +22,26 @@
   "live_linkedin_post_verified": false,
   "pending_remote_paths": [],
   "auto_review_rejection_record": "docs/CLINIC_BACKUP_APPROVAL_PENDING.json",
-  "last_verified_branch_head": "27d592dbe3de8491836eb7be608240a868338953",
-  "branch_update_performed": false,
-  "explicit_confirmation": "yes please do,9December2026, in reply to exact34-file/repository/branch request"
+  "last_verified_branch_head": "6ca8535d7c4aed429af32bb5f2234b83ed22a89e",
+  "branch_update_performed": true,
+  "explicit_confirmation": "yes please do,9December2026, in reply to exact34-file/repository/branch request",
+  "remote_verification": {
+    "date": "2026-12-09",
+    "payload_commit": "6ca8535d7c4aed429af32bb5f2234b83ed22a89e",
+    "tree_sha": "7717cb5972dbbf6710408e721651f46e80b352b7",
+    "changed_paths_verified": 34,
+    "inventory_paths_verified": 488,
+    "method": "Remote Git blob SHA-1 and byte size compared to all changed paths and the clinic inventory",
+    "status": "payload saved and verified"
+  },
+  "separate_git_layout_recovery": {
+    "status": "passed",
+    "refetched_changed_text_files": 22,
+    "cached_immutable_blobs_verified_against_remote_git_sha1_and_size": 193,
+    "collection_files_verified": 39,
+    "archive_crc": "passed",
+    "archive_size_bytes": 108125758,
+    "archive_sha256": "ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659",
+    "scope": "Fresh separate source layout uses remote-refetched changed text and cryptographically matched immutable Git cache; no fresh full repository clone claimed"
+  }
 }

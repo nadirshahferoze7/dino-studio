@@ -6,7 +6,7 @@ The director reports posting the clinic mix-up work and explicitly requests Git 
 
 Added exact reconstruction of the original39-file final collection: tools/restore_clinic_final_outputs.py; archives/clinic-final-delivery-v1/manifest.json; new image, immutable snapshots and11 original delivered-PDF parts. Original108,125,758-byte ZIP SHA-256 ee65e333f40f6927e6fe6a3e56f6d6a47f349435bd4e45efafb217cf13ba4659 was reproduced with CRC and all39 files checked. Older35 export recipes/source/media remain unchanged. Direct individual links are preferred for user review; the large ZIP is an optional backup.
 
-Current task: explicit approval of the exact34-file destination/payload was received9December2026 (“yes please do”). All12 new binary objects have successful Git blob receipts. Commit and verify the complete checkpoint on production/clinic-film-v2. The original collection already reconstructs locally with matching SHA-256/CRC and39 files. No new film, main merge, Pages publication or Actions change is implied. Next after verification: the director's next requested task.
+Backup complete: payload 6ca8535d7c4aed429af32bb5f2234b83ed22a89e on production/clinic-film-v2 stores all34 prepared changes. All488 inventory paths and changed Git blob IDs/sizes were verified. A separate source layout with22 remote-refetched text files and193 verified immutable Git-cache files passed exact39-file ZIP/SHA-256/CRC reconstruction. See docs/CLINIC_FINAL_DELIVERY_VERIFICATION.json. The approval record's historical filename is retained; no blocker remains. Next: the director's next requested task. No main merge, Pages publication, Actions change or further polishing is implied.
 
 ## Latest delivery — LinkedIn story card, 4 December 2026
 
